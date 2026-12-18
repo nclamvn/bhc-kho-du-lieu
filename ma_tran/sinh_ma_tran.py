@@ -10,8 +10,11 @@ import json, os, sys, random, itertools, hashlib, copy
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CH = json.load(open(os.path.join(GOC, 'so_thuoc_tinh', 'chieu.json'), encoding='utf-8'))
 CFG = json.load(open(os.path.join(GOC, 'cau_hinh.json'), encoding='utf-8'))
-DUNG = CFG['ma_tran']['chieu_dung']                 # thứ tự chiều dùng trong ma trận
-NOI_BO = CFG['ma_tran']['chieu_noi_bo']             # chiều nội bộ (INT): {ten: [gia_tri...]}
+MIEN = sys.argv[sys.argv.index('--mien') + 1] if '--mien' in sys.argv else None   # None = văn bản hành chính (ma trận gốc)
+_M = CFG['ma_tran_theo_mien'][MIEN] if MIEN else CFG['ma_tran']
+DUNG = _M['chieu_dung']                             # thứ tự chiều dùng trong ma trận
+NOI_BO = _M['chieu_noi_bo']                         # chiều nội bộ (INT): {ten: [gia_tri...]}
+TEN_RA = f'{MIEN}.jsonl' if MIEN else 'ma_tran.jsonl'; TEN_TK = f'thong_ke_{MIEN}.json' if MIEN else 'thong_ke.json'
 def gia_tri(c): return NOI_BO[c] if c in NOI_BO else [x['gia_tri'] for x in CH[c]]
 V = {c: gia_tri(c) for c in DUNG}
 
@@ -21,7 +24,18 @@ GIAY_PHIEU = {'Giấy mời', 'Giấy giới thiệu', 'Giấy nghỉ phép', 'G
 KHONG_KHAN = GIAY_PHIEU | {'Hợp đồng', 'Biên bản', 'Bản ghi nhớ', 'Bản thỏa thuận', 'Quy chế', 'Quy định', 'Đề án', 'Dự án', 'Chương trình'}
 BUT_PHE = {'Công văn', 'Báo cáo', 'Kế hoạch', 'Thông báo', 'Tờ trình', 'Công điện', 'Quyết định (cá biệt)', 'Chỉ thị'}
 NGANG = {'Báo cáo', 'Kế hoạch', 'Chương trình', 'Phương án', 'Đề án', 'Dự án', 'Thông báo', 'Quyết định (cá biệt)', 'Công văn'}
+def RANG_BUOC_THUE(a):
+    g = a.get; tt = g('thue.thu_tuc') or ''; dt = g('thue.doi_tuong_nop_thue') or ''; dr = g('dang_dau_ra') or ''
+    # thue.trach_nhiem_khai:04, :05 — tổ chức khấu trừ, nộp thay không đứng tên xin miễn giảm, khoanh, xóa nợ cho chính mình
+    if dt.startswith('tổ chức, cá nhân khấu trừ') and any(k in tt for k in ('miễn thuế', 'khoanh', 'xóa', 'hoàn thuế')): return 'tổ chức khấu trừ, nộp thay không là chủ thể của thủ tục này'
+    # thue.thu_tuc:10 — quyết định hoàn thuế là việc của cơ quan thuế: chỉ sinh dạng công văn trả lời của cơ quan thuế
+    if tt.startswith('hoàn thuế: thủ trưởng') and dr != 'công văn trả lời của cơ quan thuế': return 'quyết định hoàn thuế thuộc cơ quan thuế'
+    # thue.thu_tuc:04 — ấn định thuế do cơ quan thuế thực hiện, người nộp thuế chỉ hỏi
+    if tt == 'ấn định thuế' and dr == 'công văn hỏi của người nộp thuế' and dt.startswith('tổ chức, cá nhân nước ngoài kinh doanh trên'): return 'chưa có căn cứ về ấn định thuế với nhà cung cấp nước ngoài trên nền tảng số'
+    return None
+
 def RANG_BUOC(a):
+    if MIEN == 'thue': return RANG_BUOC_THUE(a)
     """a: dict một phần. Trả về chuỗi lý do nếu trái luật, None nếu chưa thấy trái."""
     g = a.get; L = g('loai_van_ban'); nn = g('noi_nhan'); cap = g('cap_ban_hanh'); q = g('tham_quyen_ky')
     if L and nn and nn.startswith('Kính gửi') and L not in KINH_GUI: return 'Kính gửi chỉ cho công văn, tờ trình, báo cáo (PL I mục II.9.b)'
@@ -94,6 +108,11 @@ def kiem_phu(cac_ca, V):
     return len(can & co) / len(can), trai
 
 def main():
+    if '--rang' in sys.argv and MIEN == 'thue':
+        bad = {c: V[c][0] for c in DUNG}; bad.update({'thue.doi_tuong_nop_thue': V['thue.doi_tuong_nop_thue'][4], 'thue.thu_tuc': 'xóa tiền thuế nợ'})
+        r = RANG_BUOC(bad) is not None; print('răng ràng buộc thuế (khấu trừ xin xóa nợ):', 'CẮN' if r else 'KHÔNG CẮN')
+        ca, _, _ = sinh(V); p, _ = kiem_phu(ca[:len(ca) // 2], V); r2 = p < 1; print(f'răng phủ thuế (phủ còn {p:.1%}):', 'CẮN' if r2 else 'KHÔNG CẮN')
+        sys.exit(0 if r and r2 else 2)
     if '--rang' in sys.argv:
         ok = True
         bad = {c: V[c][0] for c in DUNG}; bad.update({'loai_van_ban': 'Giấy mời', 'noi_nhan': 'Kính gửi một nơi (cùng dòng)'})
@@ -107,13 +126,13 @@ def main():
     p, trai = kiem_phu(ca, V)
     tich = 1
     for c in DUNG: tich *= len(V[c])
-    with open(os.path.join(GOC, 'ma_tran', 'ma_tran.jsonl'), 'w', encoding='utf-8') as f:
+    with open(os.path.join(GOC, 'ma_tran', TEN_RA), 'w', encoding='utf-8') as f:
         for i, c in enumerate(ca, 1):
             h = hashlib.sha256(json.dumps(c, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:10]
-            f.write(json.dumps({'ca': f'C{i:04d}-{h}', **c}, ensure_ascii=False) + '\n')
+            f.write(json.dumps({'ca': f'{"T" if MIEN == "thue" else "C"}{i:04d}-{h}', **c}, ensure_ascii=False) + '\n')
     tk = {'so_chieu': len(DUNG), 'to_hop_day_du': tich, 'cap_hop_le': tong, 'so_ca': len(ca), 'phu_cap': round(p, 4),
           'cap_khong_dung_duoc': len(sot), 'ca_trai_luat': len(trai)}
-    json.dump(tk, open(os.path.join(GOC, 'ma_tran', 'thong_ke.json'), 'w'), indent=1)
+    json.dump(tk, open(os.path.join(GOC, 'ma_tran', TEN_TK), 'w'), indent=1)
     print(tk)
     if p < 1 or trai: sys.exit(2)
 

@@ -1250,5 +1250,43 @@
     "thue.moc_hieu_luc:08"
    ]
   }
+ ],
+ "thue.hieu_luc_van_ban": [
+  {
+   "gia_tri": "Nghị định 254/2026/NĐ-CP có hiệu lực từ 01/7/2026",
+   "claim": [
+    "thue.hieu_luc_van_ban:01"
+   ]
+  },
+  {
+   "gia_tri": "Nghị định 123/2020/NĐ-CP hết hiệu lực từ 01/7/2026",
+   "claim": [
+    "thue.hieu_luc_van_ban:02"
+   ]
+  },
+  {
+   "gia_tri": "Điều 1 Nghị định 41/2022/NĐ-CP hết hiệu lực từ 01/7/2026",
+   "claim": [
+    "thue.hieu_luc_van_ban:03"
+   ]
+  },
+  {
+   "gia_tri": "Nghị định 70/2025/NĐ-CP hết hiệu lực từ 01/7/2026",
+   "claim": [
+    "thue.hieu_luc_van_ban:04"
+   ]
+  },
+  {
+   "gia_tri": "biên lai giấy tự in, đặt in theo NĐ 123/2020 dùng đến hết 31/12/2026, từ 01/01/2027 phải tiêu hủy",
+   "claim": [
+    "thue.hieu_luc_van_ban:05"
+   ]
+  },
+  {
+   "gia_tri": "hóa đơn đặt in của cơ quan thuế hết giá trị sử dụng từ 01/7/2026",
+   "claim": [
+    "thue.hieu_luc_van_ban:06"
+   ]
+  }
  ]
 }

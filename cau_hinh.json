@@ -25,7 +25,8 @@
  "J3": {
   "so_ca_moi_luot": 50,
   "mo_rong_khi": "2 lượt liền AI kiểm đạt",
-  "so_ca_toi_da": 200
+  "so_ca_toi_da": 200,
+  "thue_so_ca_moi_luot": 30
  },
  "ma_tran": {
   "chieu_dung": [
@@ -85,5 +86,32 @@
   "dau_thau_mua_sam_cong",
   "quan_tri_dnnn_lien_doanh",
   "van_ban_dang"
- ]
+ ],
+ "ma_tran_theo_mien": {
+  "thue": {
+   "chieu_dung": [
+    "thue.thu_tuc",
+    "thue.doi_tuong_nop_thue",
+    "thoi_diem_su_viec",
+    "dang_dau_ra",
+    "muc_do_thong_tin"
+   ],
+   "chieu_noi_bo": {
+    "thoi_diem_su_viec": [
+     "phát sinh trước 01/7/2026",
+     "phát sinh từ 01/7/2026"
+    ],
+    "dang_dau_ra": [
+     "hỏi đáp vướng mắc",
+     "công văn hỏi của người nộp thuế",
+     "công văn trả lời của cơ quan thuế"
+    ],
+    "muc_do_thong_tin": [
+     "đủ thông tin để trả lời",
+     "thiếu thông tin (phải hỏi lại hoặc để \"…\")"
+    ]
+   },
+   "ghi_chu": "thoi_diem_su_viec dựa trên thue.moc_hieu_luc:01, :03, :05; dang_dau_ra và muc_do_thong_tin là phân loại nội bộ (INT)"
+  }
+ }
 }

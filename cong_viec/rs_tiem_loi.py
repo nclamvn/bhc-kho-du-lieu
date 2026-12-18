@@ -27,6 +27,9 @@ def nap():
                 r = json.loads(l)
                 if TW.search(r['so_ky_hieu']): cm.setdefault(r['so_ky_hieu'], r)
     tt = [json.loads(l) for l in open(P('kho_mau', 'so_thay_the.jsonl'), encoding='utf-8')]
+    if os.path.exists(P('kho_mau', 'so_thay_the_toan_van.jsonl')):   # quan hệ rút từ Điều khoản thi hành, có ngày hiệu lực
+        for l in open(P('kho_mau', 'so_thay_the_toan_van.jsonl'), encoding='utf-8'):
+            t = json.loads(l); t['ngay_a'] = t.get('ngay_hieu_luc', t['ngay_a']); tt.append(t)
     het = {}
     for t in tt:
         if t['quan_he'] in ('thay_the', 'bai_bo') and not re.search(r'một số|một phần|khoản|điểm|Điều \d', t['evidence_span']):
