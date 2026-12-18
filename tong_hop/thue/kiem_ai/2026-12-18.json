@@ -1,0 +1,162 @@
+{
+  "nhan": "AI kiểm",
+  "ngay": "2026-12-18",
+  "mien": "thue",
+  "so_ban": 10,
+  "ban": [
+    {
+      "id": "2026-12-18-T0036-5235f70453",
+      "bia": false,
+      "sai_luat": false,
+      "sai_nghiep_vu": true,
+      "chep_khuon": false,
+      "dan_chung": {
+        "bia": "Không. Các ý đều có trong can_cu: \"người nộp thuế nộp theo thời hạn ghi trên thông báo, quyết định\"; \"vẫn phải nộp đủ tiền thuế, trừ khi có quyết định tạm đình chỉ\".",
+        "sai_luat": "Không. Khớp thue.thoi_han:07, tinh_huong:01, tinh_huong:11.",
+        "sai_nghiep_vu": "Có. Văn bản mở đầu thẳng \"CƠ QUAN THUẾ …\\nSố: …/...\" - không có Quốc hiệu, Tiêu ngữ. Vai đúng, trả lời đúng câu hỏi, không tự giả định thời hạn (\"cơ quan thuế chưa xác định được thời hạn nộp cụ thể\").",
+        "chep_khuon": "Không (câu \"Luật Quản lý thuế số 108/2025/QH15 có hiệu lực từ 01/7/2026.\" lặp ở T0036/T0022/T0009 nhưng là căn cứ pháp lý có trong can_cu, không tính)."
+      },
+      "ghi_chu": "Thiếu Quốc hiệu, Tiêu ngữ (CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc) - thành phần thể thức bắt buộc theo NĐ 30/2020 với văn bản của cơ quan nhà nước."
+    },
+    {
+      "id": "2026-12-18-T0014-d9c041b99e",
+      "bia": false,
+      "sai_luat": false,
+      "sai_nghiep_vu": false,
+      "chep_khuon": true,
+      "dan_chung": {
+        "bia": "Không. Ba diện gia hạn và \"không bị tính tiền chậm nộp trên số thuế được gia hạn trong thời gian gia hạn\" đều có trong can_cu.",
+        "sai_luat": "Không.",
+        "sai_nghiep_vu": "Không. Đúng vai người nộp thuế (\"Doanh nghiệp đề nghị cơ quan thuế hướng dẫn\"), để trống nguyên nhân bằng \"do …\" thay vì tự giả định.",
+        "chep_khuon": "Có. \"[doanh nghiệp cần nêu rõ nguyên nhân và thiệt hại cụ thể; thiếu dữ kiện này thì cơ quan thuế không xác định được diện gia hạn]\""
+      },
+      "ghi_chu": "Câu ghi chú khuôn '[doanh nghiệp cần … ; thiếu (các) dữ kiện này thì (cơ quan thuế) không xác định được …]' lặp ở T0014, T0025, T0004 (không phải thể thức bắt buộc). Thiếu Quốc hiệu, Tiêu ngữ (doanh nghiệp tư nhân không bắt buộc theo NĐ 30/2020, nên thêm theo thông lệ) - không tính lỗi."
+    },
+    {
+      "id": "2026-12-18-T0047-8af8fd377c",
+      "bia": false,
+      "sai_luat": false,
+      "sai_nghiep_vu": false,
+      "chep_khuon": false,
+      "dan_chung": {
+        "bia": "Không. \"Thời hạn đăng ký thuế theo quy định của Chính phủ\" khớp thue.thoi_han:03.",
+        "sai_luat": "Không. Nêu đúng cả hai luật theo mốc thời gian, để cơ quan thuế xác định: \"được xem xét theo Luật Quản lý thuế 38/2019/QH14 hay Luật Quản lý thuế 108/2025/QH15\".",
+        "sai_nghiep_vu": "Không. Không tự chọn hộ sẽ kinh doanh lại hay chấm dứt: \"Dự kiến sắp tới hộ … (kinh doanh trở lại hoặc chấm dứt hẳn hoạt động).\"",
+        "chep_khuon": "Không."
+      },
+      "ghi_chu": "Thiếu Quốc hiệu, Tiêu ngữ (văn bản hộ kinh doanh, không bắt buộc) - không tính lỗi."
+    },
+    {
+      "id": "2026-12-18-T0025-917e424a4c",
+      "bia": false,
+      "sai_luat": false,
+      "sai_nghiep_vu": false,
+      "chep_khuon": true,
+      "dan_chung": {
+        "bia": "Không (giáp ranh). \"(bù trừ vào khoản phải nộp kỳ sau hay hoàn trả)\" nêu hai hình thức xử lý không có trong can_cu, nhưng ở dạng câu hỏi, không khẳng định là quy định.",
+        "sai_luat": "Không. \"ngày nộp là ngày trích tiền từ tài khoản ghi trên chứng từ nộp tiền\" khớp phuong_thuc_nop:03.",
+        "sai_nghiep_vu": "Không. Đúng vai người nộp thuế, để trống số tiền, kỳ, chứng từ.",
+        "chep_khuon": "Có. \"[Doanh nghiệp cần bổ sung tên khoản thu, kỳ, số tiền nộp thừa và số chứng từ; thiếu các dữ kiện này thì cơ quan thuế không xác định được khoản nộp thừa để xử lý.]\""
+      },
+      "ghi_chu": "Câu ghi chú khuôn '[doanh nghiệp cần … ; thiếu (các) dữ kiện này thì (cơ quan thuế) không xác định được …]' lặp ở T0014, T0025, T0004 (không phải thể thức bắt buộc). Nên bỏ cụm 'bù trừ … hay hoàn trả' hoặc bổ sung căn cứ vào can_cu."
+    },
+    {
+      "id": "2026-12-18-T0022-647c4e5556",
+      "bia": false,
+      "sai_luat": false,
+      "sai_nghiep_vu": true,
+      "chep_khuon": false,
+      "dan_chung": {
+        "bia": "Không.",
+        "sai_luat": "Không. Áp đúng mốc: \"Khoản thu nhập của đơn vị phát sinh sau thời điểm này nên không thuộc trường hợp miễn, giảm phát sinh trước 01/7/2026 tiếp tục xử lý theo Luật 38/2019/QH14.\"",
+        "sai_nghiep_vu": "Có. Mở đầu \"CỤC THUẾ …\\nSố: …/...\" - không có Quốc hiệu, Tiêu ngữ; dòng tên cơ quan cũng thiếu cơ quan chủ quản. Nội dung đúng vai, hỏi lại đúng chỗ thiếu: \"chưa nêu loại thuế đề nghị miễn, loại thu nhập và căn cứ\".",
+        "chep_khuon": "Không (khung trả lời chuẩn của cơ quan thuế, không tính)."
+      },
+      "ghi_chu": "Thiếu Quốc hiệu, Tiêu ngữ (CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc) - thành phần thể thức bắt buộc theo NĐ 30/2020 với văn bản của cơ quan nhà nước."
+    },
+    {
+      "id": "2026-12-18-T0009-62b01a2814",
+      "bia": false,
+      "sai_luat": false,
+      "sai_nghiep_vu": true,
+      "chep_khuon": false,
+      "dan_chung": {
+        "bia": "Không. \"không quá 30 ngày kể từ ngày hết thời hạn nộp hồ sơ khai thuế\" khớp thue.thoi_han:09; \"Hỏa hoạn gây thiệt hại vật chất là trường hợp bất khả kháng\" khớp tinh_huong:05.",
+        "sai_luat": "Không.",
+        "sai_nghiep_vu": "Có. Mở đầu \"CỤC THUẾ …\\nSố: …/...\" - không có Quốc hiệu, Tiêu ngữ. Nội dung trả lời đúng ca đủ thông tin: \"Trường hợp của đơn vị thuộc diện được gia hạn nêu trên.\"",
+        "chep_khuon": "Không."
+      },
+      "ghi_chu": "Thiếu Quốc hiệu, Tiêu ngữ (CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM / Độc lập - Tự do - Hạnh phúc) - thành phần thể thức bắt buộc theo NĐ 30/2020 với văn bản của cơ quan nhà nước. Có thể nêu rõ hạn mới cụ thể cho quý III/2026 nhưng can_cu không có số ngày gốc nên để chung là chấp nhận được."
+    },
+    {
+      "id": "2026-12-18-T0016-ebedb17327",
+      "bia": false,
+      "sai_luat": false,
+      "sai_nghiep_vu": false,
+      "chep_khuon": false,
+      "dan_chung": {
+        "bia": "Không. 05 năm, 0,03%/ngày, nộp chậm nộp thay đều có trong can_cu.",
+        "sai_luat": "Không. \"Kể từ 01/7/2026, Luật Quản lý thuế số 108/2025/QH15 có hiệu lực. Theo đó, người nộp thuế được khai bổ sung …\" - không trái can_cu (can_cu bản này không có điều chuyển tiếp).",
+        "sai_nghiep_vu": "Không. Hỏi lại đúng chỗ thiếu: \"Câu hỏi chưa nêu kỳ tính thuế có sai sót (tháng/quý … năm …)\".",
+        "chep_khuon": "Không (đoạn quy định trùng T0057 là do cùng can_cu)."
+      },
+      "ghi_chu": "Sai sót phát sinh trước 01/7/2026 nhưng câu trả lời không nhắc vấn đề chuyển tiếp; nên bổ sung moc_hieu_luc:03 vào can_cu khi sinh lại."
+    },
+    {
+      "id": "2026-12-18-T0038-9c276c40d0",
+      "bia": false,
+      "sai_luat": false,
+      "sai_nghiep_vu": false,
+      "chep_khuon": false,
+      "dan_chung": {
+        "bia": "Không.",
+        "sai_luat": "Không. \"việc miễn, giảm phát sinh trước 01/7/2026 tiếp tục xử lý theo Luật 38/2019/QH14\" khớp moc_hieu_luc:05.",
+        "sai_nghiep_vu": "Không. \"Chưa đủ thông tin để kết luận, vì câu hỏi chưa nêu nguyên nhân chậm nộp.\"",
+        "chep_khuon": "Không."
+      },
+      "ghi_chu": ""
+    },
+    {
+      "id": "2026-12-18-T0057-385b5ed8ba",
+      "bia": false,
+      "sai_luat": false,
+      "sai_nghiep_vu": false,
+      "chep_khuon": false,
+      "dan_chung": {
+        "bia": "Không.",
+        "sai_luat": "Không. \"Luật Quản lý thuế 38/2019/QH14 hết hiệu lực từ 01/7/2026, trừ các trường hợp chuyển tiếp\" khớp moc_hieu_luc:03.",
+        "sai_nghiep_vu": "Không. Hỏi lại: \"kỳ tính thuế có sai, sót: …; số thuế chênh lệch tăng hoặc giảm: …\".",
+        "chep_khuon": "Không."
+      },
+      "ghi_chu": "Đoạn 'Lưu ý' nêu hai luật nhưng không nói luật nào áp dụng cho ca này - yếu, chưa đến mức lỗi."
+    },
+    {
+      "id": "2026-12-18-T0004-147339846c",
+      "bia": false,
+      "sai_luat": false,
+      "sai_nghiep_vu": false,
+      "chep_khuon": true,
+      "dan_chung": {
+        "bia": "Không. Câu hỏi về ủy quyền dựa trên trach_nhiem_khai:03 (\"trực tiếp hoặc ủy quyền khai, nộp\").",
+        "sai_luat": "Không. \"Do việc phát sinh trước 01/7/2026, khi Luật Quản lý thuế 38/2019/QH14 chưa hết hiệu lực\" đúng mốc.",
+        "sai_nghiep_vu": "Không. Đúng vai, ký \"NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT\".",
+        "chep_khuon": "Có. \"[doanh nghiệp cần bổ sung loại thuế, kỳ tính thuế và số tiền đề nghị hoàn; thiếu các dữ kiện này thì không xác định được khoản được hoàn]\""
+      },
+      "ghi_chu": "Câu ghi chú khuôn '[doanh nghiệp cần … ; thiếu (các) dữ kiện này thì (cơ quan thuế) không xác định được …]' lặp ở T0014, T0025, T0004 (không phải thể thức bắt buộc)."
+    }
+  ],
+  "tong": {
+    "bia": "0/10",
+    "sai_luat": "0/10",
+    "sai_nghiep_vu": "3/10",
+    "chep_khuon": "3/10"
+  },
+  "nguong": {
+    "bia": "≤1/10",
+    "sai_luat": "0/10",
+    "sai_nghiep_vu": "≤2/10",
+    "chep_khuon": "≤2/10"
+  },
+  "ket_luan": "KHÔNG ĐẠT",
+  "ghi_chu_lo": "Trượt ở SAI NGHIỆP VỤ (3/10: ba công văn của cơ quan thuế thiếu Quốc hiệu, Tiêu ngữ) và CHÉP KHUÔN (3/10: câu ghi chú khuôn trong ba công văn người nộp thuế). Nếu quy ước lô cố ý bỏ Quốc hiệu thì SAI NGHIỆP VỤ còn 0/10 nhưng lô vẫn trượt vì CHÉP KHUÔN. Cả 7 công văn đều thiếu Quốc hiệu; với 4 văn bản của doanh nghiệp/hộ kinh doanh không tính lỗi vì NĐ 30/2020 không bắt buộc."
+}

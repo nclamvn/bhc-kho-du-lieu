@@ -30,7 +30,7 @@ def phan_loai(ngay):
             if not l.strip(): continue
             b = json.loads(l); e = loi.get(b['id'], {'cong': ['không có kết quả cổng']})
             if e: b['loi_cong'] = e; fc.write(json.dumps(b, ensure_ascii=False) + '\n'); cl += 1; dem.update(e.keys())
-            else: b['cong'] = 'T1-T6 đạt'; fd.write(json.dumps(b, ensure_ascii=False) + '\n'); dat += 1
+            else: b['cong'] = 'T1-T8 đạt'; fd.write(json.dumps(b, ensure_ascii=False) + '\n'); dat += 1
     print(json.dumps({'viec': 'J3.thue.phan_loai', 'ngay': ngay, 'dat': dat, 'cach_ly': cl, 'truot_theo_cong': dem}, ensure_ascii=False))
 if __name__ == '__main__':
     if sys.argv[1] == 'chon': chon(int(sys.argv[sys.argv.index('--so') + 1]) if '--so' in sys.argv else 30)
