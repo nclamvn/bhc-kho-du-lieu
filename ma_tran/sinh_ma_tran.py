@@ -26,7 +26,8 @@ def RANG_BUOC(a):
     g = a.get; L = g('loai_van_ban'); nn = g('noi_nhan'); cap = g('cap_ban_hanh'); q = g('tham_quyen_ky')
     if L and nn and nn.startswith('Kính gửi') and L not in KINH_GUI: return 'Kính gửi chỉ cho công văn, tờ trình, báo cáo (PL I mục II.9.b)'
     if L == 'Công văn' and nn and not nn.startswith('Kính gửi'): return 'công văn phải có Kính gửi'
-    if q == 'TM.' and cap and cap not in TAP_THE: return 'TM. chỉ cho cơ quan làm việc tập thể'
+    if L == 'Thư công': return 'thư công: NĐ 30/2020 Điều 7 có loại này (claim loai_van_ban:29) nhưng Phụ lục II, III không có chữ viết tắt và mẫu; chưa có căn cứ thể thức nên tạm không sinh'
+    if q == 'TM.' and cap and cap not in TAP_THE: return 'TM. chỉ cho cơ quan làm việc tập thể (NĐ 30/2020 Điều 13 khoản 2: claim che_do_lam_viec:02, tham_quyen_ky:09)'
     if L == 'Nghị quyết (cá biệt)' and ((q and q != 'TM.') or (cap and not cap.startswith('Chính phủ'))): return 'trong các cấp đang xét chỉ Chính phủ ban hành nghị quyết (UBND ban hành quyết định), ký TM.'
     if q == 'TM.' and cap and cap.startswith('Chính phủ') and L and L != 'Nghị quyết (cá biệt)': return 'Thủ tướng ký văn bản của mình không ghi TM.; TM. CHÍNH PHỦ chỉ cho nghị quyết'
     if L in GIAY_PHIEU and cap and cap.startswith('Chính phủ'): return 'giấy, phiếu do văn phòng ban hành, không do Chính phủ, Thủ tướng'

@@ -167,13 +167,20 @@
    "claim": [
     "loai_van_ban:28"
    ]
+  },
+  {
+   "gia_tri": "Thư công",
+   "claim": [
+    "loai_van_ban:29"
+   ]
   }
  ],
  "tham_quyen_ky": [
   {
    "gia_tri": "TM.",
    "claim": [
-    "tham_quyen_ky:01"
+    "tham_quyen_ky:01",
+    "tham_quyen_ky:09"
    ]
   },
   {
@@ -185,25 +192,30 @@
   {
    "gia_tri": "KT.",
    "claim": [
-    "tham_quyen_ky:03"
+    "tham_quyen_ky:03",
+    "tham_quyen_ky:08",
+    "tham_quyen_ky:10"
    ]
   },
   {
    "gia_tri": "TL.",
    "claim": [
-    "tham_quyen_ky:04"
+    "tham_quyen_ky:04",
+    "tham_quyen_ky:12"
    ]
   },
   {
    "gia_tri": "TUQ.",
    "claim": [
-    "tham_quyen_ky:05"
+    "tham_quyen_ky:05",
+    "tham_quyen_ky:11"
    ]
   },
   {
    "gia_tri": "ký trực tiếp (không ghi quyền hạn)",
    "claim": [
-    "tham_quyen_ky:06"
+    "tham_quyen_ky:06",
+    "tham_quyen_ky:07"
    ]
   }
  ],
@@ -542,6 +554,174 @@
    "gia_tri": "phí, lệ phí, chiết khấu, khuyến mại (nếu có)",
    "claim": [
     "thue.noi_dung_bat_buoc:10"
+   ]
+  }
+ ],
+ "thanh_phan_the_thuc": [
+  {
+   "gia_tri": "chính: Quốc hiệu và Tiêu ngữ",
+   "claim": [
+    "thanh_phan_the_thuc:01"
+   ]
+  },
+  {
+   "gia_tri": "chính: Tên cơ quan, tổ chức ban hành",
+   "claim": [
+    "thanh_phan_the_thuc:02"
+   ]
+  },
+  {
+   "gia_tri": "chính: Số, ký hiệu",
+   "claim": [
+    "thanh_phan_the_thuc:03"
+   ]
+  },
+  {
+   "gia_tri": "chính: Địa danh và thời gian ban hành",
+   "claim": [
+    "thanh_phan_the_thuc:04"
+   ]
+  },
+  {
+   "gia_tri": "chính: Tên loại và trích yếu nội dung",
+   "claim": [
+    "thanh_phan_the_thuc:05"
+   ]
+  },
+  {
+   "gia_tri": "chính: Nội dung",
+   "claim": [
+    "thanh_phan_the_thuc:06"
+   ]
+  },
+  {
+   "gia_tri": "chính: Chức vụ, họ tên, chữ ký người có thẩm quyền",
+   "claim": [
+    "thanh_phan_the_thuc:07"
+   ]
+  },
+  {
+   "gia_tri": "chính: Dấu, chữ ký số của cơ quan, tổ chức",
+   "claim": [
+    "thanh_phan_the_thuc:08"
+   ]
+  },
+  {
+   "gia_tri": "chính: Nơi nhận",
+   "claim": [
+    "thanh_phan_the_thuc:09"
+   ]
+  },
+  {
+   "gia_tri": "bổ sung: Phụ lục",
+   "claim": [
+    "thanh_phan_the_thuc:10"
+   ]
+  },
+  {
+   "gia_tri": "bổ sung: Dấu chỉ độ mật, mức độ khẩn, chỉ dẫn phạm vi lưu hành",
+   "claim": [
+    "thanh_phan_the_thuc:11"
+   ]
+  },
+  {
+   "gia_tri": "bổ sung: Ký hiệu người soạn thảo, số lượng bản phát hành",
+   "claim": [
+    "thanh_phan_the_thuc:12"
+   ]
+  },
+  {
+   "gia_tri": "bổ sung: Địa chỉ, thư điện tử, trang TTĐT, điện thoại, Fax",
+   "claim": [
+    "thanh_phan_the_thuc:13"
+   ]
+  }
+ ],
+ "che_do_lam_viec": [
+  {
+   "gia_tri": "chế độ thủ trưởng",
+   "claim": [
+    "che_do_lam_viec:01"
+   ]
+  },
+  {
+   "gia_tri": "chế độ tập thể",
+   "claim": [
+    "che_do_lam_viec:02"
+   ]
+  }
+ ],
+ "nguyen_tac_ky": [
+  {
+   "gia_tri": "cấp phó được giao phụ trách, điều hành ký như cấp phó ký thay",
+   "claim": [
+    "nguyen_tac_ky:01"
+   ]
+  },
+  {
+   "gia_tri": "cơ quan tập thể: cấp phó ký thay theo ủy quyền và lĩnh vực được phân công",
+   "claim": [
+    "nguyen_tac_ky:02"
+   ]
+  },
+  {
+   "gia_tri": "thừa ủy quyền chỉ trong trường hợp đặc biệt, cho người đứng đầu đơn vị thuộc cơ cấu",
+   "claim": [
+    "nguyen_tac_ky:03"
+   ]
+  },
+  {
+   "gia_tri": "giao ký thừa ủy quyền phải bằng văn bản, giới hạn thời gian và nội dung",
+   "claim": [
+    "nguyen_tac_ky:04"
+   ]
+  },
+  {
+   "gia_tri": "người ký thừa ủy quyền không được ủy quyền lại",
+   "claim": [
+    "nguyen_tac_ky:05"
+   ]
+  },
+  {
+   "gia_tri": "văn bản thừa ủy quyền theo thể thức, dấu hoặc chữ ký số của cơ quan ủy quyền",
+   "claim": [
+    "nguyen_tac_ky:06"
+   ]
+  },
+  {
+   "gia_tri": "người ký thừa lệnh được giao lại cho cấp phó ký thay",
+   "claim": [
+    "nguyen_tac_ky:07"
+   ]
+  },
+  {
+   "gia_tri": "giao ký thừa lệnh phải quy định trong quy chế làm việc hoặc quy chế văn thư",
+   "claim": [
+    "nguyen_tac_ky:08"
+   ]
+  },
+  {
+   "gia_tri": "người ký chịu trách nhiệm trước pháp luật về văn bản mình ký",
+   "claim": [
+    "nguyen_tac_ky:09"
+   ]
+  },
+  {
+   "gia_tri": "văn bản giấy: ký bằng bút mực màu xanh, không dùng mực dễ phai",
+   "claim": [
+    "nguyen_tac_ky:10"
+   ]
+  },
+  {
+   "gia_tri": "văn bản điện tử: người có thẩm quyền ký số",
+   "claim": [
+    "nguyen_tac_ky:11"
+   ]
+  },
+  {
+   "gia_tri": "bản thảo phải do người có thẩm quyền ký văn bản duyệt",
+   "claim": [
+    "nguyen_tac_ky:12"
    ]
   }
  ]

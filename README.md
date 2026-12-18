@@ -51,3 +51,8 @@ bao_cao/         một tệp mỗi lượt; bản sao trên Drive "VBHC kho dữ
 - Bảng lĩnh vực → tên sở trong `cong_viec/j3.py` là bảng nội bộ chưa có claim; J1 nhóm (c) đối chiếu.
 - Cổng G2 chỉ bắt số hiệu và ngày; bịa về nghĩa (thêm việc, thêm bối cảnh) do AI kiểm ở J3 bước 4 bắt, theo bài học v8 (QĐ-44 của VBHC).
 - Văn bản tổng hợp không dùng để chấm mô hình (luật 2).
+
+## J1 lượt 18/12/2026 (theo lịch), nhóm (a): thân NĐ 30/2020
+
+- Chụp bản quét NĐ 30/2020/NĐ-CP từ datafiles.chinhphu.vn (76 trang, OCR tiếng Việt `nd30_2020.ocr.txt`, PDF lưu kèm). 34 claim mới: loại "Thư công" (Điều 7, không có chữ viết tắt hay mẫu: viet_tat honest-null), 13 thành phần thể thức chính và bổ sung (Điều 8), 2 chế độ làm việc, 6 dẫn chứng thân nghị định cho thẩm quyền ký và 12 nguyên tắc ký (Điều 11, 13).
+- Ma trận: thư công tạm không sinh (chưa có căn cứ thể thức); 1.821 cặp hợp lệ, 340 ca (trước 337).
