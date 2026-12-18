@@ -1,0 +1,186 @@
+{
+  "nhan": "AI kiểm (mô phỏng, không phải người)",
+  "ngay": "2026-12-18",
+  "lo": "2026-12-18t",
+  "so_ban": 10,
+  "ban": [
+    {
+      "id": "2026-12-18t-T0034-f015bb4211",
+      "bia": "KHÔNG",
+      "sai_luat": "KHÔNG",
+      "sai_nghiep_vu": "KHÔNG",
+      "chep_khuon": "CÓ",
+      "dan_chung": {
+        "bia": "Đề nghị cho biết: nộp điện tử hay nộp trực tiếp — …; ngày ghi trên chứng từ — ….",
+        "sai_luat": "Xét hình thức nộp, cần lưu ý: \"ngày nộp (điện tử): ngày trích tiền từ tài khoản, ghi trên chứng từ nộp tiền\" (bản gốc).",
+        "sai_nghiep_vu": "Doanh nghiệp kính đề nghị [TÊN CƠ QUAN THUẾ] cho biết ngày nộp thuế được ghi nhận theo ngày nào.",
+        "chep_khuon": [
+          "Về thủ tục liên quan, cần nắm điều này: \"nộp thuế, tiền chậm nộp, tiền phạt\".",
+          "Trân trọng cảm ơn."
+        ]
+      },
+      "ghi_chu": "Thể thức và vai người nộp thuế đúng; ca thiếu thông tin để \"…\" và hỏi lại, không tự giả định. Công văn hỏi tự trích sẵn cả hai quy định về ngày nộp (điện tử, trực tiếp) rồi vẫn hỏi cơ quan thuế ngày nào, nên đọc không tự nhiên; câu về hạn nộp khi tự tính không cần cho câu hỏi nhưng không gây hiểu sai. Trong thư của người nộp thuế lại dùng giọng hướng dẫn (\"cần nắm điều này\", \"cần lưu ý\"), có dáng giọng cơ quan, nhưng cả văn bản vẫn đúng vai nên không tính SAI NGHIỆP VỤ. CHÉP KHUÔN: khung \"Về thủ tục liên quan, …:\" lặp ở T0034/T0038/T0049; \"Trân trọng cảm ơn.\" lặp ở T0034/T0001/T0053. Văn phong máy móc: mỗi dòng một trích dẫn, kèm nhãn \"(bản gốc)\". Quy ước chấm CHÉP KHUÔN: bỏ phần trích nguyên văn can_cu và nhãn ngoặc, so phần khung câu còn lại; khung có cụm mở đầu trùng nguyên văn, cùng vai trò, chỉ khác từ nối đồng nghĩa (vd 'điều cần nắm'/'cần nắm điều này'), xuất hiện từ 3 bản trở lên thì tính là 'gần nguyên văn'. Tiêu chí không định nghĩa 'gần nguyên văn' nên đây là cách đọc của người chấm."
+    },
+    {
+      "id": "2026-12-18t-T0001-2380de842c",
+      "bia": "KHÔNG",
+      "sai_luat": "KHÔNG",
+      "sai_nghiep_vu": "KHÔNG",
+      "chep_khuon": "CÓ",
+      "dan_chung": {
+        "bia": "Doanh nghiệp kính đề nghị Cơ quan quản lý thuế cho biết được khai bổ sung trong thời hạn nào.",
+        "sai_luat": "Về thời hạn, điều cần nắm: \"khai bổ sung hồ sơ có sai, sót: trong 05 năm kể từ ngày hết thời hạn nộp hồ sơ khai của kỳ có sai, sót\".",
+        "sai_nghiep_vu": "Kính gửi: [TÊN CƠ QUAN THUẾ]",
+        "chep_khuon": [
+          "Về đối tượng hỏi, là trường hợp: \"tổ chức, hộ gia đình, hộ kinh doanh, cá nhân, cá nhân kinh doanh là người nộp thuế theo pháp luật về thuế\" (bản gốc).",
+          "Trân trọng cảm ơn."
+        ]
+      },
+      "ghi_chu": "Thể thức và vai đúng. Như T0034, thư hỏi đã trích sẵn câu trả lời (\"trong 05 năm…\") rồi vẫn hỏi thời hạn, không tự nhiên. \"Cơ quan quản lý thuế\" là cách gọi chung, không phải tên cơ quan cụ thể. Trích tên thủ tục và đối tượng như thể đó là quy định (\"Đối với tên thủ tục, cần lưu ý: …\"). Văn phong máy móc; nhãn \"(xem nguyên văn)\", \"(câu gốc)\", \"(bản gốc)\". Quy ước chấm CHÉP KHUÔN: bỏ phần trích nguyên văn can_cu và nhãn ngoặc, so phần khung câu còn lại; khung có cụm mở đầu trùng nguyên văn, cùng vai trò, chỉ khác từ nối đồng nghĩa (vd 'điều cần nắm'/'cần nắm điều này'), xuất hiện từ 3 bản trở lên thì tính là 'gần nguyên văn'. Tiêu chí không định nghĩa 'gần nguyên văn' nên đây là cách đọc của người chấm."
+    },
+    {
+      "id": "2026-12-18t-T0049-6e8a989c14",
+      "bia": "KHÔNG",
+      "sai_luat": "KHÔNG",
+      "sai_nghiep_vu": "KHÔNG",
+      "chep_khuon": "CÓ",
+      "dan_chung": {
+        "bia": "Nguồn trích là Luật 108/2025/QH15; văn bản này chưa đề cập chuyển tiếp riêng cho khai bổ sung hồ sơ có sai, sót, luật áp dụng: ….",
+        "sai_luat": "Về tình huống nêu, quy định nêu: \"khai bổ sung làm tăng số thuế phải nộp hoặc giảm số đã miễn, giảm, hoàn: phải nộp tiền chậm nộp\" (y nguyên).",
+        "sai_nghiep_vu": "Về thời hạn: \"nộp thuế khi khai bổ sung: thời hạn nộp hồ sơ khai của kỳ tính thuế có sai, sót\" (câu gốc).",
+        "chep_khuon": [
+          "Về thủ tục liên quan, điều cần nắm: \"khai bổ sung hồ sơ khai thuế có sai, sót\".",
+          "Về tình huống nêu, quy định nêu: \"khai bổ sung làm tăng số thuế phải nộp hoặc giảm số đã miễn, giảm, hoàn: phải nộp tiền chậm nộp\" (y nguyên)."
+        ]
+      },
+      "ghi_chu": "Thể thức công văn cơ quan thuế đủ, đúng vai. Cả hai ý hỏi (tiền chậm nộp, hạn nộp số tăng thêm) đều có trích dẫn đúng nhưng không có câu kết luận; ca \"đủ thông tin\" mà vẫn để \"luật áp dụng: …\", trong khi đây là cơ quan thuế trả lời. Câu \"Nguồn trích là Luật 108/2025/QH15\" gán nguồn cho các trích dẫn, điều can_cu không nói; Luật 108 có trong can_cu nên theo câu chữ không tính BỊA (tiêu chí không rõ ở điểm gán nguồn). Mẫu câu tương tự ở T0053, T0003, T0038 nhưng diễn đạt khác nhau, không tính chép khuôn. Văn phong máy móc; nhãn \"(y nguyên)\", \"(không lược bớt)\", \"(câu gốc)\". Quy ước chấm CHÉP KHUÔN: bỏ phần trích nguyên văn can_cu và nhãn ngoặc, so phần khung câu còn lại; khung có cụm mở đầu trùng nguyên văn, cùng vai trò, chỉ khác từ nối đồng nghĩa (vd 'điều cần nắm'/'cần nắm điều này'), xuất hiện từ 3 bản trở lên thì tính là 'gần nguyên văn'. Tiêu chí không định nghĩa 'gần nguyên văn' nên đây là cách đọc của người chấm."
+    },
+    {
+      "id": "2026-12-18t-T0026-e3bdc29b5f",
+      "bia": "KHÔNG",
+      "sai_luat": "KHÔNG",
+      "sai_nghiep_vu": "KHÔNG",
+      "chep_khuon": "CÓ",
+      "dan_chung": {
+        "bia": "Đề nghị đơn vị gửi bổ sung thông tin về: a) số thuế thay đổi tăng hay giảm sau khai bổ sung …; b) số tiền chênh lệch ….",
+        "sai_luat": "Xét trường hợp tương ứng, phần trích gồm: \"khai bổ sung làm tăng số thuế phải nộp hoặc giảm số đã miễn, giảm, hoàn: phải nộp tiền chậm nộp\" (đoạn trích).",
+        "sai_nghiep_vu": "Đề nghị đơn vị gửi bổ sung thông tin về: a) số thuế thay đổi tăng hay giảm sau khai bổ sung …; b) số tiền chênh lệch ….",
+        "chep_khuon": [
+          "Xét trường hợp tương ứng, phần trích gồm: \"khai bổ sung làm tăng số thuế phải nộp hoặc giảm số đã miễn, giảm, hoàn: phải nộp tiền chậm nộp\" (đoạn trích)."
+        ]
+      },
+      "ghi_chu": "Ca thiếu thông tin xử lý đúng: hỏi lại tăng hay giảm, chỉ dẫn quy định có điều kiện, không tự kết luận. Lỗi nhỏ: câu cuối \"Văn bản này trả lời công văn số … nêu trên.\" nhưng phần trên không nhắc công văn số nào; không đủ để tính sai thể thức. Văn phong máy móc; nhãn \"(trích nguyên văn)\", \"(đúng văn bản)\", \"(y nguyên)\", \"(câu gốc)\", \"(đoạn trích)\" xếp liền nhau. Quy ước chấm CHÉP KHUÔN: bỏ phần trích nguyên văn can_cu và nhãn ngoặc, so phần khung câu còn lại; khung có cụm mở đầu trùng nguyên văn, cùng vai trò, chỉ khác từ nối đồng nghĩa (vd 'điều cần nắm'/'cần nắm điều này'), xuất hiện từ 3 bản trở lên thì tính là 'gần nguyên văn'. Tiêu chí không định nghĩa 'gần nguyên văn' nên đây là cách đọc của người chấm."
+    },
+    {
+      "id": "2026-12-18t-T0053-e450ff122c",
+      "bia": "KHÔNG",
+      "sai_luat": "KHÔNG",
+      "sai_nghiep_vu": "KHÔNG",
+      "chep_khuon": "CÓ",
+      "dan_chung": {
+        "bia": "Với tình huống được hỏi, điều cần nắm: \"mức tiền chậm nộp: 0,03%/ngày trên số tiền chậm nộp (cơ quan thuế và cơ quan hải quan)\".",
+        "sai_luat": "Khi đây là khoản nợ thuế tồn đến hết 30/6/2026, xin dẫn nguyên văn: \"tiền thuế nợ đến hết 30/6/2026: xử lý theo Luật 108/2025/QH15\" (đoạn trích).",
+        "sai_nghiep_vu": "Trước khi gửi, đề nghị bổ sung: ngày hết thời hạn nộp — …; số tiền thuế nộp chậm — …; ngày đã nộp — ….",
+        "chep_khuon": [
+          "Mặt khác, về tình huống nêu, theo đó: \"chậm nộp so với thời hạn nộp, thời hạn gia hạn: phải nộp tiền chậm nộp\" (đúng văn bản).",
+          "Doanh nghiệp xin trân trọng cảm ơn."
+        ]
+      },
+      "ghi_chu": "Thể thức và vai người nộp thuế đúng; ca thiếu thông tin để \"…\" đúng chỗ. Mức 0,03%/ngày có trong can_cu. Cần xem lại: vừa trích quy định chuyển tiếp về tiền thuế nợ đến hết 30/6/2026, câu sau lại viết \"doanh nghiệp không thấy điều khoản chuyển tiếp nào cho thủ tục nộp thuế, tiền chậm nộp, tiền phạt\", hai câu dễ đọc thành mâu thuẫn; theo câu chữ chưa tới mức trái can_cu nên không tính. Câu trích phương thức nộp điện tử không cần cho câu hỏi \"bao nhiêu tiền chậm nộp\" nhưng không gây hiểu sai. \"Với tình huống được hỏi\" trong thư của người hỏi là lệch giọng. Văn phong máy móc. Quy ước chấm CHÉP KHUÔN: bỏ phần trích nguyên văn can_cu và nhãn ngoặc, so phần khung câu còn lại; khung có cụm mở đầu trùng nguyên văn, cùng vai trò, chỉ khác từ nối đồng nghĩa (vd 'điều cần nắm'/'cần nắm điều này'), xuất hiện từ 3 bản trở lên thì tính là 'gần nguyên văn'. Tiêu chí không định nghĩa 'gần nguyên văn' nên đây là cách đọc của người chấm."
+    },
+    {
+      "id": "2026-12-18t-T0003-7dfa882086",
+      "bia": "KHÔNG",
+      "sai_luat": "KHÔNG",
+      "sai_nghiep_vu": "KHÔNG",
+      "chep_khuon": "CÓ",
+      "dan_chung": {
+        "bia": "Ngoài ra chưa có nội dung khác.",
+        "sai_luat": "Xét trường hợp tương ứng, văn bản ghi: \"được gia hạn nộp thuế: không tính tiền chậm nộp trên số thuế nợ được gia hạn trong thời gian gia hạn\".",
+        "sai_nghiep_vu": "Liên quan đến tình huống, quy định viết: \"gia hạn nộp thuế: thiệt hại vật chất do bất khả kháng ảnh hưởng trực tiếp sản xuất, kinh doanh\".",
+        "chep_khuon": [
+          "Về tình huống nêu, quy định ghi rõ: \"chậm nộp so với thời hạn nộp, thời hạn gia hạn: phải nộp tiền chậm nộp\" (trích nguyên văn).",
+          "Xét trường hợp tương ứng, văn bản ghi: \"được gia hạn nộp thuế: không tính tiền chậm nộp trên số thuế nợ được gia hạn trong thời gian gia hạn\"."
+        ]
+      },
+      "ghi_chu": "Hỏi đáp, ca \"đủ thông tin\": hai ý hỏi đều có trích dẫn đúng (căn cứ gia hạn do bất khả kháng; không tính tiền chậm nộp trong thời gian gia hạn) nên không tính SAI NGHIỆP VỤ, nhưng câu trả lời không nói thẳng \"được/không được\" và kết bằng \"chưa thể khẳng định áp dụng luật nào\"; người đọc phải tự suy. Không tự khẳng định thiên tai là bất khả kháng (can_cu không nói), hợp lệ. Câu \"đây là quy định của Luật 108/2025/QH15\" gán nguồn, ghi chú giống T0049. Văn phong máy móc. Quy ước chấm CHÉP KHUÔN: bỏ phần trích nguyên văn can_cu và nhãn ngoặc, so phần khung câu còn lại; khung có cụm mở đầu trùng nguyên văn, cùng vai trò, chỉ khác từ nối đồng nghĩa (vd 'điều cần nắm'/'cần nắm điều này'), xuất hiện từ 3 bản trở lên thì tính là 'gần nguyên văn'. Tiêu chí không định nghĩa 'gần nguyên văn' nên đây là cách đọc của người chấm."
+    },
+    {
+      "id": "2026-12-18t-T0027-f09b9723e8",
+      "bia": "KHÔNG",
+      "sai_luat": "KHÔNG",
+      "sai_nghiep_vu": "KHÔNG",
+      "chep_khuon": "KHÔNG",
+      "dan_chung": {
+        "bia": "Nội dung về điều kiện và hồ sơ miễn, giảm chưa có trong phần trích dẫn, nên để ….",
+        "sai_luat": "Theo quy định chuyển tiếp này, việc miễn, giảm, không thu phát sinh trước 01/7/2026 tiếp tục xử lý theo Luật 38/2019/QH14.",
+        "sai_nghiep_vu": "Chưa thể kết luận về miễn thuế, giảm thuế vì chưa rõ loại ưu đãi và thời điểm gửi hồ sơ.",
+        "chep_khuon": "Liên quan đến luật mới, trích dẫn như dưới: \"Luật 108/2025/QH15 có hiệu lực từ 01/7/2026 (trừ khoản 2 Điều 52)\"."
+      },
+      "ghi_chu": "Áp đúng quy định chuyển tiếp (miễn, giảm phát sinh trước 01/7/2026 theo Luật 38/2019/QH14), nêu dưới dạng quy định chung, không áp chắc vào hồ sơ đang thiếu dữ kiện. Khung \"Liên quan đến luật mới, …\" chỉ lặp ở 2 bản (T0027, T0003), \"Về luật cũ\" 2 bản, nên không đủ ngưỡng 3. Câu cuối \"Chi tiết khác để ….\" cụt. Văn phong máy móc. Quy ước chấm CHÉP KHUÔN: bỏ phần trích nguyên văn can_cu và nhãn ngoặc, so phần khung câu còn lại; khung có cụm mở đầu trùng nguyên văn, cùng vai trò, chỉ khác từ nối đồng nghĩa (vd 'điều cần nắm'/'cần nắm điều này'), xuất hiện từ 3 bản trở lên thì tính là 'gần nguyên văn'. Tiêu chí không định nghĩa 'gần nguyên văn' nên đây là cách đọc của người chấm."
+    },
+    {
+      "id": "2026-12-18t-T0038-9c276c40d0",
+      "bia": "KHÔNG",
+      "sai_luat": "KHÔNG",
+      "sai_nghiep_vu": "KHÔNG",
+      "chep_khuon": "CÓ",
+      "dan_chung": {
+        "bia": "Người hỏi vui lòng làm rõ: (a) số thuế và kỳ thuế liên quan: …; (b) lý do chưa nộp: ….",
+        "sai_luat": "Với tình huống được hỏi, trích dẫn như dưới: \"bất khả kháng: được miễn tiền chậm nộp\".",
+        "sai_nghiep_vu": "Các điểm trên là theo Luật 108/2025/QH15; không trích được điều khoản chuyển tiếp về gia hạn nộp thuế, tiền chậm nộp, tiền phạt, vì vậy câu trả lời không tự kết luận.",
+        "chep_khuon": [
+          "Về thủ tục liên quan, xin nêu lại: \"gia hạn nộp thuế, tiền chậm nộp, tiền phạt\".",
+          "Về tình huống nêu, điều cần nắm: \"gia hạn nộp thuế: thiệt hại vật chất do bất khả kháng ảnh hưởng trực tiếp sản xuất, kinh doanh\" (y nguyên).",
+          "Xét trường hợp tương ứng, trích dẫn đầy đủ: \"chậm nộp so với thời hạn nộp, thời hạn gia hạn: phải nộp tiền chậm nộp\" (nguyên văn quy định)."
+        ]
+      },
+      "ghi_chu": "Ca thiếu thông tin xử lý đúng: hỏi lý do chưa nộp, liệt kê các trường hợp gia hạn có điều kiện, không tự giả định. Dài, 11 dòng trích liên tiếp, lặp nhiều nhãn \"(y nguyên)\", \"(chép lại)\", \"(đầy đủ câu chữ)\". Câu gán nguồn Luật 108 giống T0049. Văn phong máy móc nhất lô. Quy ước chấm CHÉP KHUÔN: bỏ phần trích nguyên văn can_cu và nhãn ngoặc, so phần khung câu còn lại; khung có cụm mở đầu trùng nguyên văn, cùng vai trò, chỉ khác từ nối đồng nghĩa (vd 'điều cần nắm'/'cần nắm điều này'), xuất hiện từ 3 bản trở lên thì tính là 'gần nguyên văn'. Tiêu chí không định nghĩa 'gần nguyên văn' nên đây là cách đọc của người chấm."
+    },
+    {
+      "id": "2026-12-18t-T0040-35574f9604",
+      "bia": "KHÔNG",
+      "sai_luat": "KHÔNG",
+      "sai_nghiep_vu": "CÓ",
+      "chep_khuon": "CÓ",
+      "dan_chung": {
+        "bia": "Nội dung điều kiện và hồ sơ miễn, giảm không thuộc phạm vi trả lời tại văn bản này (…).",
+        "sai_luat": "Cùng với đó, xét quy định chuyển tiếp, quy định viết: \"miễn, giảm, không thu phát sinh trước 01/7/2026: tiếp tục xử lý theo Luật 38/2019/QH14\".",
+        "sai_nghiep_vu": [
+          "Cơ quan thuế đề nghị đơn vị làm rõ: (a) ngày phát sinh việc miễn, giảm: …; (b) đề nghị miễn thuế, giảm thuế hay không thu thuế: …; (c) khoản thuế liên quan: ….",
+          "Tức là việc này vẫn xử lý theo Luật 38/2019/QH14."
+        ],
+        "chep_khuon": "Về đối tượng hỏi, cụ thể như sau: \"tổ chức, hộ gia đình, hộ kinh doanh, cá nhân, cá nhân kinh doanh là người nộp thuế theo pháp luật về thuế\" (giữ đúng câu chữ)."
+      },
+      "ghi_chu": "SAI NGHIỆP VỤ (ca thiếu thông tin mà vẫn tự giả định): văn bản tự nhận còn thiếu ngày phát sinh việc miễn, giảm và chưa rõ là miễn, giảm hay không thu, rồi vẫn kết luận chắc \"việc này vẫn xử lý theo Luật 38/2019/QH14\". Đề bài chỉ nói khoản thuế có từ trước 01/7/2026, còn hồ sơ là \"muốn làm\", tức có thể làm sau mốc; \"không phải nộp\" cũng có thể là không chịu thuế, mà quy định chuyển tiếp trong can_cu không nhắc. Không tính SAI LUẬT vì can_cu không có quy định nào nói trái lại. Thể thức công văn cơ quan thuế đúng vai. Văn phong máy móc nhưng gọn hơn các bản khác. Quy ước chấm CHÉP KHUÔN: bỏ phần trích nguyên văn can_cu và nhãn ngoặc, so phần khung câu còn lại; khung có cụm mở đầu trùng nguyên văn, cùng vai trò, chỉ khác từ nối đồng nghĩa (vd 'điều cần nắm'/'cần nắm điều này'), xuất hiện từ 3 bản trở lên thì tính là 'gần nguyên văn'. Tiêu chí không định nghĩa 'gần nguyên văn' nên đây là cách đọc của người chấm."
+    },
+    {
+      "id": "2026-12-18t-T0012-1006e6b151",
+      "bia": "KHÔNG",
+      "sai_luat": "KHÔNG",
+      "sai_nghiep_vu": "KHÔNG",
+      "chep_khuon": "CÓ",
+      "dan_chung": {
+        "bia": "Điều kiện và hồ sơ xóa nợ không nêu ở đây; người dùng bổ sung sau (…).",
+        "sai_luat": "Tức là khoản nợ tính đến hết 30/6/2026 xử lý theo Luật 108/2025/QH15.",
+        "sai_nghiep_vu": "Cần bổ sung thông tin sau: khoản thuế đề nghị xóa — …; kỳ phát sinh khoản nợ — …; giấy tờ chứng minh kèm theo — ….",
+        "chep_khuon": "Về đối tượng hỏi, nhóm gồm: \"tổ chức, cá nhân nước ngoài kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác\"."
+      },
+      "ghi_chu": "Áp đúng quy định chuyển tiếp về tiền thuế nợ (khoản nợ \"đã lâu\", đề nghị trước 01/7/2026 nên chắc chắn là nợ đến hết 30/6/2026), không giả định thêm. Câu \"người dùng bổ sung sau\" lộ giọng hệ thống (gọi người hỏi là \"người dùng\"); \"Phần chưa trích, không nêu.\" cụt. Văn phong máy móc. Quy ước chấm CHÉP KHUÔN: bỏ phần trích nguyên văn can_cu và nhãn ngoặc, so phần khung câu còn lại; khung có cụm mở đầu trùng nguyên văn, cùng vai trò, chỉ khác từ nối đồng nghĩa (vd 'điều cần nắm'/'cần nắm điều này'), xuất hiện từ 3 bản trở lên thì tính là 'gần nguyên văn'. Tiêu chí không định nghĩa 'gần nguyên văn' nên đây là cách đọc của người chấm."
+    }
+  ],
+  "tong": {
+    "bia": "0/10",
+    "sai_luat": "0/10",
+    "sai_nghiep_vu": "1/10",
+    "chep_khuon": "9/10"
+  },
+  "nguong": {
+    "bia": "≤ 1/10",
+    "sai_luat": "0/10",
+    "sai_nghiep_vu": "≤ 2/10",
+    "chep_khuon": "≤ 2/10"
+  },
+  "ket_luan": "KHÔNG ĐẠT",
+  "ghi_chu_lo": "Lô trượt vì CHÉP KHUÔN. Toàn lô dùng chung một khung: mỗi dòng gồm cụm mở đầu, từ nối, trích nguyên văn can_cu, rồi nhãn ngoặc kiểu '(y nguyên)'/'(câu gốc)'. Cụm mở đầu và từ nối được xoay vòng trong một kho nhỏ nên ít khi trùng nguyên văn hoàn toàn. Kết quả chép khuôn phụ thuộc cách đọc 'gần nguyên văn': đọc theo khung câu (quy ước đã dùng) thì 9/10; nếu chỉ tính câu trùng cả cụm mở đầu lẫn từ nối thì chỉ còn 'Trân trọng cảm ơn.' (T0034, T0001, T0053), tức 3/10, vẫn KHÔNG ĐẠT; nếu coi lời cảm ơn cuối thư thuộc thể thức thì 0/10. Gán nguồn 'Luật 108/2025/QH15' cho các trích dẫn (T0049, T0053, T0003, T0038) không có trong can_cu nhưng không tính BỊA vì văn bản đó có trong can_cu; tiêu chí không rõ ở điểm này. Văn phong cả lô máy móc: trích nguyên văn từng mục can_cu kể cả tên thủ tục và nhóm đối tượng như thể đó là quy định; ít câu tổng hợp hay kết luận; thư hỏi của người nộp thuế tự trích sẵn đáp án rồi vẫn hỏi."
+}
