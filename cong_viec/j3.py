@@ -88,7 +88,8 @@ def co_quan(ca, rd):
         cq, chu_quan, dd, tat = so.upper(), f'UBND {dvhc}', tinh, 'S' + chu_tat(so.replace('Sở ', ''))
     else:
         cq, chu_quan, dd, tat = 'ỦY BAN NHÂN DÂN\nXÃ [TÊN XÃ]', '', '[Tên xã]', 'UBND'   # sửa 18/12: UBND không ghi cơ quan chủ quản
-    ky_hieu = f'…/{tat}-{lv[2]}' if L == 'Công văn' and tat == 'UBND' else (f'…/{tat}' if L == 'Công văn' else f'…/{vt}-{tat}')
+    # sửa 18/12 lô b (AI kiểm C0004): công văn mọi cấp có chữ viết tắt đơn vị soạn thảo hoặc lĩnh vực (PL I Phần I mục II.3.b)
+    ky_hieu = f'…/{tat}-{lv[2]}' if L == 'Công văn' else f'…/{vt}-{tat}'
     return {'co_quan': cq, 'co_quan_chu_quan': chu_quan, 'dia_danh': dd, 'tinh': tinh, 'so_ky_hieu': ky_hieu}
 
 def chon(n):

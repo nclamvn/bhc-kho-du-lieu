@@ -99,5 +99,11 @@
    "bang_chung": "Phụ lục III NĐ 30/2020 ghi \"20. Bản thỏa thuận BTT\" (so_thuoc_tinh/snapshots/nd30_phu_luc.layout.txt dòng 706; nd30_2020.ocr.txt dòng 1946; claim loai_van_ban:20)",
    "xu_ly": "giữ kết luận KHÔNG ĐẠT của lô theo luật (không chấm lại cho qua); ghi nhận người chấm sai ở điểm này"
   }
+ ],
+ "tranh_chap_cap_nhat": [
+  {
+   "ngay": "2026-12-18",
+   "noi_dung": "Người chấm độc lập lô 2026-12-18b đối chiếu claims loai_van_ban (PL III NĐ 30: \"20. Bản thỏa thuận BTT\") xác nhận BTT đúng; lỗi C0076 của lô này là chấm sai. Bỏ lỗi đó thì sai nghiệp vụ 2/10 = ngưỡng. KHÔNG tự lật kết luận sau khi đo; ghi để người nghiệm thu quyết."
+  }
  ]
 }
