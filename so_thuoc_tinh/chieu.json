@@ -840,5 +840,415 @@
     "tham_quyen_ban_hanh:19"
    ]
   }
+ ],
+ "thue.doi_tuong_nop_thue": [
+  {
+   "gia_tri": "tổ chức, hộ gia đình, hộ kinh doanh, cá nhân, cá nhân kinh doanh là người nộp thuế theo pháp luật về thuế",
+   "claim": [
+    "thue.doi_tuong_nop_thue:01"
+   ]
+  },
+  {
+   "gia_tri": "tổ chức, cá nhân nước ngoài kinh doanh hoặc có thu nhập phát sinh tại Việt Nam",
+   "claim": [
+    "thue.doi_tuong_nop_thue:02"
+   ]
+  },
+  {
+   "gia_tri": "tổ chức, cá nhân nước ngoài kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác",
+   "claim": [
+    "thue.doi_tuong_nop_thue:03"
+   ]
+  },
+  {
+   "gia_tri": "tổ chức, hộ gia đình, hộ kinh doanh, cá nhân nộp khoản thu khác thuộc ngân sách nhà nước",
+   "claim": [
+    "thue.doi_tuong_nop_thue:04"
+   ]
+  },
+  {
+   "gia_tri": "tổ chức, cá nhân khấu trừ, nộp thay số thuế đã khấu trừ",
+   "claim": [
+    "thue.doi_tuong_nop_thue:05"
+   ]
+  }
+ ],
+ "thue.trach_nhiem_khai": [
+  {
+   "gia_tri": "người nộp thuế tự khai và tự tính số thuế phải nộp",
+   "claim": [
+    "thue.trach_nhiem_khai:01"
+   ]
+  },
+  {
+   "gia_tri": "cơ quan quản lý thuế tính thuế, thông báo thuế (trường hợp Chính phủ quy định)",
+   "claim": [
+    "thue.trach_nhiem_khai:02"
+   ]
+  },
+  {
+   "gia_tri": "tổ chức, cá nhân nước ngoài trên nền tảng số: trực tiếp hoặc ủy quyền khai, nộp tại Việt Nam",
+   "claim": [
+    "thue.trach_nhiem_khai:03"
+   ]
+  },
+  {
+   "gia_tri": "tổ chức, cá nhân khấu trừ: khấu trừ thuế và khai, nộp số thuế đã khấu trừ",
+   "claim": [
+    "thue.trach_nhiem_khai:04"
+   ]
+  },
+  {
+   "gia_tri": "tổ chức, cá nhân khai thay, nộp thay cho người nộp thuế",
+   "claim": [
+    "thue.trach_nhiem_khai:05"
+   ]
+  },
+  {
+   "gia_tri": "hộ, cá nhân kinh doanh có doanh thu thuộc diện không chịu, không phải nộp thuế GTGT, TNCN: thông báo doanh thu thực tế",
+   "claim": [
+    "thue.trach_nhiem_khai:06"
+   ]
+  },
+  {
+   "gia_tri": "hộ, cá nhân kinh doanh có doanh thu chịu thuế: tự xác định số thuế GTGT, TNCN phải nộp",
+   "claim": [
+    "thue.trach_nhiem_khai:07"
+   ]
+  },
+  {
+   "gia_tri": "hộ, cá nhân kinh doanh dùng hóa đơn điện tử: Hệ thống thông tin quản lý thuế tự tạo lập tờ khai để hỗ trợ",
+   "claim": [
+    "thue.trach_nhiem_khai:08"
+   ]
+  },
+  {
+   "gia_tri": "hộ, cá nhân kinh doanh trên nền tảng có chức năng đặt hàng và thanh toán: chủ quản nền tảng khấu trừ, khai thay, nộp thay",
+   "claim": [
+    "thue.trach_nhiem_khai:09"
+   ]
+  },
+  {
+   "gia_tri": "hộ, cá nhân kinh doanh trên nền tảng không có chức năng đặt hàng và thanh toán: trực tiếp khai, tính, nộp thuế",
+   "claim": [
+    "thue.trach_nhiem_khai:10"
+   ]
+  }
+ ],
+ "thue.thu_tuc": [
+  {
+   "gia_tri": "đăng ký thuế (lần đầu, thay đổi thông tin, tạm ngừng, chấm dứt hiệu lực, khôi phục mã số thuế)",
+   "claim": [
+    "thue.thu_tuc:01"
+   ]
+  },
+  {
+   "gia_tri": "khai thuế, tính thuế, khấu trừ thuế",
+   "claim": [
+    "thue.thu_tuc:02"
+   ]
+  },
+  {
+   "gia_tri": "nộp thuế, tiền chậm nộp, tiền phạt",
+   "claim": [
+    "thue.thu_tuc:03"
+   ]
+  },
+  {
+   "gia_tri": "ấn định thuế",
+   "claim": [
+    "thue.thu_tuc:04"
+   ]
+  },
+  {
+   "gia_tri": "khai bổ sung hồ sơ khai thuế có sai, sót",
+   "claim": [
+    "thue.thu_tuc:05"
+   ]
+  },
+  {
+   "gia_tri": "gia hạn nộp hồ sơ khai thuế (bất khả kháng)",
+   "claim": [
+    "thue.thu_tuc:06"
+   ]
+  },
+  {
+   "gia_tri": "gia hạn nộp thuế, tiền chậm nộp, tiền phạt",
+   "claim": [
+    "thue.thu_tuc:07"
+   ]
+  },
+  {
+   "gia_tri": "xử lý tiền thuế, tiền chậm nộp, tiền phạt nộp thừa",
+   "claim": [
+    "thue.thu_tuc:08"
+   ]
+  },
+  {
+   "gia_tri": "hoàn thuế: người nộp thuế lập, gửi hồ sơ hoàn thuế cho cơ quan quản lý thuế có thẩm quyền",
+   "claim": [
+    "thue.thu_tuc:09"
+   ]
+  },
+  {
+   "gia_tri": "hoàn thuế: thủ trưởng cơ quan quản lý thuế quyết định, cơ quan thuế quyết định khi hoàn thuế tự động",
+   "claim": [
+    "thue.thu_tuc:10"
+   ]
+  },
+  {
+   "gia_tri": "miễn thuế, giảm thuế, không thu thuế, không chịu thuế: người nộp thuế lập, gửi hồ sơ",
+   "claim": [
+    "thue.thu_tuc:11"
+   ]
+  },
+  {
+   "gia_tri": "khoanh tiền thuế nợ",
+   "claim": [
+    "thue.thu_tuc:12"
+   ]
+  },
+  {
+   "gia_tri": "xóa tiền thuế nợ",
+   "claim": [
+    "thue.thu_tuc:13"
+   ]
+  }
+ ],
+ "thue.thoi_han": [
+  {
+   "gia_tri": "thời hạn nộp hồ sơ khai thuế và kỳ tính thuế: Luật giao Chính phủ quy định (Luật không nêu số ngày)",
+   "claim": [
+    "thue.thoi_han:01"
+   ]
+  },
+  {
+   "gia_tri": "thời hạn khai thuế sử dụng đất nông nghiệp, phi nông nghiệp và khoản thu khác: Bộ trưởng Bộ Tài chính quy định",
+   "claim": [
+    "thue.thoi_han:02"
+   ]
+  },
+  {
+   "gia_tri": "thời hạn đăng ký thuế: theo quy định của Chính phủ",
+   "claim": [
+    "thue.thoi_han:03"
+   ]
+  },
+  {
+   "gia_tri": "nộp thuế khi tự tính: chậm nhất ngày cuối cùng của thời hạn nộp hồ sơ khai thuế",
+   "claim": [
+    "thue.thoi_han:04"
+   ]
+  },
+  {
+   "gia_tri": "nộp thuế khi khai bổ sung: thời hạn nộp hồ sơ khai của kỳ tính thuế có sai, sót",
+   "claim": [
+    "thue.thoi_han:05"
+   ]
+  },
+  {
+   "gia_tri": "tạm nộp theo quý: thời hạn nộp theo quy định của Chính phủ",
+   "claim": [
+    "thue.thoi_han:06"
+   ]
+  },
+  {
+   "gia_tri": "cơ quan quản lý thuế tính thuế, thông báo, quyết định: thời hạn ghi trên thông báo, quyết định",
+   "claim": [
+    "thue.thoi_han:07"
+   ]
+  },
+  {
+   "gia_tri": "hàng hóa xuất khẩu, nhập khẩu: thời hạn nộp theo Luật Thuế xuất khẩu, thuế nhập khẩu",
+   "claim": [
+    "thue.thoi_han:08"
+   ]
+  },
+  {
+   "gia_tri": "gia hạn nộp hồ sơ khai theo tháng, quý, năm, từng lần phát sinh: không quá 30 ngày kể từ ngày hết thời hạn",
+   "claim": [
+    "thue.thoi_han:09"
+   ]
+  },
+  {
+   "gia_tri": "gia hạn nộp hồ sơ khai quyết toán: không quá 60 ngày kể từ ngày hết thời hạn",
+   "claim": [
+    "thue.thoi_han:10"
+   ]
+  },
+  {
+   "gia_tri": "khai bổ sung hồ sơ có sai, sót: trong 05 năm kể từ ngày hết thời hạn nộp hồ sơ khai của kỳ có sai, sót",
+   "claim": [
+    "thue.thoi_han:11"
+   ]
+  },
+  {
+   "gia_tri": "cơ quan quản lý thuế tự xác định, thông báo tiền chậm nộp sau 30 ngày kể từ ngày nộp tiền thuế nếu người nộp thuế chưa xác định",
+   "claim": [
+    "thue.thoi_han:12"
+   ]
+  },
+  {
+   "gia_tri": "cơ quan quản lý thuế thông báo tiền thuế nợ sau 30 ngày kể từ ngày hết thời hạn nộp mà chưa nộp",
+   "claim": [
+    "thue.thoi_han:13"
+   ]
+  }
+ ],
+ "thue.tinh_huong": [
+  {
+   "gia_tri": "chậm nộp so với thời hạn nộp, thời hạn gia hạn: phải nộp tiền chậm nộp",
+   "claim": [
+    "thue.tinh_huong:01"
+   ]
+  },
+  {
+   "gia_tri": "khai bổ sung làm tăng số thuế phải nộp hoặc giảm số đã miễn, giảm, hoàn: phải nộp tiền chậm nộp",
+   "claim": [
+    "thue.tinh_huong:02"
+   ]
+  },
+  {
+   "gia_tri": "tổ chức khấu trừ, nộp thay nộp thiếu hoặc trễ hạn: nộp tiền chậm nộp thay người nộp thuế",
+   "claim": [
+    "thue.tinh_huong:03"
+   ]
+  },
+  {
+   "gia_tri": "mức tiền chậm nộp: 0,03%/ngày trên số tiền chậm nộp (cơ quan thuế và cơ quan hải quan)",
+   "claim": [
+    "thue.tinh_huong:04"
+   ]
+  },
+  {
+   "gia_tri": "bất khả kháng: thiệt hại vật chất do thiên tai, thảm họa, dịch bệnh, hỏa hoạn, tai nạn bất ngờ",
+   "claim": [
+    "thue.tinh_huong:05"
+   ]
+  },
+  {
+   "gia_tri": "gia hạn nộp thuế: thiệt hại vật chất do bất khả kháng ảnh hưởng trực tiếp sản xuất, kinh doanh",
+   "claim": [
+    "thue.tinh_huong:06"
+   ]
+  },
+  {
+   "gia_tri": "gia hạn nộp thuế: ngừng hoạt động do di dời cơ sở theo yêu cầu của cơ quan nhà nước",
+   "claim": [
+    "thue.tinh_huong:07"
+   ]
+  },
+  {
+   "gia_tri": "gia hạn nộp thuế: trường hợp đặc biệt do Chính phủ quy định",
+   "claim": [
+    "thue.tinh_huong:08"
+   ]
+  },
+  {
+   "gia_tri": "được gia hạn nộp thuế: không tính tiền chậm nộp trên số thuế nợ được gia hạn trong thời gian gia hạn",
+   "claim": [
+    "thue.tinh_huong:09"
+   ]
+  },
+  {
+   "gia_tri": "bất khả kháng: được miễn tiền chậm nộp",
+   "claim": [
+    "thue.tinh_huong:10"
+   ]
+  },
+  {
+   "gia_tri": "đang khiếu nại, khởi kiện: vẫn phải nộp đủ tiền thuế, trừ khi có quyết định tạm đình chỉ",
+   "claim": [
+    "thue.tinh_huong:11"
+   ]
+  }
+ ],
+ "thue.phuong_thuc_nop": [
+  {
+   "gia_tri": "nộp điện tử (Hệ thống thông tin quản lý thuế, dịch vụ công Kho bạc, dịch vụ thanh toán điện tử có kết nối)",
+   "claim": [
+    "thue.phuong_thuc_nop:01"
+   ]
+  },
+  {
+   "gia_tri": "nộp trực tiếp (tổ chức thanh toán có kết nối, cơ quan quản lý thuế, tổ chức được ủy nhiệm thu)",
+   "claim": [
+    "thue.phuong_thuc_nop:02"
+   ]
+  },
+  {
+   "gia_tri": "ngày nộp (điện tử): ngày trích tiền từ tài khoản, ghi trên chứng từ nộp tiền",
+   "claim": [
+    "thue.phuong_thuc_nop:03"
+   ]
+  },
+  {
+   "gia_tri": "ngày nộp (trực tiếp): ngày thu tiền, ghi nhận trên chứng từ thu tiền",
+   "claim": [
+    "thue.phuong_thuc_nop:04"
+   ]
+  },
+  {
+   "gia_tri": "đồng tiền khai, tính, nộp: Đồng Việt Nam (ngoại tệ theo trường hợp Chính phủ quy định)",
+   "claim": [
+    "thue.phuong_thuc_nop:05"
+   ]
+  },
+  {
+   "gia_tri": "nộp theo mã định danh khoản phải nộp khi cơ quan quản lý thuế đã cung cấp",
+   "claim": [
+    "thue.phuong_thuc_nop:06"
+   ]
+  }
+ ],
+ "thue.moc_hieu_luc": [
+  {
+   "gia_tri": "Luật 108/2025/QH15 có hiệu lực từ 01/7/2026 (trừ khoản 2 Điều 52)",
+   "claim": [
+    "thue.moc_hieu_luc:01"
+   ]
+  },
+  {
+   "gia_tri": "Điều 13 (hộ, cá nhân kinh doanh) và hóa đơn điện tử của hộ, cá nhân kinh doanh: hiệu lực từ 01/01/2026",
+   "claim": [
+    "thue.moc_hieu_luc:02"
+   ]
+  },
+  {
+   "gia_tri": "Luật Quản lý thuế 38/2019/QH14 (sửa bởi Luật 56/2024/QH15) hết hiệu lực từ 01/7/2026, trừ chuyển tiếp",
+   "claim": [
+    "thue.moc_hieu_luc:03"
+   ]
+  },
+  {
+   "gia_tri": "Điều 51 Luật 38/2019/QH14 hết hiệu lực từ 01/01/2026",
+   "claim": [
+    "thue.moc_hieu_luc:04"
+   ]
+  },
+  {
+   "gia_tri": "miễn, giảm, không thu phát sinh trước 01/7/2026: tiếp tục xử lý theo Luật 38/2019/QH14",
+   "claim": [
+    "thue.moc_hieu_luc:05"
+   ]
+  },
+  {
+   "gia_tri": "tiền thuế nợ đến hết 30/6/2026: xử lý theo Luật 108/2025/QH15",
+   "claim": [
+    "thue.moc_hieu_luc:06"
+   ]
+  },
+  {
+   "gia_tri": "cuộc kiểm tra có quyết định trước 01/7/2026, chưa kết luận: tiếp tục theo Luật 38/2019/QH14",
+   "claim": [
+    "thue.moc_hieu_luc:07"
+   ]
+  },
+  {
+   "gia_tri": "giao dịch điện tử toàn bộ trong quản lý thuế: hoàn thành trước 01/01/2027 theo lộ trình Bộ trưởng Bộ Tài chính",
+   "claim": [
+    "thue.moc_hieu_luc:08"
+   ]
+  }
  ]
 }
