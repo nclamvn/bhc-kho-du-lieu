@@ -1,0 +1,27 @@
+{
+ "phien_ban": 1,
+ "mien": ["van_ban_hanh_chinh", "van_ban_quy_pham_phap_luat"],
+ "nguon_duoc_phep": {
+  "vanban.chinhphu.vn": "chỉ mục và tệp văn bản công khai của Chính phủ; 1 yêu cầu/giây",
+  "datafiles.chinhphu.vn": "tệp PDF đi kèm chỉ mục trên",
+  "congbao.chinhphu.vn": "Công báo; văn bản quy phạm",
+  "vanban.vcci.com.vn": "bản PDF Phụ lục NĐ 30/2020 (nguồn thuộc tính)"
+ },
+ "nguon_cam": ["kho v7 của VBHC (chưa công bố)", "văn bản của khách hàng", "vbpl.vn, thuvienphapluat.vn (chặn 403: không vượt)"],
+ "lich": {"J1": "hàng tuần", "J2": "hàng ngày", "J3": "hàng tuần"},
+ "J3": {"so_ca_moi_luot": 50, "mo_rong_khi": "2 lượt liền AI kiểm đạt", "so_ca_toi_da": 200},
+ "ma_tran": {
+  "chieu_dung": ["loai_van_ban", "cap_ban_hanh", "cap_chinh_quyen", "tham_quyen_ky", "do_khan", "pham_vi_luu_hanh",
+                 "phu_luc", "kieu_trinh_bay", "noi_nhan", "linh_vuc", "dau_vao"],
+  "chieu_noi_bo": {
+   "linh_vuc": ["tổ chức bộ máy, cán bộ", "tài chính, ngân sách", "đất đai, tài nguyên, môi trường", "xây dựng, giao thông",
+                "giáo dục, đào tạo", "y tế", "nông nghiệp", "công thương, đầu tư", "phòng chống thiên tai", "an ninh, trật tự",
+                "khoa học, công nghệ, chuyển đổi số", "văn hóa, xã hội"],
+   "dau_vao": ["ý chỉ đạo đủ (chủ thể, việc, hạn)", "ý chỉ đạo thiếu (cần để trống chỗ)", "bút phê trên văn bản đến"]
+  },
+  "ghi_chu_noi_bo": "linh_vuc và dau_vao là phân loại nội bộ (INT), không có căn cứ pháp lý; lấy từ khảo sát kho v4 và thiết kế v8 của VBHC"
+ },
+ "trong_so_loai_tu_kho_that": {"Công văn": 2391, "Thông báo": 1362, "Quyết định (cá biệt)": 1054, "Công điện": 529,
+   "Nghị quyết (cá biệt)": 457, "Chỉ thị": 262, "Kế hoạch": 91, "Báo cáo": 42, "Hướng dẫn": 6,
+   "_nguon": "vbhc-benchmark data/audit_stats_v4.json giu_theo_loai (6.294 văn bản)"}
+}

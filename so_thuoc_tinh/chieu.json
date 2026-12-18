@@ -1,0 +1,356 @@
+{
+ "loai_van_ban": [
+  {
+   "gia_tri": "Nghị quyết (cá biệt)",
+   "claim": [
+    "loai_van_ban:01"
+   ]
+  },
+  {
+   "gia_tri": "Quyết định (cá biệt)",
+   "claim": [
+    "loai_van_ban:02"
+   ]
+  },
+  {
+   "gia_tri": "Chỉ thị",
+   "claim": [
+    "loai_van_ban:03"
+   ]
+  },
+  {
+   "gia_tri": "Quy chế",
+   "claim": [
+    "loai_van_ban:04"
+   ]
+  },
+  {
+   "gia_tri": "Quy định",
+   "claim": [
+    "loai_van_ban:05"
+   ]
+  },
+  {
+   "gia_tri": "Thông cáo",
+   "claim": [
+    "loai_van_ban:06"
+   ]
+  },
+  {
+   "gia_tri": "Thông báo",
+   "claim": [
+    "loai_van_ban:07"
+   ]
+  },
+  {
+   "gia_tri": "Hướng dẫn",
+   "claim": [
+    "loai_van_ban:08"
+   ]
+  },
+  {
+   "gia_tri": "Chương trình",
+   "claim": [
+    "loai_van_ban:09"
+   ]
+  },
+  {
+   "gia_tri": "Kế hoạch",
+   "claim": [
+    "loai_van_ban:10"
+   ]
+  },
+  {
+   "gia_tri": "Phương án",
+   "claim": [
+    "loai_van_ban:11"
+   ]
+  },
+  {
+   "gia_tri": "Đề án",
+   "claim": [
+    "loai_van_ban:12"
+   ]
+  },
+  {
+   "gia_tri": "Dự án",
+   "claim": [
+    "loai_van_ban:13"
+   ]
+  },
+  {
+   "gia_tri": "Báo cáo",
+   "claim": [
+    "loai_van_ban:14"
+   ]
+  },
+  {
+   "gia_tri": "Biên bản",
+   "claim": [
+    "loai_van_ban:15"
+   ]
+  },
+  {
+   "gia_tri": "Tờ trình",
+   "claim": [
+    "loai_van_ban:16"
+   ]
+  },
+  {
+   "gia_tri": "Hợp đồng",
+   "claim": [
+    "loai_van_ban:17"
+   ]
+  },
+  {
+   "gia_tri": "Công điện",
+   "claim": [
+    "loai_van_ban:18"
+   ]
+  },
+  {
+   "gia_tri": "Bản ghi nhớ",
+   "claim": [
+    "loai_van_ban:19"
+   ]
+  },
+  {
+   "gia_tri": "Bản thỏa thuận",
+   "claim": [
+    "loai_van_ban:20"
+   ]
+  },
+  {
+   "gia_tri": "Giấy ủy quyền",
+   "claim": [
+    "loai_van_ban:21"
+   ]
+  },
+  {
+   "gia_tri": "Giấy mời",
+   "claim": [
+    "loai_van_ban:22"
+   ]
+  },
+  {
+   "gia_tri": "Giấy giới thiệu",
+   "claim": [
+    "loai_van_ban:23"
+   ]
+  },
+  {
+   "gia_tri": "Giấy nghỉ phép",
+   "claim": [
+    "loai_van_ban:24"
+   ]
+  },
+  {
+   "gia_tri": "Phiếu gửi",
+   "claim": [
+    "loai_van_ban:25"
+   ]
+  },
+  {
+   "gia_tri": "Phiếu chuyển",
+   "claim": [
+    "loai_van_ban:26"
+   ]
+  },
+  {
+   "gia_tri": "Phiếu báo",
+   "claim": [
+    "loai_van_ban:27"
+   ]
+  },
+  {
+   "gia_tri": "Công văn",
+   "claim": [
+    "loai_van_ban:28"
+   ]
+  }
+ ],
+ "tham_quyen_ky": [
+  {
+   "gia_tri": "TM.",
+   "claim": [
+    "tham_quyen_ky:01"
+   ]
+  },
+  {
+   "gia_tri": "Q.",
+   "claim": [
+    "tham_quyen_ky:02"
+   ]
+  },
+  {
+   "gia_tri": "KT.",
+   "claim": [
+    "tham_quyen_ky:03"
+   ]
+  },
+  {
+   "gia_tri": "TL.",
+   "claim": [
+    "tham_quyen_ky:04"
+   ]
+  },
+  {
+   "gia_tri": "TUQ.",
+   "claim": [
+    "tham_quyen_ky:05"
+   ]
+  },
+  {
+   "gia_tri": "ký trực tiếp (không ghi quyền hạn)",
+   "claim": [
+    "tham_quyen_ky:06"
+   ]
+  }
+ ],
+ "do_khan": [
+  {
+   "gia_tri": "không khẩn",
+   "claim": [
+    "do_khan:01"
+   ]
+  },
+  {
+   "gia_tri": "khẩn",
+   "claim": [
+    "do_khan:02"
+   ]
+  },
+  {
+   "gia_tri": "thượng khẩn",
+   "claim": [
+    "do_khan:03"
+   ]
+  },
+  {
+   "gia_tri": "hỏa tốc",
+   "claim": [
+    "do_khan:04"
+   ]
+  }
+ ],
+ "pham_vi_luu_hanh": [
+  {
+   "gia_tri": "không giới hạn",
+   "claim": [
+    "pham_vi_luu_hanh:01"
+   ]
+  },
+  {
+   "gia_tri": "XEM XONG TRẢ LẠI",
+   "claim": [
+    "pham_vi_luu_hanh:02"
+   ]
+  },
+  {
+   "gia_tri": "LƯU HÀNH NỘI BỘ",
+   "claim": [
+    "pham_vi_luu_hanh:03"
+   ]
+  }
+ ],
+ "phu_luc": [
+  {
+   "gia_tri": "không có phụ lục",
+   "claim": [
+    "phu_luc:01"
+   ]
+  },
+  {
+   "gia_tri": "một phụ lục",
+   "claim": [
+    "phu_luc:02"
+   ]
+  },
+  {
+   "gia_tri": "từ hai phụ lục (đánh số La Mã)",
+   "claim": [
+    "phu_luc:03"
+   ]
+  }
+ ],
+ "kieu_trinh_bay": [
+  {
+   "gia_tri": "khổ dọc",
+   "claim": [
+    "kieu_trinh_bay:01"
+   ]
+  },
+  {
+   "gia_tri": "khổ ngang (có bảng, biểu)",
+   "claim": [
+    "kieu_trinh_bay:02"
+   ]
+  }
+ ],
+ "noi_nhan": [
+  {
+   "gia_tri": "Kính gửi một nơi (cùng dòng)",
+   "claim": [
+    "noi_nhan:01"
+   ]
+  },
+  {
+   "gia_tri": "Kính gửi nhiều nơi (gạch đầu dòng)",
+   "claim": [
+    "noi_nhan:02"
+   ]
+  },
+  {
+   "gia_tri": "chỉ khối Nơi nhận",
+   "claim": [
+    "noi_nhan:03"
+   ]
+  }
+ ],
+ "cap_chinh_quyen": [
+  {
+   "gia_tri": "ba cấp (trước 01/7/2025)",
+   "claim": [
+    "cap_chinh_quyen:01"
+   ]
+  },
+  {
+   "gia_tri": "hai cấp tỉnh và xã (từ 01/7/2025)",
+   "claim": [
+    "cap_chinh_quyen:02"
+   ]
+  }
+ ],
+ "cap_ban_hanh": [
+  {
+   "gia_tri": "Chính phủ, Thủ tướng Chính phủ",
+   "claim": [
+    "cap_ban_hanh:01"
+   ]
+  },
+  {
+   "gia_tri": "Bộ, cơ quan ngang bộ",
+   "claim": [
+    "cap_ban_hanh:02"
+   ]
+  },
+  {
+   "gia_tri": "UBND tỉnh, thành phố trực thuộc TW",
+   "claim": [
+    "cap_ban_hanh:03"
+   ]
+  },
+  {
+   "gia_tri": "Sở, ban, ngành thuộc tỉnh",
+   "claim": [
+    "cap_ban_hanh:04"
+   ]
+  },
+  {
+   "gia_tri": "UBND cấp xã",
+   "claim": [
+    "cap_ban_hanh:05"
+   ]
+  }
+ ]
+}

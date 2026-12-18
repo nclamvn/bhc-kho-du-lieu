@@ -1,0 +1,398 @@
+Cơ quan: VĂN PHÒNG CHÍNH PHÙ `
+
+Người ký: CỤC THÔNG TIN VÀ. TRUYÊN HÔNG CHÍNH PHÙ
+Email: thongtinchinhphu(chinhphu.v
+Thời gian ký: 17.12.2026 10:39:45 307:00,
+
+®‹‹ quan phát hành: VĂN PHÒNG CHÍNH PHỦ
+
+M
+
+THỦ TƯỚNG CHÍNH PHỦ CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+—--- Độc lập - Tự do - Hạnh phúc
+
+Số: 226] /QĐ-TTg Hà Nội, ngày 16. tháng 12 năm 2026
+
+QUYÉT ĐỊNH
+Phê duyệt Đề án “Triển khai, cấp chữ ký số tập trung trên nền táng định danh
+quốc gia VNeID giai đoạn 2026 - 2030, tầm nhìn đến năm 2035”
+
+THỦ TƯỚNG CHÍNH PHỦ
+
+Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;
+Căn cứ Luật Giao dịch điện tử ngày 22 tháng 6 năm 2023,
+Căn cứ Luật Căn cước số 26/2023/QH15 ngày 27 tháng l1 năm 2023
+được sửa đổi, bồ sung bởi Luật số 118/2025/QH15 ngày 10 tháng 12 năm 2025;
+Căn cứ Luật Dữ liệu ngày 30 tháng 11 năm 2024;
+Căn cứ Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 ngày 26 tháng 06
+năm 2025;
+Căn cứ Luật Chuyển đổi số ngày 11 tháng 12 năm 2025;
+Căn cứ Luật Định danh và xác thực điện tử số 43/2026/QH16 ngày 20
+tháng 11 năm 2026,
+
+Căn cứ Nghị quyết SỐ 6. 22/202ớ/NQ- CP ngày 09 tháng 7 năm 2026 của
+Chính phủ về phát triển Đồng đân số;
+
+Căn cứ Nghị định số 23/2025/NĐ-CP ngày 21 tháng 02 năm 2025 của
+Chính phủ quy định về chữ “ điện tử và dịch vụ tin cậy;
+
+Căn cứ Nghị định số 69/2024/NĐ-CP ngày 25 tháng 6 năm 2024 được
+sửa đổi, bồ sung bởi ghi định số 320/2026/NĐ-CP ngày 13 tháng 8 năm 2026
+của Chính phủ quy định về định danh và xác thực điện tử;
+
+Căn cứ Nghị quyết số 357-NƠ/TW ngày 22 tháng 12 năm 2024 của Bộ
+Chính trị về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển
+đổi số quốc gia;
+
+Căn cứ Chương trình số 02- CTr/BCĐTW ngày 02 tháng 02 năm 2026 của
+Ban Chỉ đạo Trung ương về Ề phát triển khoa học, công nghệ, đổi mới sáng tạo và
+chuyển đổi số;
+
+Căn cứ Nghị quyết số 11/NQ-CP ngày 14 tháng 01 năm 2026 của Chính
+phủ sửa đổi, bổ sung, cập nhật Nghị quyết số 7INQ-CP ngày 01 tháng 4 năm
+2025 của Chính phủ sửa đổi, bồ sung, cập nhật Chương trình hành động của
+Chính phủ thực. hiện Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của
+Bộ Chính trị về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và
+chuyển đổi số quốc gia;
+
+
+2
+
+Căn cứ Quyết định số 11/QĐ-BCĐCP ngày 27 tháng 02 năm 2026 của
+Ban Chỉ đạo của Chính phủ về phát triển khoa học, công nghệ, đổi mới sáng
+tạo, chuyển đổi số và Đề án 06 ban hành Kế hoạch hoạt động năm 2026 của
+Ban Chỉ đạo của Chính phủ về phát triển khoa học, công nghệ, đổi mới sáng
+tạo, chuyển đổi số và Đề án 06;
+
+Theo đề nghị của Bộ trưởng Bộ Công an tại Tò trình số 622/TTr-BCA
+ngày 01 tháng 10 năm 2026 và Báo cáo số 2355/BC-BCA-C06 ngày 10 tháng
+11 năm 2026.
+
+QUYÉT ĐỊNH:
+
+Điều 1. Phê duyệt Đề án “Triển khai, cấp chữ ký số tập trung trên nền tảng
+định danh quốc gia VNeID giai đoạn 2026 - 2030, tầm nhìn đến năm 2035” (sau
+đây gọi là Đề án) với các nội dung sau đây:
+
+I. QUAN ĐIÊM
+
+1. Bám sát chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà
+nước về phát triển khoa học, công nghệ, đối mới sáng tạo, chuyển đổi số quốc
+gia; xác định tài khoản định danh điện tử cùng với chữ ký số là nền tảng, công
+cụ thiết yếu để cơ quan, tổ chức, cá nhân thực hiện giao dịch điện tử an toàn, tin
+cậy.
+
+2. Người dân là trung tâm, động lực của chuyển đổi số quốc gia, bảo đảm
+công dân đủ điều kiện được đăng ký, cấp và sử dụng miễn phí chữ ký số cá nhân
+trên nền tảng định danh quốc gia VNeID để thực hiện thủ tục hành chính, dịch vụ
+công và các giao dịch điện tử hợp pháp khác theo nhu cầu. Tạo thuận lợi để tổ
+chức, cá nhân lựa chọn sử dụng dịch vụ của các tổ chức cung cấp dịch vụ chứng
+thực chữ ký số công cộng theo quy định. Quan tâm, hỗ trợ người yếu thế, người
+hạn chế về kỹ năng số, bảo đảm tiếp cận công bằng.
+
+3. Thiết lập và vận hành Nền tảng cấp chữ ký số và tích hợp dịch vụ
+chứng thực chữ ký số công cộng tập trung trên VNeID (sau đây gọi là Nền tảng
+chữ ký số tập trung) theo cơ chế kết nối, tích hợp và sử dụng thống nhất, công
+khai, minh bạch; bảo đảm khả năng kết nối, liên thông, kiểm tra tính hợp lệ và
+giữ nguyên giá trị pháp lý theo quy định của pháp luật đối với các chứng thư chữ
+ký số công cộng đang có hiệu lực, không làm gián đoạn giao dịch, thủ tục của cơ
+quan, tổ chức, cá nhân.
+
+4. Việc xây dựng, kết nối, tích hợp, cung cấp và sử dụng chữ ký số, chứng
+thư chữ ký số qua Nền tảng phải tuân thủ nghiêm quy định của pháp luật về giao
+dịch điện tử, pháp luật về định danh và xác thực điện tử và pháp luật chuyên
+ngành có liên quan; bảo đảm tuyệt đối an ninh mạng, bảo vệ dữ liệu cá nhân
+trong toàn bộ quá trình triển khai thực hiện.
+
+3
+
+II. MỤC TIÊU, ĐỊNH HƯỚNG
+
+1. Mục tiêu tổng quát
+
+Triển khai phổ cập chữ ký số và cấp miễn phí chữ ký số cá nhân cho toàn
+dân trên Nền tảng chữ ký số tập trung phục vụ dịch vụ công, thủ tục hành chính
+và giao dịch điện tử hợp pháp khác, có giá trị pháp lý, được sử dụng phô biên
+thay thế chữ ký tay trong các giao dịch, thủ tục. Hình thành đầy đủ hệ sinh thái
+dịch vụ tin cậy; tăng cường khả năng công nhận lẫn nhau về chữ ký số, chứng thư
+chữ ký số và dịch vụ tin cậy xuyên biên giới phù hợp với điêu ước quốc tê, tiêu
+chuẩn quốc tế và pháp luật Việt Nam.
+
+2. Mục tiêu cụ thể
+
+a) Đến hết năm 2027
+
+- Hoàn thành việc rà soát, sửa đổi, bổ sung các văn bản quy phạm pháp
+luật có liên quan đến giao dịch điện tử, chữ ký số và dịch vụ tin cậy, bảo đảm
+hành lang pháp lý đồng bộ, thống nhất cho mô hình tích hợp dịch vụ chứng thực
+chữ ký số tập trung và cơ chế kết nói, tích hợp, sử dụng thống nhất;
+
+- Hoàn thành xây dựng, đưa vào vận hành Nền tảng chữ ký số tập trung,
+hệ thống cấp chữ ký số công cộng của cơ quan quản lý định danh và xác thực
+điện tử quốc gia, bảo đảm hạ tầng kỹ thuật an toàn, tin cậy đề cấp miễn phí chữ
+ký số cá nhân cho công dân và đáp ứng nhu cầu sử dụng dịch vụ chứng thực chữ
+ký số công cộng của cơ quan, tổ chức, doanh nghiệp trong thủ tục hành chính,
+dịch vụ công và các giao dịch điện tử hợp pháp khác;
+
+- Hoàn thành văn bản hướng dẫn triển khai, tài liệu hướng dẫn kỹ thuật,
+cung cấp thống nhất chuẩn giao diện lập trình _ứng dụng API thống nhất để cơ
+quan nhà nước, tổ chức, doanh nghiệp kết nối, tích hợp và sử dụng dịch vụ
+chứng thực chữ ký số công cộng qua Nền tảng chữ ký số tập trung:
+
+- Xây dựng phương á án và tổ chức kết nối, tích hợp các tổ chức cung cấp
+dịch vụ chứng thực chữ ký số công cộng vào Nền đảng chữ ký số tập trung, bảo
+đảm cơ chế vận hành bình đẳng, thuận tiện để tổ chức, cá nhân lựa chọn, sử
+dụng dịch vụ;
+
+- Triển khai việc ứng dụng chữ ký số qua Nền tảng chữ ký số tập trung để
+thực hiện thủ tục hành chính trực tuyến toàn trình và các giao địch điện tử trong
+những lĩnh vực thiết yếu, ưu tiên các giao dịch có tần suất cao, nhu cầu lớn, tạo
+hiệu quả rõ rệt cho người dân và doanh nghiệp;
+
+- Hoàn thành kết nối, tích hợp Cổng Dịch vụ công quốc gia và tối thiểu
+50% hệ thống thông tin giải quyết thủ tục hành chính/dịch vụ công của các bộ,
+cơ quan ngang bộ và UBND tỉnh, thành phố với nền tảng chữ ký số tập trung.
+
+b) Đến năm 2028
+
+- Bảo đảm 100% công dân có tài khoản định danh điện tử mức độ 2 khi có
+nhu cầu được đăng ký, cấp miễn phí chữ ký số cá nhân trên VNeID; tối thiểu
+80% công dân có tài khoản định danh điện tử mức độ 2 có chữ ký số cá nhân;
+
+- 100% hệ thống thông tin giải quyết thủ tục hành chính/dịch vụ công. của
+các bộ, cơ quan ngang bộ và UBND tỉnh, thành phố tích hợp, kết nối với nền
+tảng chữ ký số tập trung;
+
+- Tối thiểu 80% dịch vụ công trực tuyến, thủ tục hành chính thực hiện trên
+môi trường điện tử có yêu cầu ký, xác nhận được tích hợp giải pháp ký số qua
+Nền tảng chữ ký số tập trung thay thế chữ ký tay;
+
+- Hoàn thiện dịch vụ định danh tô chức, xác thực tư cách đại diện của tổ
+chức và ủy quyền điện tử gắn với tài khoản định danh điện tử tổ chức; hoàn
+thiện cơ chế quản lý dữ liệu về trạng thái chứng thư chữ ký số, dịch vụ cấp dấu
+
+thời gian phục vụ kiểm tra, xác thực giá trị pháp lý dài hạn của tài liệu, hồ sơ
+điện tử;
+
+- Hoàn thành việc kết nói, đồng bộ và tích hợp các tổ chức cung cấp dịch
+vụ chứng thực chữ ký số công cộng đang hoạt động vào Nền tảng chữ ký số tập
+trung và đồng bộ dữ liệu trạng thái chứng thư theo cơ chế tích hợp, sử dụng
+thống nhất; bảo đảm việc thực hiện các giao dịch, thủ tục của tô chức, cá nhân
+không bị gián đoạn và công nhận giá trị pháp lý của các giao dịch đã được ký số.
+
+e) Đến năm 2030
+
+- 100% công dân đủ điều kiện được phổ cập, cấp miễn phí chữ ký số; tối
+thiểu 70% chứng thư chữ ký số còn hiệu lực phát sinh ít nhất một giao dịch ký
+hợp lệ trong 12 tháng;
+
+- 100% dịch vụ công trực tuyến và thủ tục hành chính thực hiện trên môi
+trường điện tử có yêu cầu ký xác nhận được tích hợp giải pháp ký số qua Nền
+tảng chữ ký số tập trung thay thế chữ ký tay;
+
+- 100% doanh nghiệp có nhu cầu sử dụng chữ ký số được lựa chọn, cung
+cấp, sử dụng dịch vụ trên nền tảng chữ ký số tập trung:
+
+- 100% kết quả giải quyết thủ tục hành chính và văn bản, hồ sơ giao dịch
+điện tử đủ điều kiện giữa tổ chức, cá nhân với cơ quan nhà nước được ký số theo
+thấm quyền, bảo đảm tính toàn vẹn, giá trị pháp lý của giao dịch và đáp ứng yêu
+cầu gắn dấu thời gian trong trường hợp pháp luật có quy định;
+
+- Nghiên cứu, xây dựng tiêu chuẩn, kiến trúc kỹ thuật và cơ chế pháp lý
+phục vụ liên thông, công nhận lẫn nhau về chữ ký số, chứng thư chữ ký số
+xuyên biên giới; triển khai thí điểm với một số đối tác, quốc gia hoặc khu vực
+phù hợp.
+
+d) Tầm nhìn đến năm 2035
+
+- Chữ ký số trở thành phương thức ký phổ biến trong giao dịch điện tử;
+cá nhân và tổ chức có thể thực hiện ký số an toàn, thuận tiện thông qua nên
+tảng chữ ký số tập trung và chủ động kiểm soát quyền ký, dữ liệu và lịch sử
+giao dịch của mình;
+
+- Hình thành đầy đủ hệ sinh thái giao dịch điện tử tin cậy, thực hiện rộng rãi
+việc công nhận lẫn nhau về chữ ký số công cộng, dịch vụ tin cậy xuyên biên giới
+phù hợp với điều ước quốc tế, tiêu chuẩn quốc tế và pháp luật Việt Nam;
+
+- Bảo đảm khả năng linh hoạt mật mã, sẵn sàng chuyên đổi thuật toán,
+khóa và công nghệ khi xuất hiện rủi ro mới; từng bước chuyển đổi sang các giải
+pháp mật mã hậu lượng tử đáp ứng các tiêu chuẩn và lộ trình được phê duyệt.
+
+II. NHIỆM VỤ, GIẢI PHÁP
+
+1. Hoàn thiện thể chế, cơ chế, chính sách
+
+a) Rà soát, sửa đôi, bổ sung Nghị định số 23/2025/NĐ-CP và các văn bản
+hướng dẫn thi hành Luật Giao dịch điện tử tạo cơ sở vận hành Nền tảng chữ ký
+số tập trung, bảo đảm người dân không phải thanh toán chỉ phí khi đăng ký, cấp
+và sử dụng chữ ký số cá nhân do nền tảng VNeID cung cấp. Việc cung cấp dịch
+vụ chứng thực chữ ký số cho tô chức, doanh nghiệp và chỉ phí kết nối, tích hợp,
+sử dụng dịch vụ trên Nền tảng đối với các giao dịch ngoài thủ tục hành chính,
+dịch vụ công được thực hiện theo cơ chế giá do cơ quan có thẩm quyền ban
+hành, bảo đảm công khai, minh bạch, bình đẳng và phù hợp với quy định của
+pháp luật về giá.
+
+b) Ban hành văn bản hướng dẫn triển khai chữ ký số theo mô hình thống
+nhất, tập trung trên nền tảng chữ ký số tập trung.
+
+c) Xây dựng tiêu chuẩn, quy chuẩn kỹ thuật, yêu cầu kỹ thuật về thuật
+toán mật mã, sinh và quản lý khóa, mật mã và lộ trình chuyển đổi mật mã hậu
+lượng tử.
+
+độ Ban hành văn bản hướng dẫn chuẩn hóa tài liệu lưu trữ số có tích hợp
+chữ ký số, bảo đảm khả năng lưu trữ và kiểm chứng dài hạn.
+
+2. Hoàn thiện hạ tầng và kỹ thuật
+
+a) Cung cấp giao diện lập trình ứng dụng API mở phục vụ tích hợp dịch
+vụ định danh, xác thực cá nhân, cơ quan, tổ chức, doanh nghiệp trên VNeID.
+
+b) Xây dựng, phát triển và vận hành Nền tảng chữ ký số tập trung gắn với
+ứng dụng định danh quốc gia VNeID bảo đảm an toàn, tin cậy; chuẩn bị (đầu tư,
+
+nâng cấp, sẵn sảng) hạ tầng - và triển khai tiện ích chứng thực chữ ký số công
+cộng trên VNelID để cấp miễn phí chữ ký số cá nhân phục vụ công dân ký số
+
+6
+
+trên biểu mẫu, tờ khai khi thực hiện dịch vụ công trực tuyến, thủ tục hành chính
+và các dịch vụ hợp pháp khác, đồng thời đáp ứng nhu cầu sử dụng dịch vụ của
+cơ quan, tổ chức, doanh nghiệp theo quy định của pháp luật.
+
+c) Phát triển phần mềm, ứng dụng, hạ tầng thiết bị phục vụ ký số trên thẻ
+căn cước.
+
+d) Thiết lập cơ chế tích hợp, sử dụng thống nhất; xây dựng giải pháp kết
+nối, tích hợp các tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng vào
+Nền tảng chữ ký số tập trung; xây dựng, công bố tài liệu hướng dẫn kỹ thuật và
+cung cấp thống nhất chuẩn API thống nhất để các cơ quan nhà nước, tổ chức,
+doanh nghiệp kết nối, tích hợp chữ ký số phục vụ thủ tục hành chính, dịch vụ
+công và các giao dịch, thủ tục khác.
+
+đ) Bộ Công an, Bộ Khoa học và Công nghệ chỉ đạo các đơn vị trực thuộc
+phối hợp với các doanh nghiệp xây dựng, phát triển nền tảng chữ ký số tập trung
+trên VNeID phục vụ cấp chữ ký số cho công dân và phục vụ các tổ chức, doanh
+nghiệp trong các giao dịch, thủ tục khác ngoài thủ tục hành chính, dịch vụ công
+bảo đảm an toàn, tin cậy, tuân thủ cơ chế giá do cơ quan có thâm quyền ban hành,
+bảo đảm công khai, minh bạch, bình đẳng và phù hợp với quy định của pháp luật.
+
+e) Nâng cấp các phần mềm về điều tra; thi hành tạm gIữ, tạm giam; thi
+hành án hình sự để tạo lập, số hóa, quản lý hồ sơ điện tử, ký số, quản lý luồng,
+tra cứu, thống kê; bổ sung giải pháp tích hợp dịch vụ chứng thực chữ ký số công
+cộng cho tài liệu của người tham gia tố tụng.
+
+ø) Rà soát, làm sạch dữ liệu thông tin thuê bao sử dụng chứng thư chữ ký
+số công cộng do các tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng
+đã cấp cho cá nhân, cơ quan, tổ chức.
+
+h) Xây dựng, hoàn thiện dịch vụ xác thực tư cách đại diện của tổ chức và
+ủy quyền điện tử (khởi tạo, chấp nhận, giới hạn, thu hồi và kiểm tra ủy quyền
+điện tử) gắn với tài khoản định danh điện tử.
+
+Ù) Rà soát việc bố trí, sử dụng các thiết bị đọc thẻ căn cước hoặc thiết bị
+thu nhận sinh trắc học tại Trung tâm Phục vụ hành chính công, bộ phận một cửa
+các cấp, ưu tiên tận dụng các thiết bị đã đầu tư, sẵn có, chỉ đầu tư, bổ sung có
+trọng tâm các thiết bị hỗ trợ xác thực chính xác chủ thể ký với thông tin trong
+chip của thẻ căn cước.
+
+k) Tổ chức kiểm tra, đánh giá an ninh mạng đối với Nền tảng chữ ký số
+tập trung, các tô chức cung cấp dịch vụ chứng thực chữ ký số công cộng trước
+khi kết nối, tích hợp và định kỳ trong quá trình vận hành.
+
+7
+
+3. Đây mạnh ứng dụng Chữ ký số phục vụ phát triển kinh tế xã hội và
+phòng chống tội phạm
+
+a) Ban hành tài liệu hướng dẫn việc rà soát, phân loại, đơn giản hóa các
+thủ tục hành chính có yêu cầu ký tay theo hướng không quy định việc ký đôi với
+trường hợp chỉ cần xác thực danh tính khi thực hiện trực tuyên; thực hiện rà
+soát, cắt giảm, đơn giản hóa thủ tục hành chính.
+
+b) Tích hợp, ứng dụng chữ ký số qua Nền tảng chữ ký số tập trung trong
+thực hiện thủ tục hành chính, dịch vụ công tại Cổng Dịch vụ công quốc gia và
+Hệ thống thông tin giải quyết thủ tục hành chính cấp bộ, cấp tỉnh.
+
+c) Ban hành hướng dẫn, khuyến khích các doanh nghiệp, tổ chức cung cấp
+dịch vụ chứng thực hợp đồng điện tử tích hợp với dịch vụ chứng thực chữ ký số
+công cộng trên nền tảng chữ ký số tập trung.
+
+d) Ban hành hướng dẫn, khuyến khích các tổ chức tín dụng, trung gian
+thanh toán kết nối, tích hợp với dịch vụ chứng thực chữ ký số công cộng trên
+Nền tảng chữ ký số tập trung.
+
+đ) Đẩy mạnh tích hợp chữ ký số công cộng trong các giao dịch, thủ tục
+thuộc các lĩnh vực thiết yếu khác như y tế, giáo dục, bảo hiểm, thương mại điện
+tử, bất động sản...
+
+e) Thực hiện chuẩn hóa tài liệu lưu trữ số có tích hợp chữ ký số, bảo đảm
+khả năng lưu trữ và kiểm chứng dài hạn.
+
+ø) Triển khai ứng dụng chữ ký số thay chữ ký viết tay tại cơ quan tổ tụng
+hình sự và thi hành án hình sự.
+
+4. Phát triển nguồn lực, hỗ trợ, truyền thông, hướng dẫn cá nhân, tổ
+chức đăng ký, sử dụng chữ ký số
+
+a) Nghiên cứu, xây dựng tiêu chuẩn, quy chuẩn kỹ thuật, kiến trúc kỹ
+thuật công nghệ và cơ chế pháp lý phục vụ liên thông, công nhận lẫn nhau về
+chữ ký số, chứng thư chữ ký số xuyên biên giới; lựa chọn đối tác, quốc gia hoặc
+khu vực phù hợp để triển khai thí điểm.
+
+b) Xây dựng tài liệu tuyên truyền, hướng dẫn cá nhân, tổ chức về đăng ký,
+sử dụng chữ ký số công cộng trên nền tảng chữ ký số tập trung.
+
+©) Triển khai, phát huy vai trò của Tổ công tác triển khai Đề án 06, Tổ công
+nghệ số cộng đồng tổ chức tập huấn, hướng dẫn, hỗ trợ cá nhân, tổ chức đăng ký,
+sử dụng chữ ký số, đặc biệt đối với người yếu thế và người hạn chế về kỹ năng số.
+
+(Danh mục các nhiệm vụ cụ thể tại Phụ lục kèm theo Quyết định này)
+
+IV. KINH PHÍ THỰC HIỆN
+
+Kinh phí thực hiện Đề án do ngân sách nhà nước bảo đảm theo phân cấp
+ngân sách hiện hành và các nguồn hợp pháp khác theo quy định.
+
+1. Về kinh phí sử dụng ngân sách nhà nước, hằng năm, căn cứ nhiệm vụ
+được giao tại Đề án, các bộ, ngành, địa phương có trách nhiệm xác định nhiệm
+vụ, đề xuất dự toán theo quy định pháp luật về khoa học, công nghệ, đổi mới
+sáng tạo, chuyển đổi số, gửi Bộ Khoa học và Công nghệ; trên cơ sở đó, Bộ Khoa
+học và Công nghệ tổng hợp gửi Bộ Tài chính cân đối, bố trí nguồn kinh phí để
+thực hiện, bảo đảm theo đúng quy định của pháp luật về ngân sách nhà nước,
+pháp luật về khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số và các văn
+bản khác có liên quan.
+
+2. Đối với kinh phí sử dụng các nguồn hợp pháp khác (nguồn vốn tham
+gia đầu tư của các tổ chức, doanh nghiệp; nguồn thu của các đơn vị sự nghiệp
+công lập; nguồn tài trợ của tổ chức, cá nhân theo quy định của pháp luật): Bộ
+Công an phối hợp với các doanh nghiệp cung cấp dịch vụ chứng thực chữ ký số
+công cộng, các cơ quan có liên quan thống nhất phương án bố trí, huy động kinh
+phí từ các nguồn hợp pháp để triển khai cấp, sử dụng chữ ký số miễn phí cho
+công dân trên nền tảng chữ ký số tập trung phục vụ các giao dịch, thủ tục khác
+ngoài dịch vụ công, thủ tục hành chính.
+
+V. TÓ CHỨC THỰC HIỆN
+1. Bộ Công an
+
+a) Chủ trì tổ chức triển khai Đề án; xây dựng, quản lý, vận hành Nền tảng
+chữ ký số tập trung và hệ thống cấp chữ ký số công cộng của cơ quan quản lý
+định danh và xác thực điện tử quốc gia để thực hiện cấp chữ ký số cá nhân thực
+hiện dịch vụ công, thủ tục hành chính; chỉ đạo, kiểm tra, giám sát các đơn vị trực
+thuộc phối hợp với các doanh nghiệp xây dựng Nền tảng chữ ký số tập trung,
+thiết lập cơ chế tích hợp, sử dụng thống nhất để cung cấp miễn phí chữ ký số
+công cộng cho cá nhân thực hiện các giao dịch, thủ tục khác.
+
+b) Tổng hợp, đánh giá tình hình, kết quả thực hiện Đề án tại các bộ, ngành,
+địa phương; báo cáo Thủ tướng Chính phủ tại các phiên họp Ban Chỉ đạo Trung
+ương về triển khai Nghị quyêt 57-NQ/TW.
+
+c) Chủ trì thiết lập cơ chế tích hợp, sử dụng thống nhất; công bố tài liệu
+hướng dẫn kỹ thuật và chuẩn API thống nhất phục vụ kết nối các tổ chức cung
+cấp dịch vụ chứng thực chữ ký số công cộng và doanh nghiệp, tổ chức vào nền
+tảng chữ ký số tập trung.
+
+d) Chủ trì, phối hợp với Bộ Khoa học và Công nghệ ban hành văn bản
+
+hướng dẫn triển khai chữ ký số theo mô hình thống nhất, tập trung trên nền tảng
+chữ ký số tập trung.
+
