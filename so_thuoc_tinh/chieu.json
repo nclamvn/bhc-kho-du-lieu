@@ -352,5 +352,197 @@
     "cap_ban_hanh:05"
    ]
   }
+ ],
+ "rs.loai_vbqppl": [
+  {
+   "gia_tri": "Hiến pháp",
+   "claim": [
+    "rs.loai_vbqppl:01"
+   ]
+  },
+  {
+   "gia_tri": "Luật, nghị quyết của Quốc hội",
+   "claim": [
+    "rs.loai_vbqppl:02"
+   ]
+  },
+  {
+   "gia_tri": "Pháp lệnh, nghị quyết của UBTVQH; nghị quyết liên tịch",
+   "claim": [
+    "rs.loai_vbqppl:03"
+   ]
+  },
+  {
+   "gia_tri": "Lệnh, quyết định của Chủ tịch nước",
+   "claim": [
+    "rs.loai_vbqppl:04"
+   ]
+  },
+  {
+   "gia_tri": "Nghị định, nghị quyết của Chính phủ",
+   "claim": [
+    "rs.loai_vbqppl:05"
+   ]
+  },
+  {
+   "gia_tri": "Quyết định của Thủ tướng Chính phủ",
+   "claim": [
+    "rs.loai_vbqppl:06"
+   ]
+  },
+  {
+   "gia_tri": "Nghị quyết của Hội đồng Thẩm phán TANDTC",
+   "claim": [
+    "rs.loai_vbqppl:07"
+   ]
+  },
+  {
+   "gia_tri": "Thông tư (Chánh án, Viện trưởng, Bộ trưởng, Tổng Kiểm toán)",
+   "claim": [
+    "rs.loai_vbqppl:08"
+   ]
+  },
+  {
+   "gia_tri": "Thông tư liên tịch",
+   "claim": [
+    "rs.loai_vbqppl:09"
+   ]
+  },
+  {
+   "gia_tri": "Nghị quyết của HĐND cấp tỉnh",
+   "claim": [
+    "rs.loai_vbqppl:10"
+   ]
+  },
+  {
+   "gia_tri": "Quyết định của UBND cấp tỉnh",
+   "claim": [
+    "rs.loai_vbqppl:11"
+   ]
+  },
+  {
+   "gia_tri": "VBQPPL của chính quyền đơn vị hành chính - kinh tế đặc biệt",
+   "claim": [
+    "rs.loai_vbqppl:12"
+   ]
+  },
+  {
+   "gia_tri": "Nghị quyết của HĐND cấp huyện",
+   "claim": [
+    "rs.loai_vbqppl:13"
+   ]
+  },
+  {
+   "gia_tri": "Quyết định của UBND cấp huyện",
+   "claim": [
+    "rs.loai_vbqppl:14"
+   ]
+  }
+ ],
+ "thue.loai_hoa_don": [
+  {
+   "gia_tri": "Hóa đơn giá trị gia tăng",
+   "claim": [
+    "thue.loai_hoa_don:01"
+   ]
+  },
+  {
+   "gia_tri": "Hóa đơn bán hàng",
+   "claim": [
+    "thue.loai_hoa_don:02"
+   ]
+  },
+  {
+   "gia_tri": "Hóa đơn thương mại điện tử",
+   "claim": [
+    "thue.loai_hoa_don:03"
+   ]
+  },
+  {
+   "gia_tri": "Hóa đơn điện tử bán tài sản công",
+   "claim": [
+    "thue.loai_hoa_don:04"
+   ]
+  },
+  {
+   "gia_tri": "Hóa đơn điện tử bán hàng dự trữ quốc gia",
+   "claim": [
+    "thue.loai_hoa_don:05"
+   ]
+  },
+  {
+   "gia_tri": "Tem, vé, thẻ",
+   "claim": [
+    "thue.loai_hoa_don:06"
+   ]
+  },
+  {
+   "gia_tri": "Phiếu xuất kho kiêm vận chuyển nội bộ, phiếu xuất kho hàng gửi bán đại lý",
+   "claim": [
+    "thue.loai_hoa_don:07"
+   ]
+  }
+ ],
+ "thue.noi_dung_bat_buoc": [
+  {
+   "gia_tri": "tên, ký hiệu, ký hiệu mẫu số hóa đơn",
+   "claim": [
+    "thue.noi_dung_bat_buoc:01"
+   ]
+  },
+  {
+   "gia_tri": "số hóa đơn",
+   "claim": [
+    "thue.noi_dung_bat_buoc:02"
+   ]
+  },
+  {
+   "gia_tri": "tên, địa chỉ, mã số thuế người bán",
+   "claim": [
+    "thue.noi_dung_bat_buoc:03"
+   ]
+  },
+  {
+   "gia_tri": "tên, địa chỉ, mã số thuế (hoặc mã ĐVQHNS, số định danh) người mua",
+   "claim": [
+    "thue.noi_dung_bat_buoc:04"
+   ]
+  },
+  {
+   "gia_tri": "hàng hóa, dịch vụ; tiền chưa thuế, thuế suất, tiền thuế, tổng thanh toán",
+   "claim": [
+    "thue.noi_dung_bat_buoc:05"
+   ]
+  },
+  {
+   "gia_tri": "chữ ký người bán (chữ ký người mua không bắt buộc trên hóa đơn điện tử)",
+   "claim": [
+    "thue.noi_dung_bat_buoc:06"
+   ]
+  },
+  {
+   "gia_tri": "thời điểm lập hóa đơn",
+   "claim": [
+    "thue.noi_dung_bat_buoc:07"
+   ]
+  },
+  {
+   "gia_tri": "thời điểm ký số",
+   "claim": [
+    "thue.noi_dung_bat_buoc:08"
+   ]
+  },
+  {
+   "gia_tri": "mã của cơ quan thuế (hóa đơn có mã)",
+   "claim": [
+    "thue.noi_dung_bat_buoc:09"
+   ]
+  },
+  {
+   "gia_tri": "phí, lệ phí, chiết khấu, khuyến mại (nếu có)",
+   "claim": [
+    "thue.noi_dung_bat_buoc:10"
+   ]
+  }
  ]
 }

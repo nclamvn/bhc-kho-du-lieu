@@ -12,3 +12,5 @@ Mọi lượt chạy, tay hay theo lịch, phải giữ đủ mười luật nà
 8. **Cổng fail-loud, có răng.** Mỗi cổng có phép tiêm lỗi chứng minh nó cắn (`--rang`). Răng không cắn thì không chạy lượt sinh. Không nới ngưỡng để qua cổng.
 9. **Bản trượt cổng vào cách ly, không sửa tay.** Ca máy thấy không thực tế thì ghi `khong_thuc_te`, không viết bừa. Lý do đi vào `phan_hoi_luat.jsonl` để J1 thêm ràng buộc.
 10. **Chỉ nối thêm.** Không sửa hay xoá claim, chỉ mục hay bản tổng hợp cũ. Cần sửa thì thêm bản mới có ghi chú thay thế. Lịch sử Git là sổ kiểm toán.
+11. **Miền thuế: không tạo thứ dùng được như hóa đơn thật.** Hóa đơn ảo chỉ ở dạng bản ghi JSON có nhãn `tong_hop`, không bao giờ xuất ra PDF, ảnh hay XML có chữ ký. Mã số thuế ảo phải sai chữ số kiểm tra; không dùng tên doanh nghiệp, cá nhân thật. Xem `mien/thue.md`.
+12. **Miền ra soát: đáp án phải tất định.** Bản tiêm lỗi chỉ dùng quan hệ thay thế có trong `kho_mau/so_thay_the.jsonl` (có đoạn nguyên văn và docid). Không có quan hệ thì không tiêm.

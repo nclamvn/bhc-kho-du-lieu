@@ -37,7 +37,16 @@ bao_cao/         một tệp mỗi lượt; bản sao trên Drive "VBHC kho dữ
 - Chỉ mục thật: 24.874 văn bản từ chỉ mục công khai kho v4 VBHC cộng 100 văn bản mới chụp ngày 18/12/2026.
 - Răng: sổ thuộc tính 4/4, ma trận 3/3, cổng dữ liệu tổng hợp 9/9 đều cắn. Chạy thử J3 trên 3 ca: 1 đạt, 1 ca bị đánh dấu không thực tế, 1 bản cài ngày bịa bị G2 bắt (`cong/thu_j3/`).
 
+## Miền mở ngày 18/12/2026 (theo đề xuất "miền khác": nơi bị cấm hoặc hạn chế dùng AI công cộng)
+
+- **ra_soat_vbqppl** (`mien/ra_soat_vbqppl.md`): 14 claim loại văn bản quy phạm từ Luật 64/2025 (bản OCR); sổ thay thế 1.623 quan hệ thật rút từ trích yếu; 321 ca rà soát có đáp án tất định (E0 văn bản thật không lỗi 81, E1 căn cứ ban hành sau 80, E2 ngày sai 80, E3 căn cứ hết hiệu lực 80), bộ kiểm độc lập khớp 100%; 16 văn bản THẬT có căn cứ lệch chỉ mục (lỗi thật hoặc lỗi OCR), chờ người xem trong `kho_mau/ra_soat_loi_that.jsonl`.
+- **thue** (`mien/thue.md`): 17 claim từ Nghị định 254/2026/NĐ-CP (7 loại hóa đơn, 10 nội dung bắt buộc). Chưa sinh dữ liệu: chờ J1 đủ chiều và khai ma trận miền. Luật 11 trong LUAT.md chặn hóa đơn ảo dùng được như thật.
+- Miền đề xuất sau: thủ tục hành chính, đấu thầu và mua sắm công, quản trị doanh nghiệp nhà nước và liên doanh, văn bản của Đảng.
+
 ## Giới hạn đã biết
+
+- Luật 64/2025 bản gốc còn cấp huyện; luật sửa đổi năm 2025 chưa vào sổ (J1 nhóm f).
+- Miền ra_soat chỉ kết luận trên số hiệu văn bản trung ương (QĐ-UBND, NQ-HĐND trùng số giữa các tỉnh).
 
 - Bảng lĩnh vực → tên sở trong `cong_viec/j3.py` là bảng nội bộ chưa có claim; J1 nhóm (c) đối chiếu.
 - Cổng G2 chỉ bắt số hiệu và ngày; bịa về nghĩa (thêm việc, thêm bối cảnh) do AI kiểm ở J3 bước 4 bắt, theo bài học v8 (QĐ-44 của VBHC).
