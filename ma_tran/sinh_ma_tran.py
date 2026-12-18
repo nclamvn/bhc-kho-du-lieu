@@ -28,7 +28,7 @@ def RANG_BUOC(a):
     if L == 'Công văn' and nn and not nn.startswith('Kính gửi'): return 'công văn phải có Kính gửi'
     if L == 'Thư công': return 'thư công: NĐ 30/2020 Điều 7 có loại này (claim loai_van_ban:29) nhưng Phụ lục II, III không có chữ viết tắt và mẫu; chưa có căn cứ thể thức nên tạm không sinh'
     if q == 'TM.' and cap and cap not in TAP_THE: return 'TM. chỉ cho cơ quan làm việc tập thể (NĐ 30/2020 Điều 13 khoản 2: claim che_do_lam_viec:02, tham_quyen_ky:09)'
-    if L == 'Nghị quyết (cá biệt)' and ((q and q != 'TM.') or (cap and not cap.startswith('Chính phủ'))): return 'trong các cấp đang xét chỉ Chính phủ ban hành nghị quyết (UBND ban hành quyết định), ký TM.'
+    if L == 'Nghị quyết (cá biệt)' and ((q and q != 'TM.') or (cap and not cap.startswith('Chính phủ'))): return 'trong các cấp đang xét chỉ Chính phủ ban hành nghị quyết (UBND ban hành quyết định), ký TM. (claim tham_quyen_ban_hanh:01, :10, :12, tham_quyen_ky:01)'
     if q == 'TM.' and cap and cap.startswith('Chính phủ') and L and L != 'Nghị quyết (cá biệt)': return 'Thủ tướng ký văn bản của mình không ghi TM.; TM. CHÍNH PHỦ chỉ cho nghị quyết'
     if L in GIAY_PHIEU and cap and cap.startswith('Chính phủ'): return 'giấy, phiếu do văn phòng ban hành, không do Chính phủ, Thủ tướng'
     if L == 'Công điện' and (g('do_khan') == 'không khẩn' or (g('phu_luc') or 'không').startswith(('một', 'từ'))): return 'công điện là văn bản khẩn, không kèm phụ lục'

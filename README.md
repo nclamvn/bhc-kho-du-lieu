@@ -56,3 +56,8 @@ bao_cao/         một tệp mỗi lượt; bản sao trên Drive "VBHC kho dữ
 
 - Chụp bản quét NĐ 30/2020/NĐ-CP từ datafiles.chinhphu.vn (76 trang, OCR tiếng Việt `nd30_2020.ocr.txt`, PDF lưu kèm). 34 claim mới: loại "Thư công" (Điều 7, không có chữ viết tắt hay mẫu: viet_tat honest-null), 13 thành phần thể thức chính và bổ sung (Điều 8), 2 chế độ làm việc, 6 dẫn chứng thân nghị định cho thẩm quyền ký và 12 nguyên tắc ký (Điều 11, 13).
 - Ma trận: thư công tạm không sinh (chưa có căn cứ thể thức); 1.821 cặp hợp lệ, 340 ca (trước 337).
+
+## J1 lượt 2 ngày 18/12/2026 (chạy ngoài lịch), nhóm (b): thẩm quyền ban hành văn bản cá biệt theo cấp
+
+- Chụp 5 nguồn từ datafiles.chinhphu.vn: Luật 63/2025/QH15, Luật 72/2025/QH15 (Công báo, có lớp chữ), NĐ 191/2026, 314/2025, 315/2025 (bản quét, OCR). 19 claim mới, chiều mới `tham_quyen_ban_hanh`.
+- Ai ban hành công điện ở từng cấp: chưa có nguồn (honest-null); Phụ lục III chỉ nói chung "cơ quan, tổ chức hoặc chức danh nhà nước". Ma trận không đổi (340 ca).
