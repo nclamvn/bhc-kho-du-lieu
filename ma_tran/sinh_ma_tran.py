@@ -34,8 +34,28 @@ def RANG_BUOC_THUE(a):
     if tt == 'ấn định thuế' and dr == 'công văn hỏi của người nộp thuế' and dt.startswith('tổ chức, cá nhân nước ngoài kinh doanh trên'): return 'chưa có căn cứ về ấn định thuế với nhà cung cấp nước ngoài trên nền tảng số'
     return None
 
+# Luật v2 (18/12/2026) từ phan_hoi_luat lượt J3 đầu (17 ca không thực tế, 3 tác tử viết độc lập) và claim có sẵn.
+LOAI_UY_QUYEN = {'Công văn', 'Thông báo', 'Giấy mời', 'Giấy giới thiệu', 'Giấy nghỉ phép', 'Phiếu gửi', 'Phiếu chuyển', 'Phiếu báo', 'Kế hoạch'}
+CP_TTG = {'Nghị quyết (cá biệt)', 'Quyết định (cá biệt)', 'Chỉ thị', 'Công điện', 'Công văn', 'Tờ trình', 'Báo cáo', 'Kế hoạch', 'Chương trình', 'Đề án'}
+KHONG_HAN_CHE_LUU_HANH = {'Giấy giới thiệu', 'Giấy nghỉ phép', 'Giấy ủy quyền', 'Bản thỏa thuận', 'Bản ghi nhớ', 'Hợp đồng'}
+PHIEU = {'Phiếu gửi', 'Phiếu chuyển', 'Phiếu báo'}
+def RANG_BUOC_V2(a):
+    g = a.get; L = g('loai_van_ban'); cap = g('cap_ban_hanh') or ''; q = g('tham_quyen_ky')
+    if q and q.startswith('ký trực tiếp') and cap.startswith('UBND'): return 'UBND làm việc tập thể: ký TM. hoặc KT. (che_do_lam_viec:02, tham_quyen_ban_hanh:14; phản hồi C0041, C0267)'
+    if q in ('TUQ.', 'TL.') and L and L not in LOAI_UY_QUYEN: return 'TUQ., TL. chỉ cho văn bản thường xuyên (nguyen_tac_ky:03, :08; phản hồi C0025, C0292, C0136, C0324, C0337)'
+    if q == 'TUQ.' and cap and (cap.startswith('UBND cấp xã') or cap.startswith('Chính phủ')): return 'không có đơn vị thuộc cơ cấu để giao ký thừa ủy quyền (nguyen_tac_ky:03; phản hồi C0136, C0080)'
+    if q == 'TL.' and cap.startswith('UBND cấp xã') and L and L != 'Thông báo': return 'cấp xã: Chánh Văn phòng ký thừa lệnh thông báo kết luận (tham_quyen_ban_hanh:18; phản hồi C0119)'
+    if cap.startswith('Chính phủ') and L and L not in CP_TTG: return 'Chính phủ, Thủ tướng ban hành nghị quyết, quyết định, chỉ thị và một số văn bản hành chính (tham_quyen_ban_hanh:01, :03; suy luận; phản hồi C0004, C0057, C0192, C0080)'
+    if L in KHONG_HAN_CHE_LUU_HANH and g('pham_vi_luu_hanh') and g('pham_vi_luu_hanh') != 'không giới hạn': return 'giấy tờ người nhận phải giữ hoặc xuất trình, không hạn chế lưu hành (suy luận; phản hồi C0318, C0256, C0324)'
+    if g('pham_vi_luu_hanh') == 'XEM XONG TRẢ LẠI' and L and L not in {'Công văn', 'Thông báo', 'Báo cáo', 'Tờ trình', 'Kế hoạch', 'Phương án', 'Đề án', 'Công điện'}: return 'văn bản người nhận phải thi hành hoặc lưu giữ không đóng XEM XONG TRẢ LẠI (suy luận; AI kiểm C0037)'
+    if L == 'Giấy ủy quyền' and q and not q.startswith('ký trực tiếp'): return 'giấy ủy quyền do chính người ủy quyền ký (suy luận; phản hồi C0119)'
+    if L in PHIEU and q and q not in ('TL.', 'ký trực tiếp (không ghi quyền hạn)'): return 'phiếu do văn phòng ký thừa lệnh hoặc văn thư lập (suy luận; phản hồi C0272)'
+    return None
+
 def RANG_BUOC(a):
     if MIEN == 'thue': return RANG_BUOC_THUE(a)
+    r2 = RANG_BUOC_V2(a)
+    if r2: return r2
     """a: dict một phần. Trả về chuỗi lý do nếu trái luật, None nếu chưa thấy trái."""
     g = a.get; L = g('loai_van_ban'); nn = g('noi_nhan'); cap = g('cap_ban_hanh'); q = g('tham_quyen_ky')
     if L and nn and nn.startswith('Kính gửi') and L not in KINH_GUI: return 'Kính gửi chỉ cho công văn, tờ trình, báo cáo (PL I mục II.9.b)'

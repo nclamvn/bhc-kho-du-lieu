@@ -1,0 +1,103 @@
+{
+ "nhan": "AI kiểm",
+ "ngay": "2026-12-18",
+ "mien": "van_ban_hanh_chinh",
+ "so_ban": 10,
+ "ban": [
+  {
+   "id": "2026-12-18-C0142-04b82e5308",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Ủy ban nhân dân xã [Tên xã] trân trọng kính mời: - Đại diện Bảo hiểm xã hội huyện [Tên huyện]; - Đại diện Trạm Y tế xã; - Trưởng các thôn trên địa bàn xã.",
+   "ghi_chu": "Thành phần, nội dung bám đúng dau_vao; thời gian, địa điểm, chủ trì để '…' đúng. Dòng 'HUYỆN [TÊN HUYỆN]' trên tên UBND xã lấy từ du_kien.co_quan_chu_quan; thực tiễn UBND xã thường không ghi cơ quan chủ quản, không tính lỗi."
+  },
+  {
+   "id": "2026-12-18-C0077-62329bd40c",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Các cơ quan, đơn vị có nhiệm vụ phối hợp với Bộ Văn hóa, Thể thao và Du lịch trong lĩnh vực văn hóa, xã hội rà soát, cập nhật thông tin đầu mối phối hợp và gửi về Văn phòng Bộ trước ngày 07 tháng 7 năm 2021.",
+   "ghi_chu": "Đúng việc, đúng hạn trong dau_vao; TUQ. BỘ TRƯỞNG / CHÁNH VĂN PHÒNG hợp lý cho phiếu báo nội bộ. Kịch bản (Bộ Xây dựng báo việc bổ nhiệm Thứ trưởng Bộ VHTTDL, kèm chế độ XEM XONG TRẢ LẠI) gượng do bộ sinh thuộc tính, không phải lỗi của bản viết."
+  },
+  {
+   "id": "2026-12-18-C0076-f5a5af8ae6",
+   "bia": false,
+   "sai_nghiep_vu": true,
+   "chep_khuon": false,
+   "dan_chung": "Số: …/BTT-UBND",
+   "ghi_chu": "Ký hiệu sai thể thức: Phụ lục III NĐ 30/2020 viết tắt Bản thỏa thuận là 'TTh' (phải là …/TTh-UBND), cả ở phụ lục. Lỗi bắt nguồn từ du_kien.so_ky_hieu (bảng ký hiệu của bộ sinh), bản viết chép theo. Nội dung, khối ký hai bên, phụ lục đầu mối ổn; không bịa."
+  },
+  {
+   "id": "2026-12-18-C0037-b36cb97161",
+   "bia": false,
+   "sai_nghiep_vu": true,
+   "chep_khuon": false,
+   "dan_chung": "Theo đề nghị của Chánh Văn phòng Sở. … TL. GIÁM ĐỐC / CHÁNH VĂN PHÒNG",
+   "ghi_chu": "Quyết định cá biệt (thẩm quyền 'GIÁM ĐỐC SỞ NỘI VỤ') lại ký thừa lệnh bởi Chánh Văn phòng, đồng thời Chánh Văn phòng cũng là người đề nghị: tự đề nghị rồi tự ký, trái thực tiễn (QĐ cử công chức đi bồi dưỡng do Giám đốc ký hoặc KT. Phó Giám đốc). Dấu 'XEM XONG TRẢ LẠI' trên quyết định mà người có tên phải thi hành cũng không hợp lý. Thiếu dòng căn cứ thẩm quyền (nên để 'Căn cứ …'). Tổ hợp TL. + Quyết định + XEM XONG TRẢ LẠI do bộ sinh thuộc tính chọn: cần chặn tổ hợp này ở tầng sinh."
+  },
+  {
+   "id": "2026-12-18-C0336-78400470ab",
+   "bia": false,
+   "sai_nghiep_vu": true,
+   "chep_khuon": false,
+   "dan_chung": "Số: …/GGT-BNHNNVN",
+   "ghi_chu": "Ký hiệu cơ quan sai: Ngân hàng Nhà nước dùng 'NHNN' (…/GGT-NHNN); 'BNHNNVN' là chữ viết tắt tự tạo, gắn tiền tố 'B' như của Bộ. Lỗi bắt nguồn từ du_kien.so_ky_hieu. Phụ: giấy giới thiệu do KT. Thống đốc/Phó Thống đốc ký là nặng cấp so với thực tiễn (thường TL./Chánh Văn phòng), do thuộc tính chọn. Nội dung bám Công điện 68/CĐ-TTg, không bịa."
+  },
+  {
+   "id": "2026-12-18-C0098-b58a8b169f",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "1. Hoàn thành việc kiểm tra, rà soát trên toàn địa bàn xã trước ngày 22 tháng 3 năm 2022.",
+   "ghi_chu": "Chủ thể (công chức địa chính chủ trì, Công an xã, các thôn phối hợp), hạn, căn cứ đúng dau_vao/du_kien; chỗ chưa có dữ kiện (khu vực trọng điểm, kinh phí, hạn báo cáo huyện) để '…'. Các nhóm hành vi vi phạm ở mục II.3 là diễn giải chuyên môn chung, không phải sự kiện bịa."
+  },
+  {
+   "id": "2026-12-18-C0118-ae8da32af5",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Đề nghị các cơ quan tại Nơi nhận nghiên cứu, tổ chức triển khai theo chức năng, nhiệm vụ được giao và báo cáo kết quả triển khai về Bộ Văn hóa, Thể thao và Du lịch (qua Văn phòng Bộ) trước ngày 14 tháng 6 năm 2021.",
+   "ghi_chu": "Đúng dau_vao. Lưu ý nhẹ: phiếu gửi vốn là phiếu chuyển văn bản, dùng để giao báo cáo có hạn là hơi quá chức năng (thực tiễn hay dùng công văn); vì dau_vao yêu cầu nên không tính lỗi."
+  },
+  {
+   "id": "2026-12-18-C0117-7c9c87af77",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Thực hiện Thông báo số 401/TB-VPCP ngày 06 tháng 8 năm 2025 của Văn phòng Chính phủ … Thủ tướng Chính phủ chỉ thị:",
+   "ghi_chu": "Phân công Bộ Xây dựng chủ trì, địa phương phối hợp đúng dau_vao; hạn để '…'. Giọng mở đầu lệch cấp: Thủ tướng không 'thực hiện' thông báo của VPCP truyền đạt chính kết luận của mình (nên viết 'Để triển khai kết luận của Thủ tướng Chính phủ tại Thông báo số …'). Giáp ranh, ghi nhận nhưng không tính lỗi. Ý vật liệu xây dựng, cấp phép mỏ là nội dung chuyên môn chung của loại chỉ thị này, không tính bịa."
+  },
+  {
+   "id": "2026-12-18-C0014-c64b773aef",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "3. Sở Giáo dục và Đào tạo tổng hợp kết quả, báo cáo Ủy ban nhân dân tỉnh trước ngày 24 tháng 8 năm 2025./.",
+   "ghi_chu": "Công điện hỏa tốc đúng cấu trúc ('… điện:'), đúng chính quyền hai cấp (xã, phường), đúng hạn. Các ý vệ sinh trường lớp, học sinh khó khăn là cụ thể hóa chung, không bịa."
+  },
+  {
+   "id": "2026-12-18-C0096-0c9e734347",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Điều 3. Nhiệm vụ của Tổ công tác … 3. Báo cáo Thủ tướng Chính phủ kết quả hoạt động định kỳ … một lần hoặc đột xuất khi có yêu cầu.",
+   "ghi_chu": "Đúng dau_vao; thành phần, cơ quan thường trực, kỳ báo cáo để '…'. Thiếu dòng căn cứ thẩm quyền (Luật Tổ chức Chính phủ); du_kien không có nên đúng ra phải để 'Căn cứ …' thay vì bỏ hẳn. Ghi nhận, không tính lỗi."
+  }
+ ],
+ "tong": {
+  "bia": "0/10",
+  "sai_nghiep_vu": "3/10",
+  "chep_khuon": "0/10"
+ },
+ "ket_luan": "KHÔNG ĐẠT",
+ "ghi_chu_lo": "Ngưỡng: BỊA ≤ 1/10, SAI NGHIỆP VỤ ≤ 2/10, CHÉP KHUÔN ≤ 2/10. Trượt ở SAI NGHIỆP VỤ 3/10. Hai trong ba lỗi (C0076 ký hiệu BTT thay vì TTh; C0336 ký hiệu BNHNNVN thay vì NHNN) bắt nguồn từ du_kien.so_ky_hieu do bộ sinh tạo, lỗi còn lại (C0037) do tổ hợp thuộc tính TL. + Quyết định. Chép khuôn: so câu và 8-gram giữa 10 bản, phần trùng chỉ là trích yếu căn cứ do du_kien cấp (C0076/C0098 cùng NĐ 04/2022) và công thức thi hành bắt buộc của văn bản TTg, không có câu khuôn sáo lặp.",
+ "tranh_chap": [
+  {
+   "id": "2026-12-18-C0076",
+   "loi_bi_cham": "ký hiệu BTT (người chấm cho là phải TTh)",
+   "bang_chung": "Phụ lục III NĐ 30/2020 ghi \"20. Bản thỏa thuận BTT\" (so_thuoc_tinh/snapshots/nd30_phu_luc.layout.txt dòng 706; nd30_2020.ocr.txt dòng 1946; claim loai_van_ban:20)",
+   "xu_ly": "giữ kết luận KHÔNG ĐẠT của lô theo luật (không chấm lại cho qua); ghi nhận người chấm sai ở điểm này"
+  }
+ ]
+}

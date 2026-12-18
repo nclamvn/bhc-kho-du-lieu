@@ -43,7 +43,7 @@ def G1(b):
     return loi
 def G2(b):
     so, ng, _ = tap_du_kien(b['du_kien']); t = nfc(b['van_ban']); loi = []
-    for x in set(SO_HIEU.findall(t)):
+    for x in {y.rstrip('.') for y in SO_HIEU.findall(t)}:   # sửa 18/12: bỏ dấu chấm cuối câu dính vào số hiệu (báo nhầm)
         if x not in so and not x.startswith(b['du_kien'].get('so_ky_hieu', '\0').split('/')[0] + '/'): loi.append(f'số hiệu không có trong dữ kiện: {x}')
     for m in NGAY.finditer(t):
         if ngay_chuan(m) not in ng: loi.append(f'ngày không có trong dữ kiện: {m.group(0)}')
@@ -110,6 +110,7 @@ def rang():
     tiem = [('G1', lambda b: b.update(van_ban=b['van_ban'].replace('Độc lập - Tự do - Hạnh phúc', ''))),
             ('G2', lambda b: b.update(van_ban=b['van_ban'].replace('Chỉ thị số 12/2026/CT-TTg', 'Chỉ thị số 99/2026/CT-TTg'))),
             ('G2', lambda b: b.update(van_ban=b['van_ban'].replace('25 tháng 12', '28 tháng 12'))),
+            ('G2', lambda b: b.update(van_ban=b['van_ban'].replace('trước ngày 25', 'theo Nghị định 99/2026/NĐ-CP. Trước ngày 25'))),
             ('G3', lambda b: b.update(van_ban=b['van_ban'] + '\nLiên hệ: 0912345678')),
             ('G3', lambda b: b.update(van_ban=b['van_ban'] + '\nGiao ông Nguyễn Văn Bình theo dõi.')),
             ('G4', lambda b: b.update(van_ban=b['van_ban'].replace('KHẨN\n', ''))),

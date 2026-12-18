@@ -11,6 +11,7 @@ import json, os, sys, random, datetime as dt, collections, subprocess, re
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(GOC, *a)
 HOM = dt.date.today().isoformat()
+LO = sys.argv[sys.argv.index('--lo') + 1] if '--lo' in sys.argv else HOM   # tên lô; nhiều lô trong ngày: 2026-12-18b, …
 BM = json.load(open(P('so_thuoc_tinh', 'snapshots', 'vbhc_sot_bo_may.json'), encoding='utf-8'))['ban_ghi']
 MOC = '2025-07-01'
 # Bảng nội bộ (INT): lĩnh vực → (tên sở trước 01/7/2025, tên sở từ 01/7/2025, mã đơn vị trong ký hiệu công văn UBND, từ khoá tìm căn cứ).
@@ -38,6 +39,11 @@ def chu_tat(ten):
     bo = {'và', '-', ','}; w = [x for x in re.split(r'[\s,]+', ten) if x and x not in bo]
     return ''.join(x[0].upper() for x in w).replace('Đ', 'Đ')
 
+def che_ten(t):
+    """Sửa 18/12: che họ tên người thật trong trích yếu căn cứ (luật 6), giữ chức danh."""
+    return re.sub(r'((?:Phó )?Thủ tướng(?: Chính phủ)?|Bộ trưởng|Chủ tịch|Phó Chủ tịch|Thứ trưởng|Tổng Bí thư|Chủ nhiệm)\s+((?:[A-ZĐÀ-Ỹ][a-zà-ỹđ]+\s?){2,4})(?=[\s,.;:)]|$)',
+                  lambda m: m.group(1) + ' [Họ và tên] ' if not re.match(r'(Chính|Ủy|Hội|Văn|Bộ|Ngân|Thanh|Kiểm)', m.group(2)) else m.group(0), t)
+
 def nap_chi_muc():
     out = []
     for f in ('vanban_chinhphu.jsonl', 'vbhc_v4_chi_muc.jsonl'):
@@ -51,19 +57,23 @@ def co_quan(ca, rd):
     hieu_luc = lambda b: (b.get('tu') or '0000') <= ngay_tk and (b.get('den') or '9999') >= ngay_tk
     tinh = rd.choice(sorted([b['ten'] for b in BM if b['loai'] in (('tinh_34', 'thanh_pho_tw') if sau else ('tinh_cu', 'thanh_pho_tw')) and hieu_luc(b)]) or ['…'])
     lv = LV[ca['linh_vuc']]; L = ca['loai_van_ban']; vt = viet_tat_loai(L)
+    TP = {b['ten'] for b in BM if b['loai'] == 'thanh_pho_tw' and hieu_luc(b)}       # sửa 18/12: thành phố trực thuộc TW không mang chữ "tỉnh"
+    dvhc = tinh.upper() if tinh.startswith('Thành phố') else (f'THÀNH PHỐ {tinh.upper()}' if tinh in TP else f'TỈNH {tinh.upper()}')
     if cap.startswith('Chính phủ'):
         cq, chu_quan, dd, tat = 'THỦ TƯỚNG CHÍNH PHỦ', '', 'Hà Nội', 'TTg'
         if L == 'Nghị quyết (cá biệt)': cq, tat = 'CHÍNH PHỦ', 'CP'
     elif cap.startswith('Bộ'):
         bo = rd.choice(sorted([b['ten'] for b in BM if b['loai'] in ('bo', 'co_quan_ngang_bo') and hieu_luc(b)]))
-        cq, chu_quan, dd, tat = f'BỘ {bo.upper()}' if not bo.startswith(('Ngân hàng', 'Thanh tra', 'Văn phòng', 'Ủy ban')) else bo.upper(), '', 'Hà Nội', 'B' + chu_tat(bo)
+        DB = {'Ngân hàng Nhà nước': 'NHNN', 'Thanh tra Chính phủ': 'TTCP', 'Văn phòng Chính phủ': 'VPCP', 'Ủy ban Dân tộc': 'UBDT'}   # sửa 18/12 theo AI kiểm (ký hiệu thật trong chỉ mục kho v4)
+        ngang = next((v for k, v in DB.items() if bo.startswith(k)), None)
+        cq, chu_quan, dd, tat = (bo.upper() if ngang else f'BỘ {bo.upper()}'), '', 'Hà Nội', (ngang or 'B' + chu_tat(bo))
     elif cap.startswith('UBND tỉnh'):
-        cq, chu_quan, dd, tat = f'ỦY BAN NHÂN DÂN\nTỈNH {tinh.upper()}', '', tinh, 'UBND'
+        cq, chu_quan, dd, tat = f'ỦY BAN NHÂN DÂN\n{dvhc}', '', tinh, 'UBND'
     elif cap.startswith('Sở'):
         so = lv[1] if sau else lv[0]
-        cq, chu_quan, dd, tat = so.upper(), f'UBND TỈNH {tinh.upper()}', tinh, 'S' + chu_tat(so.replace('Sở ', ''))
+        cq, chu_quan, dd, tat = so.upper(), f'UBND {dvhc}', tinh, 'S' + chu_tat(so.replace('Sở ', ''))
     else:
-        cq, chu_quan, dd, tat = 'ỦY BAN NHÂN DÂN\nXÃ [TÊN XÃ]', f'TỈNH {tinh.upper()}' if sau else 'HUYỆN [TÊN HUYỆN]', '[Tên xã]', 'UBND'
+        cq, chu_quan, dd, tat = 'ỦY BAN NHÂN DÂN\nXÃ [TÊN XÃ]', '', '[Tên xã]', 'UBND'   # sửa 18/12: UBND không ghi cơ quan chủ quản
     ky_hieu = f'…/{tat}-{lv[2]}' if L == 'Công văn' and tat == 'UBND' else (f'…/{tat}' if L == 'Công văn' else f'…/{vt}-{tat}')
     return {'co_quan': cq, 'co_quan_chu_quan': chu_quan, 'dia_danh': dd, 'tinh': tinh, 'so_ky_hieu': ky_hieu}
 
@@ -90,15 +100,15 @@ def chon(n):
             top = max(map(diem, ung)); ung = [r for r in ung if diem(r) == top]
         cc = rd.sample(ung, min(len(ung), rd.choice([0, 1, 1, 2]))) if ung else []
         dk = co_quan(ca, rd); dk.update({'nam': nam, 'ngay': None, 'nguoi_ky': '[Họ và tên]',
-              'can_cu': [{'so_hieu': r['so_ky_hieu'], 'ngay': r['ngay_ban_hanh'], 'trich_yeu': r['trich_yeu'], 'nguon': r.get('nguon', '')} for r in cc]})
+              'can_cu': [{'so_hieu': r['so_ky_hieu'], 'ngay': r['ngay_ban_hanh'], 'trich_yeu': che_ten(r['trich_yeu']), 'nguon': r.get('nguon', '')} for r in cc]})
         goc = max([r['ngay_ban_hanh'] for r in cc] + [MOC if sau else f'{nam}-01-01'])
         d0 = min(dt.date.fromisoformat(goc) + dt.timedelta(days=rd.randint(5, 60)), dt.date.fromisoformat(lim) if not sau else dt.date(2026, 12, 31))
         dk['nam'] = d0.year
         if ca['dau_vao'].startswith('ý chỉ đạo đủ'):
             dk['han'] = (d0 + dt.timedelta(days=rd.randint(15, 45))).isoformat()
-        out.append({'id': f'{HOM}-{ca["ca"]}', 'ca': ca['ca'], 'thuoc_tinh': {k: v for k, v in ca.items() if k != 'ca'}, 'du_kien': dk, 'nhan': 'tong_hop'})
+        out.append({'id': f'{LO}-{ca["ca"]}', 'ma_tran': 'v2', 'ca': ca['ca'], 'thuoc_tinh': {k: v for k, v in ca.items() if k != 'ca'}, 'du_kien': dk, 'nhan': 'tong_hop'})
     os.makedirs(P('tong_hop', 'cho_sinh'), exist_ok=True)
-    with open(P('tong_hop', 'cho_sinh', f'{HOM}.jsonl'), 'w', encoding='utf-8') as f:
+    with open(P('tong_hop', 'cho_sinh', f'{LO}.jsonl'), 'w', encoding='utf-8') as f:
         for r in out: f.write(json.dumps(r, ensure_ascii=False) + '\n')
     print(json.dumps({'viec': 'J3.chon', 'ngay': HOM, 'so_ca': len(out), 'ca_chua_co_ban_nao': sum(1 for c in ma if dem[c['ca']] == 0),
                       'ca_thieu_can_cu': sum(1 for r in out if not r['du_kien']['can_cu'])}, ensure_ascii=False))
