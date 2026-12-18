@@ -105,5 +105,10 @@
    "ngay": "2026-12-18",
    "noi_dung": "Người chấm độc lập lô 2026-12-18b đối chiếu claims loai_van_ban (PL III NĐ 30: \"20. Bản thỏa thuận BTT\") xác nhận BTT đúng; lỗi C0076 của lô này là chấm sai. Bỏ lỗi đó thì sai nghiệp vụ 2/10 = ngưỡng. KHÔNG tự lật kết luận sau khi đo; ghi để người nghiệm thu quyết."
   }
- ]
+ ],
+ "nghiem_thu": {
+  "nguoi": "chủ kho (Nguyễn Cảnh Lâm)",
+  "ngay": "2026-12-18",
+  "quyet_dinh": "Chủ kho quyết 18/12 (luật 13): giữ KHÔNG ĐẠT. Dù lỗi BTT là chấm sai, mẫu vẫn có 2 lỗi thật và lô chưa có nguồn đủ tin cậy để nhận; không chấm lại."
+ }
 }

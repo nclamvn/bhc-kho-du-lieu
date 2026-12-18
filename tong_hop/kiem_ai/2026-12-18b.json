@@ -95,5 +95,10 @@
   "ngay": "2026-12-18",
   "noi_dung": "Kết luận của người chấm dựa trên cách hiểu lại tiêu chí BỊA sau khi chấm; theo câu chữ đặt trước, 4/10 bản (C0004, C0336, C0119, C0025) nêu đơn vị không có trong du_kien → KHÔNG ĐẠT. Không nới cổng sau khi đo: 22 bản chuyển tong_hop/cho_nghiem_thu/, chờ người quyết. Tiêu chí lô sau viết rõ trước khi đo.",
   "ket_luan_theo_cau_chu": "KHÔNG ĐẠT"
+ },
+ "nghiem_thu": {
+  "nguoi": "chủ kho (Nguyễn Cảnh Lâm)",
+  "ngay": "2026-12-18",
+  "quyet_dinh": "Chủ kho quyết 18/12 (luật 13): kết luận cuối KHÔNG ĐẠT theo câu chữ; 22 bản vào cách ly."
  }
 }
