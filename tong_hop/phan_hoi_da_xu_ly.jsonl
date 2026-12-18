@@ -15,3 +15,11 @@
 {"ca": "C0337-36b662e22c", "ngay_xu_ly": "2026-12-18", "cach": "luật ma trận v2", "luat": "TUQ., TL. chỉ cho văn bản thường xuyên (nguyen_tac_ky:03, :08; phản hồi C0025, C0292, C0136, C0324, C0337)"}
 {"ca": "C0080-1f23fa2f58", "ngay_xu_ly": "2026-12-18", "cach": "luật ma trận v2", "luat": "TUQ., TL. chỉ cho văn bản thường xuyên (nguyen_tac_ky:03, :08; phản hồi C0025, C0292, C0136, C0324, C0337)"}
 {"ca": "C0296-9b457ed2e1", "ngay_xu_ly": "2026-12-18", "cach": "sửa bộ sinh du_kien (thành phố trực thuộc TW)", "luat": "cong_viec/j3.py co_quan(): dvhc"}
+{"ca": "C0077-9740ecd9ae", "ngay_xu_ly": "2026-12-18", "cach": "ma trận v3: Q. không đi với Chính phủ, Thủ tướng", "luat": "ma_tran/sinh_ma_tran.py RANG_BUOC_V2"}
+{"ca": "C0169-0182fb8907", "ngay_xu_ly": "2026-12-18", "cach": "ma trận v3: Q. không đi với Chính phủ, Thủ tướng", "luat": "ma_tran/sinh_ma_tran.py RANG_BUOC_V2"}
+{"ca": "C0181-329dc22c23", "ngay_xu_ly": "2026-12-18", "cach": "ma trận v3: thông cáo không hạn chế lưu hành", "luat": "ma_tran/sinh_ma_tran.py RANG_BUOC_V2"}
+{"ca": "C0078-e395f39367", "ngay_xu_ly": "2026-12-18", "cach": "ma trận v3: thông cáo không đóng độ khẩn", "luat": "ma_tran/sinh_ma_tran.py RANG_BUOC_V2"}
+{"ca": "C0136-9a6c1f144e", "ngay_xu_ly": "2026-12-18", "cach": "ma trận v3: giấy giới thiệu cấp Bộ không ký trực tiếp", "luat": "ma_tran/sinh_ma_tran.py RANG_BUOC_V2"}
+{"ca": "C0098-54a0de62da", "ngay_xu_ly": "2026-12-18", "cach": "ma trận v3: TL. ở xã chỉ từ chính quyền hai cấp (claim tham_quyen_ban_hanh:18 là NĐ 315/2025)", "luat": "ma_tran/sinh_ma_tran.py RANG_BUOC_V2"}
+{"ca": "C0080-5f7f2d9f6c", "ngay_xu_ly": "2026-12-18", "cach": "sửa bộ sinh du_kien: đính chính tên tỉnh bị cắt trong sổ bộ máy (Bà Rịa - Vũng Tàu)", "luat": "cong_viec/j3.py DINH_CHINH_TEN"}
+{"ca": "C0147-be3d138a19", "ngay_xu_ly": "2026-12-18", "cach": "sửa bộ sinh du_kien: Bộ chọn theo lĩnh vực quản lý ngành", "luat": "cong_viec/j3.py LV_BO"}

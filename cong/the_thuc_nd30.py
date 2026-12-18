@@ -18,7 +18,9 @@ def L04(t, d):
     k = d['so_ky_hieu_chuan']; X = r'[A-Za-zĐđ0-9&.]+'
     if d['loai_van_ban'] == 'Công văn':
         return None if re.fullmatch(r'\d+/' + X + '(-' + X + ')*', k) else f'Ký hiệu công văn không theo mẫu số/CQ-ĐV: {k}'
-    return None if re.fullmatch(r'\d+/[A-ZĐ]{2,6}-' + X + '(-' + X + ')*', k) else f'Ký hiệu không theo mẫu số/TL-CQ: {k}'
+    # Sửa trong kho 18/12 (lệch bản vendored @89e11e0): PL III NĐ 30 có chữ viết tắt tên loại chứa chữ thường (TTr, CTr, QyĐ;
+    # loai_van_ban:05, :09, :16), bản cũ đòi toàn chữ hoa nên trượt oan. Vẫn đòi chữ đầu viết hoa, 2-6 ký tự.
+    return None if re.fullmatch(r'\d+/[A-ZĐ][A-Za-zĐđ]{1,5}-' + X + '(-' + X + ')*', k) else f'Ký hiệu không theo mẫu số/TL-CQ: {k}'
 def vung_dau(t):
     """Phần đầu văn bản: từ đầu đến hết 6 dòng có chữ sau dòng Tiêu ngữ (nơi đặt số, ký hiệu, địa danh, ngày tháng, tên loại)."""
     ls = t[:3000].split('\n'); i0 = next((i for i, l in enumerate(ls) if 'DOCLAP' in chu(l) or 'HANHPHUC' in chu(l)), 0)

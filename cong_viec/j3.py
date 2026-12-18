@@ -40,8 +40,8 @@ def chu_tat(ten):
     return ''.join(x[0].upper() for x in w).replace('Đ', 'Đ')
 
 def che_ten(t):
-    """Sửa 18/12: che họ tên người thật trong trích yếu căn cứ (luật 6), giữ chức danh."""
-    return re.sub(r'((?:Phó )?Thủ tướng(?: Chính phủ)?|Bộ trưởng|Chủ tịch|Phó Chủ tịch|Thứ trưởng|Tổng Bí thư|Chủ nhiệm)\s+((?:[A-ZĐÀ-Ỹ][a-zà-ỹđ]+\s?){2,4})(?=[\s,.;:)]|$)',
+    """Sửa 18/12: che họ tên người thật trong trích yếu căn cứ (luật 6), giữ chức danh. Sửa lần 2: "Thường trực" không phải họ tên (phản hồi C0014 lô b)."""
+    return re.sub(r'((?:Phó )?Thủ tướng(?: [Tt]hường trực)?(?: Chính phủ)?|Bộ trưởng|Chủ tịch|Phó Chủ tịch|Thứ trưởng|Tổng Bí thư|Chủ nhiệm)\s+((?:[A-ZĐÀ-Ỹ][a-zà-ỹđ]+\s?){2,4})(?=[\s,.;:)-]|$)',
                   lambda m: m.group(1) + ' [Họ và tên] ' if not re.match(r'(Chính|Ủy|Hội|Văn|Bộ|Ngân|Thanh|Kiểm)', m.group(2)) else m.group(0), t)
 
 def nap_chi_muc():
@@ -51,11 +51,23 @@ def nap_chi_muc():
         if os.path.exists(p): out += [json.loads(l) for l in open(p, encoding='utf-8') if l.strip()]
     return [r for r in out if r.get('so_ky_hieu') and r.get('ngay_ban_hanh') and r.get('trich_yeu')]
 
+# Sửa 18/12 lô b (INT, J1 phải ghi claim): lĩnh vực → Bộ quản lý ngành; None = mọi Bộ (việc tổ chức nội bộ). Phản hồi C0147.
+LV_BO = {'tổ chức bộ máy, cán bộ': None, 'tài chính, ngân sách': ['Tài chính', 'Kế hoạch và Đầu tư', 'Ngân hàng Nhà nước Việt Nam'],
+ 'đất đai, tài nguyên, môi trường': ['Tài nguyên và Môi trường', 'Nông nghiệp và Môi trường'], 'xây dựng, giao thông': ['Xây dựng', 'Giao thông vận tải'],
+ 'giáo dục, đào tạo': ['Giáo dục và Đào tạo'], 'y tế': ['Y tế'], 'nông nghiệp': ['Nông nghiệp và Phát triển nông thôn', 'Nông nghiệp và Môi trường'],
+ 'công thương, đầu tư': ['Công Thương', 'Kế hoạch và Đầu tư', 'Tài chính'],
+ 'phòng chống thiên tai': ['Nông nghiệp và Phát triển nông thôn', 'Nông nghiệp và Môi trường', 'Quốc phòng', 'Công an'],
+ 'an ninh, trật tự': ['Công an', 'Quốc phòng'], 'khoa học, công nghệ, chuyển đổi số': ['Khoa học và Công nghệ', 'Thông tin và Truyền thông'],
+ 'văn hóa, xã hội': ['Văn hóa, Thể thao và Du lịch', 'Lao động - Thương binh và Xã hội', 'Nội vụ', 'Dân tộc và Tôn giáo', 'Ủy ban Dân tộc']}
+# Đính chính tên trong sổ bộ máy bị cắt ở dấu gạch khi trích (không sửa ảnh chụp, luật 10; phản hồi C0080 lô b). J1 sửa sổ ở lượt sau.
+DINH_CHINH_TEN = {'Bà Rịa': 'Bà Rịa - Vũng Tàu'}
+
 def co_quan(ca, rd):
     cap, sau = ca['cap_ban_hanh'], ca['cap_chinh_quyen'].startswith('hai')
     ngay_tk = '2026-06-30' if sau else '2024-06-30'
     hieu_luc = lambda b: (b.get('tu') or '0000') <= ngay_tk and (b.get('den') or '9999') >= ngay_tk
     tinh = rd.choice(sorted([b['ten'] for b in BM if b['loai'] in (('tinh_34', 'thanh_pho_tw') if sau else ('tinh_cu', 'thanh_pho_tw')) and hieu_luc(b)]) or ['…'])
+    tinh = DINH_CHINH_TEN.get(tinh, tinh)
     lv = LV[ca['linh_vuc']]; L = ca['loai_van_ban']; vt = viet_tat_loai(L)
     TP = {b['ten'] for b in BM if b['loai'] == 'thanh_pho_tw' and hieu_luc(b)}       # sửa 18/12: thành phố trực thuộc TW không mang chữ "tỉnh"
     dvhc = tinh.upper() if tinh.startswith('Thành phố') else (f'THÀNH PHỐ {tinh.upper()}' if tinh in TP else f'TỈNH {tinh.upper()}')
@@ -63,7 +75,9 @@ def co_quan(ca, rd):
         cq, chu_quan, dd, tat = 'THỦ TƯỚNG CHÍNH PHỦ', '', 'Hà Nội', 'TTg'
         if L == 'Nghị quyết (cá biệt)': cq, tat = 'CHÍNH PHỦ', 'CP'
     elif cap.startswith('Bộ'):
-        bo = rd.choice(sorted([b['ten'] for b in BM if b['loai'] in ('bo', 'co_quan_ngang_bo') and hieu_luc(b)]))
+        ds = sorted([b['ten'] for b in BM if b['loai'] in ('bo', 'co_quan_ngang_bo') and hieu_luc(b)])
+        hop = [b for b in ds if LV_BO.get(ca['linh_vuc']) is None or b in LV_BO[ca['linh_vuc']]]
+        bo = rd.choice(hop or ds)
         DB = {'Ngân hàng Nhà nước': 'NHNN', 'Thanh tra Chính phủ': 'TTCP', 'Văn phòng Chính phủ': 'VPCP', 'Ủy ban Dân tộc': 'UBDT'}   # sửa 18/12 theo AI kiểm (ký hiệu thật trong chỉ mục kho v4)
         ngang = next((v for k, v in DB.items() if bo.startswith(k)), None)
         cq, chu_quan, dd, tat = (bo.upper() if ngang else f'BỘ {bo.upper()}'), '', 'Hà Nội', (ngang or 'B' + chu_tat(bo))

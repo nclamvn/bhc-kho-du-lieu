@@ -119,6 +119,10 @@ def rang():
     for ma, f in tiem:
         b = copy.deepcopy(MAU); f(b); can = ma in kiem_ban(b); ok &= can
         print(f'răng {ma}: {"CẮN" if can else "KHÔNG CẮN"}')
+    import the_thuc_nd30 as TT
+    for k, mong in (('…/TTr-UBND', True), ('…/CTr-TTg', True), ('…/QyĐ-BTC', True), ('…/tờ-UBND', False), ('…/TTRINHX-UBND', False)):
+        d = {'so_ky_hieu_chuan': k.replace('…', '12'), 'loai_van_ban': 'Tờ trình'}; qua = TT.L04('', d) is None
+        ok &= qua == mong; print(f'L04 {k}: {"qua" if qua else "trượt"} ({"đúng" if qua == mong else "SAI"})')
     b = copy.deepcopy(MAU); S = {' '.join(re.findall(r'\w+', nfc(MAU['van_ban']).lower())[40:60])}
     can = 'G6' in kiem_ban(b, S); ok &= can; print(f'răng G6: {"CẮN" if can else "KHÔNG CẮN"}')
     return ok
