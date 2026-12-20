@@ -839,6 +839,24 @@
    "claim": [
     "tham_quyen_ban_hanh:19"
    ]
+  },
+  {
+   "gia_tri": "Đề án: bộ, cơ quan chuyên ngành chủ trì xây dựng, trình Chính phủ, Thủ tướng quyết định",
+   "claim": [
+    "tham_quyen_ban_hanh:20"
+   ]
+  },
+  {
+   "gia_tri": "Đề án thuộc thẩm quyền quyết định của Chính phủ, Thủ tướng (không phải văn bản Thủ tướng tự ký ban hành)",
+   "claim": [
+    "tham_quyen_ban_hanh:21"
+   ]
+  },
+  {
+   "gia_tri": "Chánh Văn phòng UBND tỉnh thông báo quyết định, kết luận của chủ tọa sau phiên họp",
+   "claim": [
+    "tham_quyen_ban_hanh:22"
+   ]
   }
  ],
  "thue.doi_tuong_nop_thue": [
@@ -1286,6 +1304,432 @@
    "gia_tri": "hóa đơn đặt in của cơ quan thuế hết giá trị sử dụng từ 01/7/2026",
    "claim": [
     "thue.hieu_luc_van_ban:06"
+   ]
+  }
+ ],
+ "so_ubnd_tinh.truoc_sap_xep": [
+  {
+   "gia_tri": "Sở Nội vụ",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:01"
+   ]
+  },
+  {
+   "gia_tri": "Sở Tư pháp",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:02"
+   ]
+  },
+  {
+   "gia_tri": "Sở Kế hoạch và Đầu tư",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:03"
+   ]
+  },
+  {
+   "gia_tri": "Sở Tài chính",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:04"
+   ]
+  },
+  {
+   "gia_tri": "Sở Công Thương",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:05"
+   ]
+  },
+  {
+   "gia_tri": "Sở Nông nghiệp và Phát triển nông thôn",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:06"
+   ]
+  },
+  {
+   "gia_tri": "Sở Giao thông vận tải",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:07"
+   ]
+  },
+  {
+   "gia_tri": "Sở Xây dựng",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:08"
+   ]
+  },
+  {
+   "gia_tri": "Sở Tài nguyên và Môi trường",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:09"
+   ]
+  },
+  {
+   "gia_tri": "Sở Thông tin và Truyền thông",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:10"
+   ]
+  },
+  {
+   "gia_tri": "Sở Lao động - Thương binh và Xã hội",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:11"
+   ]
+  },
+  {
+   "gia_tri": "Sở Văn hóa, Thể thao và Du lịch",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:12"
+   ]
+  },
+  {
+   "gia_tri": "Sở Khoa học và Công nghệ",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:13"
+   ]
+  },
+  {
+   "gia_tri": "Sở Giáo dục và Đào tạo",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:14"
+   ]
+  },
+  {
+   "gia_tri": "Sở Y tế",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:15"
+   ]
+  },
+  {
+   "gia_tri": "Thanh tra tỉnh",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:16"
+   ]
+  },
+  {
+   "gia_tri": "Văn phòng Ủy ban nhân dân",
+   "claim": [
+    "so_ubnd_tinh.truoc_sap_xep:17"
+   ]
+  }
+ ],
+ "so_ubnd_tinh.sau_sap_xep": [
+  {
+   "gia_tri": "Sở Nội vụ",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:01"
+   ]
+  },
+  {
+   "gia_tri": "Sở Tư pháp",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:02"
+   ]
+  },
+  {
+   "gia_tri": "Sở Tài chính",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:03"
+   ]
+  },
+  {
+   "gia_tri": "Sở Công Thương",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:04"
+   ]
+  },
+  {
+   "gia_tri": "Sở Nông nghiệp và Môi trường",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:05"
+   ]
+  },
+  {
+   "gia_tri": "Sở Xây dựng",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:06"
+   ]
+  },
+  {
+   "gia_tri": "Sở Khoa học và Công nghệ",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:07"
+   ]
+  },
+  {
+   "gia_tri": "Sở Văn hóa, Thể thao và Du lịch",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:08"
+   ]
+  },
+  {
+   "gia_tri": "Sở Giáo dục và Đào tạo",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:09"
+   ]
+  },
+  {
+   "gia_tri": "Sở Y tế",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:10"
+   ]
+  },
+  {
+   "gia_tri": "Thanh tra tỉnh",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:11"
+   ]
+  },
+  {
+   "gia_tri": "Văn phòng Ủy ban nhân dân",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:12"
+   ]
+  },
+  {
+   "gia_tri": "Sở Ngoại vụ (đặc thù; không lập thì chức năng về Văn phòng UBND)",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:13"
+   ]
+  },
+  {
+   "gia_tri": "Sở Dân tộc và Tôn giáo (đặc thù; không lập thì chức năng về Sở Nội vụ)",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:14"
+   ]
+  },
+  {
+   "gia_tri": "Sở Du lịch (đặc thù; có Sở Du lịch thì Sở Văn hóa, Thể thao và Du lịch đổi tên thành Sở Văn hóa và Thể thao)",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:15"
+   ]
+  },
+  {
+   "gia_tri": "Sở Quy hoạch - Kiến trúc (chỉ Hà Nội và Thành phố Hồ Chí Minh)",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:16"
+   ]
+  },
+  {
+   "gia_tri": "Văn phòng UBND kiêm đối ngoại khi không lập Sở Ngoại vụ",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:17"
+   ]
+  },
+  {
+   "gia_tri": "Sở Văn hóa, Thể thao và Du lịch đổi tên thành Sở Văn hóa và Thể thao ở địa phương có Sở Du lịch",
+   "claim": [
+    "so_ubnd_tinh.sau_sap_xep:18"
+   ]
+  }
+ ],
+ "so_ubnd_tinh.pham_vi": [
+  {
+   "gia_tri": "cơ quan chuyên môn thuộc UBND cấp tỉnh gồm sở và cơ quan tương đương sở",
+   "claim": [
+    "so_ubnd_tinh.pham_vi:01"
+   ]
+  },
+  {
+   "gia_tri": "không phải sở: Ban Quản lý khu công nghiệp, khu kinh tế; Văn phòng Đoàn ĐBQH và HĐND tỉnh; đơn vị sự nghiệp; tổ chức ngành dọc của trung ương đặt tại địa phương",
+   "claim": [
+    "so_ubnd_tinh.pham_vi:02"
+   ]
+  },
+  {
+   "gia_tri": "Công an tỉnh không phải sở, ban, ngành thuộc UBND tỉnh",
+   "claim": [
+    "so_ubnd_tinh.pham_vi:03"
+   ]
+  },
+  {
+   "gia_tri": "khung số lượng: không quá 14 sở; Hà Nội, Thành phố Hồ Chí Minh không quá 15 sở",
+   "claim": [
+    "so_ubnd_tinh.pham_vi:04"
+   ]
+  },
+  {
+   "gia_tri": "sở làm việc theo chế độ thủ trưởng",
+   "claim": [
+    "so_ubnd_tinh.pham_vi:05"
+   ]
+  },
+  {
+   "gia_tri": "người đứng đầu sở gọi chung là Giám đốc sở, cấp phó là Phó Giám đốc sở",
+   "claim": [
+    "so_ubnd_tinh.pham_vi:06"
+   ]
+  }
+ ],
+ "so_ubnd_tinh.linh_vuc": [
+  {
+   "gia_tri": "hai cấp · tổ chức bộ máy, cán bộ → Sở Nội vụ",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:01"
+   ]
+  },
+  {
+   "gia_tri": "hai cấp · việc làm, người có công, lao động, bảo hiểm xã hội → Sở Nội vụ",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:02"
+   ]
+  },
+  {
+   "gia_tri": "hai cấp · tài chính, ngân sách; đầu tư → Sở Tài chính",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:03"
+   ]
+  },
+  {
+   "gia_tri": "hai cấp · công nghiệp, thương mại, xuất nhập khẩu → Sở Công Thương",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:04"
+   ]
+  },
+  {
+   "gia_tri": "hai cấp · nông nghiệp; phòng, chống thiên tai; đất đai, môi trường → Sở Nông nghiệp và Môi trường",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:05"
+   ]
+  },
+  {
+   "gia_tri": "hai cấp · xây dựng; giao thông vận tải, an toàn giao thông → Sở Xây dựng",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:06"
+   ]
+  },
+  {
+   "gia_tri": "hai cấp · khoa học, công nghệ, chuyển đổi số → Sở Khoa học và Công nghệ",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:07"
+   ]
+  },
+  {
+   "gia_tri": "hai cấp · văn hóa, thể thao, du lịch; báo chí, xuất bản → Sở Văn hóa, Thể thao và Du lịch",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:08"
+   ]
+  },
+  {
+   "gia_tri": "hai cấp · giáo dục, đào tạo, giáo dục nghề nghiệp → Sở Giáo dục và Đào tạo",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:09"
+   ]
+  },
+  {
+   "gia_tri": "hai cấp · y tế; bảo trợ xã hội, trẻ em → Sở Y tế",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:10"
+   ]
+  },
+  {
+   "gia_tri": "ba cấp · đầu tư, đấu thầu, đăng ký kinh doanh → Sở Kế hoạch và Đầu tư",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:11"
+   ]
+  },
+  {
+   "gia_tri": "ba cấp · công nghiệp, thương mại, xuất nhập khẩu → Sở Công Thương",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:12"
+   ]
+  },
+  {
+   "gia_tri": "ba cấp · nông nghiệp; phòng, chống thiên tai → Sở Nông nghiệp và Phát triển nông thôn",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:13"
+   ]
+  },
+  {
+   "gia_tri": "ba cấp · giao thông, an toàn giao thông → Sở Giao thông vận tải",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:14"
+   ]
+  },
+  {
+   "gia_tri": "ba cấp · đất đai, môi trường → Sở Tài nguyên và Môi trường",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:15"
+   ]
+  },
+  {
+   "gia_tri": "ba cấp · công nghệ thông tin, báo chí, viễn thông → Sở Thông tin và Truyền thông",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:16"
+   ]
+  },
+  {
+   "gia_tri": "ba cấp · lao động, việc làm, người có công, bảo trợ xã hội → Sở Lao động - Thương binh và Xã hội",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:17"
+   ]
+  },
+  {
+   "gia_tri": "ba cấp · văn hóa, thể thao, du lịch → Sở Văn hóa, Thể thao và Du lịch",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:18"
+   ]
+  },
+  {
+   "gia_tri": "ba cấp · khoa học và công nghệ → Sở Khoa học và Công nghệ",
+   "claim": [
+    "so_ubnd_tinh.linh_vuc:19"
+   ]
+  }
+ ],
+ "phong_ubnd_xa": [
+  {
+   "gia_tri": "Văn phòng Hội đồng nhân dân và Ủy ban nhân dân",
+   "claim": [
+    "phong_ubnd_xa:01"
+   ]
+  },
+  {
+   "gia_tri": "Phòng Kinh tế (xã, đặc khu) hoặc Phòng Kinh tế, Hạ tầng và Đô thị (phường, đặc khu Phú Quốc)",
+   "claim": [
+    "phong_ubnd_xa:02"
+   ]
+  },
+  {
+   "gia_tri": "Phòng Văn hóa - Xã hội",
+   "claim": [
+    "phong_ubnd_xa:03"
+   ]
+  },
+  {
+   "gia_tri": "từ 01/01/2026: UBND cấp tỉnh quyết định khung số lượng và tên gọi các phòng chuyên môn cấp xã",
+   "claim": [
+    "phong_ubnd_xa:04"
+   ]
+  },
+  {
+   "gia_tri": "phòng có con dấu và tài khoản riêng (từ 01/01/2026)",
+   "claim": [
+    "phong_ubnd_xa:05"
+   ]
+  }
+ ],
+ "so_ubnd_tinh.van_ban": [
+  {
+   "gia_tri": "NĐ 24/2014/NĐ-CP có hiệu lực từ 20/5/2014",
+   "claim": [
+    "so_ubnd_tinh.van_ban:01"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 45/2025/NĐ-CP có hiệu lực từ 01/3/2025, thay thế NĐ 24/2014 và NĐ 107/2020",
+   "claim": [
+    "so_ubnd_tinh.van_ban:02"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 150/2025/NĐ-CP có hiệu lực từ 16/6/2025, thay thế NĐ 45/2025",
+   "claim": [
+    "so_ubnd_tinh.van_ban:03"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 370/2025/NĐ-CP sửa đổi NĐ 150/2025, có hiệu lực từ 01/01/2026 (không sửa Điều 8, 9, 10 về tên và số lượng sở)",
+   "claim": [
+    "so_ubnd_tinh.van_ban:04"
    ]
   }
  ]

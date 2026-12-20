@@ -55,6 +55,11 @@ def RANG_BUOC_V2(a):
     if L == 'Giấy giới thiệu' and cap.startswith('Bộ') and q and q.startswith('ký trực tiếp'): return 'giấy giới thiệu cấp Bộ do Chánh Văn phòng hoặc thủ trưởng đơn vị ký TL. (suy luận; phản hồi C0136 lô b)'
     if L == 'Giấy ủy quyền' and q and not q.startswith('ký trực tiếp'): return 'giấy ủy quyền do chính người ủy quyền ký (suy luận; phản hồi C0119)'
     if L in PHIEU and q and q not in ('TL.', 'ký trực tiếp (không ghi quyền hạn)'): return 'phiếu do văn phòng ký thừa lệnh hoặc văn thư lập (suy luận; phản hồi C0272)'
+    # Luật v4 (J1 21/12/2026, nhóm c và phản hồi lô 2026-12-20)
+    if cap.startswith('Sở') and g('linh_vuc') == 'an ninh, trật tự': return 'Công an tỉnh là tổ chức ngành dọc, không phải sở thuộc UBND tỉnh; không sở nào quản lý an ninh, trật tự (so_ubnd_tinh.pham_vi:02, :03; suy luận; phản hồi C0137)'
+    if q == 'TL.' and cap.startswith('Chính phủ'): return 'văn bản của Thủ tướng: Thủ tướng ký, Phó Thủ tướng ký thay, Bộ trưởng ký khi được ủy quyền; không có ký thừa lệnh (tham_quyen_ban_hanh:05, :06; suy luận; phản hồi C0090)'
+    if L == 'Đề án' and cap.startswith('Chính phủ'): return 'đề án do bộ chủ trì xây dựng, trình Chính phủ, Thủ tướng quyết định; Thủ tướng không tự ký ban hành đề án (tham_quyen_ban_hanh:20, :21; suy luận; phản hồi C0238)'
+    if L == 'Kế hoạch' and q in ('TUQ.', 'TL.') and cap.startswith('UBND tỉnh'): return 'văn bản thuộc thẩm quyền UBND tỉnh do Chủ tịch hoặc Phó Chủ tịch ký; Chánh Văn phòng chỉ thông báo kết luận (tham_quyen_ban_hanh:15, :22; suy luận; phản hồi C0132)'
     return None
 
 def RANG_BUOC(a):

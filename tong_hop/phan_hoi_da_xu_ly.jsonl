@@ -23,3 +23,7 @@
 {"ca": "C0098-54a0de62da", "ngay_xu_ly": "2026-12-18", "cach": "ma trận v3: TL. ở xã chỉ từ chính quyền hai cấp (claim tham_quyen_ban_hanh:18 là NĐ 315/2025)", "luat": "ma_tran/sinh_ma_tran.py RANG_BUOC_V2"}
 {"ca": "C0080-5f7f2d9f6c", "ngay_xu_ly": "2026-12-18", "cach": "sửa bộ sinh du_kien: đính chính tên tỉnh bị cắt trong sổ bộ máy (Bà Rịa - Vũng Tàu)", "luat": "cong_viec/j3.py DINH_CHINH_TEN"}
 {"ca": "C0147-be3d138a19", "ngay_xu_ly": "2026-12-18", "cach": "sửa bộ sinh du_kien: Bộ chọn theo lĩnh vực quản lý ngành", "luat": "cong_viec/j3.py LV_BO"}
+{"ca": "C0137-b7b1c309cb", "ngay_xu_ly": "2026-12-21", "cach": "ma trận v4: Sở × an ninh, trật tự không sinh", "luat": "ma_tran/sinh_ma_tran.py RANG_BUOC_V2; so_ubnd_tinh.pham_vi:02, :03 (NĐ 150/2025 Điều 1 khoản 3, Điều 8, 9; suy luận)"}
+{"ca": "C0090-72b5e25343", "ngay_xu_ly": "2026-12-21", "cach": "ma trận v4: TL. không đi với Chính phủ, Thủ tướng", "luat": "ma_tran/sinh_ma_tran.py RANG_BUOC_V2; tham_quyen_ban_hanh:05, :06 (NĐ 191/2026 Điều 5 điểm i; suy luận)"}
+{"ca": "C0238-055d29a5f7", "ngay_xu_ly": "2026-12-21", "cach": "ma trận v4: Đề án không đứng tên Chính phủ, Thủ tướng", "luat": "ma_tran/sinh_ma_tran.py RANG_BUOC_V2; tham_quyen_ban_hanh:20, :21 (NĐ 191/2026 Điều 17, 18; suy luận)"}
+{"ca": "C0132-817d2dd953", "ngay_xu_ly": "2026-12-21", "cach": "ma trận v4: Kế hoạch của UBND tỉnh không ký TUQ., TL.", "luat": "ma_tran/sinh_ma_tran.py RANG_BUOC_V2; tham_quyen_ban_hanh:15, :22 (NĐ 314/2025 Điều 4, 26; suy luận)"}

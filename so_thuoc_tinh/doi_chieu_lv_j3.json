@@ -1,0 +1,184 @@
+{
+ "nhan": "INT",
+ "ngay": "2026-12-21",
+ "viec": "J1 nhóm (c)",
+ "ghi_chu": "Đối chiếu bảng LV (cong_viec/j3.py) với claim so_ubnd_tinh.*. Không sửa j3.py trong lượt này: lĩnh vực lệch một phần cần chủ kho chọn cách tách (đổi tên lĩnh vực, tách từ khoá hoặc ánh xạ theo từ khoá).",
+ "doi_chieu": [
+  {
+   "linh_vuc": "tổ chức bộ máy, cán bộ",
+   "lv_truoc": "Sở Nội vụ",
+   "lv_sau": "Sở Nội vụ",
+   "trang_thai_truoc": "khớp",
+   "trang_thai_sau": "khớp",
+   "claim_truoc": [
+    "so_ubnd_tinh.truoc_sap_xep:01"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.linh_vuc:01"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "linh_vuc": "tài chính, ngân sách",
+   "lv_truoc": "Sở Tài chính",
+   "lv_sau": "Sở Tài chính",
+   "trang_thai_truoc": "khớp",
+   "trang_thai_sau": "khớp",
+   "claim_truoc": [
+    "so_ubnd_tinh.truoc_sap_xep:04"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.linh_vuc:03"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "linh_vuc": "đất đai, tài nguyên, môi trường",
+   "lv_truoc": "Sở Tài nguyên và Môi trường",
+   "lv_sau": "Sở Nông nghiệp và Môi trường",
+   "trang_thai_truoc": "khớp",
+   "trang_thai_sau": "khớp",
+   "claim_truoc": [
+    "so_ubnd_tinh.linh_vuc:15"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.linh_vuc:05"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "linh_vuc": "xây dựng, giao thông",
+   "lv_truoc": "Sở Giao thông vận tải",
+   "lv_sau": "Sở Xây dựng",
+   "trang_thai_truoc": "lệch một phần",
+   "trang_thai_sau": "khớp",
+   "claim_truoc": [
+    "so_ubnd_tinh.linh_vuc:14",
+    "so_ubnd_tinh.truoc_sap_xep:08"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.linh_vuc:06"
+   ],
+   "ghi_chu": "trước sắp xếp: giao thông thuộc Sở Giao thông vận tải nhưng xây dựng, nhà ở thuộc Sở Xây dựng (hai sở riêng); từ khoá \"nhà ở\" không khớp Sở Giao thông vận tải"
+  },
+  {
+   "linh_vuc": "giáo dục, đào tạo",
+   "lv_truoc": "Sở Giáo dục và Đào tạo",
+   "lv_sau": "Sở Giáo dục và Đào tạo",
+   "trang_thai_truoc": "khớp",
+   "trang_thai_sau": "khớp",
+   "claim_truoc": [
+    "so_ubnd_tinh.truoc_sap_xep:14"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.linh_vuc:09"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "linh_vuc": "y tế",
+   "lv_truoc": "Sở Y tế",
+   "lv_sau": "Sở Y tế",
+   "trang_thai_truoc": "khớp",
+   "trang_thai_sau": "khớp",
+   "claim_truoc": [
+    "so_ubnd_tinh.truoc_sap_xep:15"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.linh_vuc:10"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "linh_vuc": "nông nghiệp",
+   "lv_truoc": "Sở Nông nghiệp và Phát triển nông thôn",
+   "lv_sau": "Sở Nông nghiệp và Môi trường",
+   "trang_thai_truoc": "khớp",
+   "trang_thai_sau": "khớp",
+   "claim_truoc": [
+    "so_ubnd_tinh.linh_vuc:13"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.linh_vuc:05"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "linh_vuc": "công thương, đầu tư",
+   "lv_truoc": "Sở Kế hoạch và Đầu tư",
+   "lv_sau": "Sở Tài chính",
+   "trang_thai_truoc": "lệch một phần",
+   "trang_thai_sau": "lệch một phần",
+   "claim_truoc": [
+    "so_ubnd_tinh.linh_vuc:11",
+    "so_ubnd_tinh.linh_vuc:12"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.linh_vuc:03",
+    "so_ubnd_tinh.linh_vuc:04"
+   ],
+   "ghi_chu": "đầu tư thuộc Sở Kế hoạch và Đầu tư (trước) / Sở Tài chính (sau), nhưng công nghiệp, thương mại, xuất khẩu (3 trong 4 từ khoá) thuộc Sở Công Thương ở cả hai thời kỳ"
+  },
+  {
+   "linh_vuc": "phòng chống thiên tai",
+   "lv_truoc": "Sở Nông nghiệp và Phát triển nông thôn",
+   "lv_sau": "Sở Nông nghiệp và Môi trường",
+   "trang_thai_truoc": "khớp",
+   "trang_thai_sau": "khớp",
+   "claim_truoc": [
+    "so_ubnd_tinh.linh_vuc:13"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.linh_vuc:05"
+   ],
+   "ghi_chu": ""
+  },
+  {
+   "linh_vuc": "an ninh, trật tự",
+   "lv_truoc": "Công an tỉnh",
+   "lv_sau": "Công an tỉnh",
+   "trang_thai_truoc": "lệch",
+   "trang_thai_sau": "lệch",
+   "claim_truoc": [
+    "so_ubnd_tinh.pham_vi:03"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.pham_vi:02",
+    "so_ubnd_tinh.pham_vi:03"
+   ],
+   "ghi_chu": "Công an tỉnh không phải sở thuộc UBND tỉnh (suy luận); ma trận v4 đã loại tổ hợp Sở × an ninh, trật tự; dùng được cho cấp UBND tỉnh (UBND ban hành, không đứng tên Công an)"
+  },
+  {
+   "linh_vuc": "khoa học, công nghệ, chuyển đổi số",
+   "lv_truoc": "Sở Thông tin và Truyền thông",
+   "lv_sau": "Sở Khoa học và Công nghệ",
+   "trang_thai_truoc": "lệch một phần",
+   "trang_thai_sau": "khớp",
+   "claim_truoc": [
+    "so_ubnd_tinh.linh_vuc:16",
+    "so_ubnd_tinh.linh_vuc:19"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.linh_vuc:07"
+   ],
+   "ghi_chu": "trước sắp xếp: công nghệ thông tin thuộc Sở Thông tin và Truyền thông nhưng khoa học, công nghệ, đổi mới sáng tạo thuộc Sở Khoa học và Công nghệ; NĐ 24/2014 không có cụm \"chuyển đổi số\""
+  },
+  {
+   "linh_vuc": "văn hóa, xã hội",
+   "lv_truoc": "Sở Lao động - Thương binh và Xã hội",
+   "lv_sau": "Sở Nội vụ",
+   "trang_thai_truoc": "lệch một phần",
+   "trang_thai_sau": "lệch một phần",
+   "claim_truoc": [
+    "so_ubnd_tinh.linh_vuc:17",
+    "so_ubnd_tinh.linh_vuc:18"
+   ],
+   "claim_sau": [
+    "so_ubnd_tinh.linh_vuc:02",
+    "so_ubnd_tinh.linh_vuc:08",
+    "so_ubnd_tinh.linh_vuc:10"
+   ],
+   "ghi_chu": "văn hóa, du lịch thuộc Sở Văn hóa, Thể thao và Du lịch ở cả hai thời kỳ; sau sắp xếp việc làm, người có công thuộc Sở Nội vụ nhưng an sinh (bảo trợ xã hội, trẻ em) thuộc Sở Y tế"
+  }
+ ]
+}
