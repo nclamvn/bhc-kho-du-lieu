@@ -857,6 +857,18 @@
    "claim": [
     "tham_quyen_ban_hanh:22"
    ]
+  },
+  {
+   "gia_tri": "Chính phủ có tờ trình gửi UBTVQH: Bộ trưởng Bộ Tư pháp thừa ủy quyền Thủ tướng, thay mặt Chính phủ ký tờ trình đề xuất Định hướng lập pháp",
+   "claim": [
+    "tham_quyen_ban_hanh:23"
+   ]
+  },
+  {
+   "gia_tri": "tờ trình dự án, dự thảo VBQPPL trình Chính phủ, Thủ tướng là văn bản trong quy trình ban hành (nội dung theo NĐ 78/2025 Điều 6)",
+   "claim": [
+    "tham_quyen_ban_hanh:24"
+   ]
   }
  ],
  "thue.doi_tuong_nop_thue": [
@@ -1730,6 +1742,592 @@
    "gia_tri": "NĐ 370/2025/NĐ-CP sửa đổi NĐ 150/2025, có hiệu lực từ 01/01/2026 (không sửa Điều 8, 9, 10 về tên và số lượng sở)",
    "claim": [
     "so_ubnd_tinh.van_ban:04"
+   ]
+  }
+ ],
+ "vbqppl.tham_quyen": [
+  {
+   "gia_tri": "Luật: Quốc hội ban hành",
+   "claim": [
+    "vbqppl.tham_quyen:01"
+   ]
+  },
+  {
+   "gia_tri": "Nghị quyết của Quốc hội: Quốc hội ban hành (thí điểm chính sách mới; tạm ngưng, điều chỉnh hiệu lực luật; vấn đề khác do Quốc hội quyết định)",
+   "claim": [
+    "vbqppl.tham_quyen:02"
+   ]
+  },
+  {
+   "gia_tri": "Pháp lệnh: Ủy ban Thường vụ Quốc hội ban hành khi được Quốc hội giao",
+   "claim": [
+    "vbqppl.tham_quyen:03"
+   ]
+  },
+  {
+   "gia_tri": "Nghị quyết của Ủy ban Thường vụ Quốc hội: giải thích Hiến pháp, luật, pháp lệnh; hướng dẫn hoạt động của HĐND; nội dung được Quốc hội giao",
+   "claim": [
+    "vbqppl.tham_quyen:04"
+   ]
+  },
+  {
+   "gia_tri": "Lệnh, quyết định của Chủ tịch nước: Chủ tịch nước ban hành",
+   "claim": [
+    "vbqppl.tham_quyen:05"
+   ]
+  },
+  {
+   "gia_tri": "Nghị quyết liên tịch: Ủy ban Thường vụ Quốc hội, Chính phủ, Đoàn Chủ tịch UBTƯ MTTQ Việt Nam ban hành, về công tác bầu cử",
+   "claim": [
+    "vbqppl.tham_quyen:06"
+   ]
+  },
+  {
+   "gia_tri": "Nghị định: Chính phủ ban hành",
+   "claim": [
+    "vbqppl.tham_quyen:07"
+   ]
+  },
+  {
+   "gia_tri": "Nghị định quy định vấn đề thuộc thẩm quyền Quốc hội, UBTVQH chưa đủ điều kiện làm luật, pháp lệnh: phải được UBTVQH đồng ý trước khi ban hành",
+   "claim": [
+    "vbqppl.tham_quyen:08"
+   ]
+  },
+  {
+   "gia_tri": "Nghị quyết của Chính phủ: Chính phủ ban hành (vấn đề cấp bách áp dụng có thời hạn; tạm ngưng, điều chỉnh hiệu lực nghị định; thí điểm chính sách)",
+   "claim": [
+    "vbqppl.tham_quyen:09"
+   ]
+  },
+  {
+   "gia_tri": "Quyết định (QPPL) của Thủ tướng Chính phủ: Thủ tướng ban hành",
+   "claim": [
+    "vbqppl.tham_quyen:10"
+   ]
+  },
+  {
+   "gia_tri": "Nghị quyết của Hội đồng Thẩm phán TANDTC: hướng dẫn áp dụng thống nhất pháp luật trong xét xử",
+   "claim": [
+    "vbqppl.tham_quyen:11"
+   ]
+  },
+  {
+   "gia_tri": "Thông tư của Chánh án TANDTC: quản lý các Tòa án nhân dân, Tòa án quân sự",
+   "claim": [
+    "vbqppl.tham_quyen:12"
+   ]
+  },
+  {
+   "gia_tri": "Thông tư của Viện trưởng VKSNDTC: Viện trưởng ban hành",
+   "claim": [
+    "vbqppl.tham_quyen:13"
+   ]
+  },
+  {
+   "gia_tri": "Thông tư của Bộ trưởng, Thủ trưởng cơ quan ngang Bộ: quy định chi tiết nội dung được giao; biện pháp quản lý nhà nước của mình",
+   "claim": [
+    "vbqppl.tham_quyen:14"
+   ]
+  },
+  {
+   "gia_tri": "Thông tư của Tổng Kiểm toán nhà nước: chuẩn mực, quy trình, hồ sơ kiểm toán nhà nước",
+   "claim": [
+    "vbqppl.tham_quyen:15"
+   ]
+  },
+  {
+   "gia_tri": "Thông tư liên tịch: giữa Chánh án TANDTC, Viện trưởng VKSNDTC, Tổng KTNN, Bộ trưởng (phối hợp tố tụng, thi hành án, tạm giữ, tạm giam; phòng, chống tham nhũng; bồi thường nhà nước)",
+   "claim": [
+    "vbqppl.tham_quyen:16"
+   ]
+  },
+  {
+   "gia_tri": "Không ban hành thông tư liên tịch giữa Bộ trưởng, Thủ trưởng cơ quan ngang Bộ với nhau",
+   "claim": [
+    "vbqppl.tham_quyen:17"
+   ]
+  },
+  {
+   "gia_tri": "Nghị quyết (QPPL) của HĐND cấp tỉnh: HĐND cấp tỉnh ban hành",
+   "claim": [
+    "vbqppl.tham_quyen:18"
+   ]
+  },
+  {
+   "gia_tri": "Quyết định (QPPL) của UBND cấp tỉnh: UBND cấp tỉnh ban hành",
+   "claim": [
+    "vbqppl.tham_quyen:19"
+   ]
+  },
+  {
+   "gia_tri": "VBQPPL của chính quyền địa phương ở đơn vị hành chính - kinh tế đặc biệt: theo Luật này và văn bản khác của Quốc hội",
+   "claim": [
+    "vbqppl.tham_quyen:20"
+   ]
+  },
+  {
+   "gia_tri": "Nghị quyết của HĐND cấp huyện (bản gốc Luật 64/2025): chỉ vấn đề được luật, nghị quyết Quốc hội giao; được phân cấp",
+   "claim": [
+    "vbqppl.tham_quyen:21"
+   ]
+  },
+  {
+   "gia_tri": "Quyết định của UBND cấp huyện (bản gốc Luật 64/2025): chỉ vấn đề được luật, nghị quyết Quốc hội giao; phân cấp",
+   "claim": [
+    "vbqppl.tham_quyen:22"
+   ]
+  }
+ ],
+ "vbqppl.nguyen_tac": [
+  {
+   "gia_tri": "VBQPPL là văn bản chứa quy phạm pháp luật, ban hành đúng thẩm quyền, hình thức, trình tự, thủ tục theo Luật",
+   "claim": [
+    "vbqppl.nguyen_tac:01"
+   ]
+  },
+  {
+   "gia_tri": "VBQPPL chỉ được sửa đổi, bổ sung, thay thế bằng VBQPPL của chính cơ quan, người đã ban hành văn bản đó (trừ ngoại lệ luật định)",
+   "claim": [
+    "vbqppl.nguyen_tac:02"
+   ]
+  },
+  {
+   "gia_tri": "VBQPPL bị bãi bỏ bằng văn bản của chính cơ quan, người đã ban hành hoặc của cơ quan, người có thẩm quyền",
+   "claim": [
+    "vbqppl.nguyen_tac:03"
+   ]
+  },
+  {
+   "gia_tri": "Văn bản sửa đổi, thay thế, bãi bỏ phải nêu rõ tên văn bản và phần, chương, mục, điều, khoản, điểm bị sửa",
+   "claim": [
+    "vbqppl.nguyen_tac:04"
+   ]
+  },
+  {
+   "gia_tri": "Ban hành văn bản thay thế khi thay đổi cơ bản chính sách, phạm vi, đối tượng hoặc sửa quá một phần hai tổng số điều",
+   "claim": [
+    "vbqppl.nguyen_tac:05"
+   ]
+  },
+  {
+   "gia_tri": "Một VBQPPL có thể đồng thời sửa đổi, thay thế, bãi bỏ nhiều VBQPPL do cùng một cơ quan ban hành",
+   "claim": [
+    "vbqppl.nguyen_tac:06"
+   ]
+  },
+  {
+   "gia_tri": "Căn cứ ban hành là VBQPPL có hiệu lực pháp lý cao hơn đang có hiệu lực, hoặc đã ban hành và có hiệu lực trước hoặc cùng lúc với văn bản được ban hành",
+   "claim": [
+    "vbqppl.nguyen_tac:07"
+   ]
+  },
+  {
+   "gia_tri": "Căn cứ ban hành gồm văn bản quy định thẩm quyền, chức năng của cơ quan ban hành và văn bản cao hơn quy định nội dung, cơ sở ban hành",
+   "claim": [
+    "vbqppl.nguyen_tac:08"
+   ]
+  }
+ ],
+ "vbqppl.the_thuc": [
+  {
+   "gia_tri": "ngôn ngữ: tiếng Việt, chính xác, phổ thông, thống nhất, rõ ràng, dễ hiểu",
+   "claim": [
+    "vbqppl.the_thuc:01"
+   ]
+  },
+  {
+   "gia_tri": "bố cục: phần, chương, mục, tiểu mục, điều, khoản, điểm; phần, chương, mục, tiểu mục, điều phải có tên",
+   "claim": [
+    "vbqppl.the_thuc:02"
+   ]
+  },
+  {
+   "gia_tri": "số, ký hiệu thể hiện số thứ tự, năm ban hành, loại văn bản, cơ quan hoặc người ban hành",
+   "claim": [
+    "vbqppl.the_thuc:03"
+   ]
+  },
+  {
+   "gia_tri": "tên văn bản = tên loại văn bản + tên gọi (câu ngắn gọn phản ánh nội dung chủ yếu)",
+   "claim": [
+    "vbqppl.the_thuc:04"
+   ]
+  },
+  {
+   "gia_tri": "chính: Quốc hiệu và Tiêu ngữ",
+   "claim": [
+    "vbqppl.the_thuc:05"
+   ]
+  },
+  {
+   "gia_tri": "chính: Tên cơ quan, tổ chức ban hành",
+   "claim": [
+    "vbqppl.the_thuc:06"
+   ]
+  },
+  {
+   "gia_tri": "chính: Số, ký hiệu",
+   "claim": [
+    "vbqppl.the_thuc:07"
+   ]
+  },
+  {
+   "gia_tri": "chính: Địa danh ban hành (nếu có)",
+   "claim": [
+    "vbqppl.the_thuc:08"
+   ]
+  },
+  {
+   "gia_tri": "chính: Thời gian thông qua hoặc ban hành",
+   "claim": [
+    "vbqppl.the_thuc:09"
+   ]
+  },
+  {
+   "gia_tri": "chính: Tên loại và trích yếu nội dung",
+   "claim": [
+    "vbqppl.the_thuc:10"
+   ]
+  },
+  {
+   "gia_tri": "chính: Nội dung",
+   "claim": [
+    "vbqppl.the_thuc:11"
+   ]
+  },
+  {
+   "gia_tri": "chính: Chức vụ, họ tên, chữ ký người có thẩm quyền",
+   "claim": [
+    "vbqppl.the_thuc:12"
+   ]
+  },
+  {
+   "gia_tri": "chính: Dấu, chữ ký của cơ quan, người có thẩm quyền ban hành",
+   "claim": [
+    "vbqppl.the_thuc:13"
+   ]
+  },
+  {
+   "gia_tri": "chính: Nơi nhận (nếu có)",
+   "claim": [
+    "vbqppl.the_thuc:14"
+   ]
+  },
+  {
+   "gia_tri": "bổ sung: Phụ lục",
+   "claim": [
+    "vbqppl.the_thuc:15"
+   ]
+  },
+  {
+   "gia_tri": "bổ sung: Dấu chỉ độ mật, mức độ khẩn",
+   "claim": [
+    "vbqppl.the_thuc:16"
+   ]
+  },
+  {
+   "gia_tri": "bổ sung: Ký hiệu người soạn thảo, số lượng bản phát hành",
+   "claim": [
+    "vbqppl.the_thuc:17"
+   ]
+  },
+  {
+   "gia_tri": "bổ sung: Địa chỉ, thư điện tử, cổng hoặc trang TTĐT",
+   "claim": [
+    "vbqppl.the_thuc:18"
+   ]
+  },
+  {
+   "gia_tri": "VBQPPL đánh số riêng cho từng loại văn bản của cơ quan, người ban hành",
+   "claim": [
+    "vbqppl.the_thuc:19"
+   ]
+  },
+  {
+   "gia_tri": "kỹ thuật trình bày (khổ giấy, lề, phông, cỡ chữ, viết hoa, vị trí thành phần, số trang) theo Phụ lục I nghị định",
+   "claim": [
+    "vbqppl.the_thuc:20"
+   ]
+  }
+ ],
+ "vbqppl.ky_thuat_trinh_bay": [
+  {
+   "gia_tri": "khổ giấy A4 (210 mm x 297 mm)",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:01"
+   ]
+  },
+  {
+   "gia_tri": "trình bày theo chiều dài khổ A4; phụ lục có bảng, biểu có thể theo chiều rộng",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:02"
+   ]
+  },
+  {
+   "gia_tri": "lề trên, dưới, phải 15–20 mm; lề trái 30–35 mm",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:03"
+   ]
+  },
+  {
+   "gia_tri": "phông Times New Roman, Unicode TCVN 6909:2001, màu đen",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:04"
+   ]
+  },
+  {
+   "gia_tri": "số trang: số Ả Rập, cỡ 13, không hiện ở trang đầu, canh giữa lề trên",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:05"
+   ]
+  },
+  {
+   "gia_tri": "Quốc hiệu: in hoa, cỡ 12–13, đứng, đậm, trên cùng bên phải trang đầu",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:06"
+   ]
+  },
+  {
+   "gia_tri": "Tiêu ngữ: in thường, cỡ 13–14, đứng, đậm, canh giữa dưới Quốc hiệu, gạch nối có cách chữ, đường kẻ dưới bằng độ dài dòng chữ",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:07"
+   ]
+  },
+  {
+   "gia_tri": "tên cơ quan hoặc chức danh ban hành: một dòng, in hoa, cỡ 12–13, đậm, trên cùng bên trái; đường kẻ dưới 1/3–1/2 dòng chữ",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:08"
+   ]
+  },
+  {
+   "gia_tri": "lệnh, quyết định của Chủ tịch nước: hình Quốc huy phía trên chức danh Chủ tịch nước",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:09"
+   ]
+  },
+  {
+   "gia_tri": "số, ký hiệu luật, nghị quyết Quốc hội, pháp lệnh, nghị quyết UBTVQH: loại văn bản, số thứ tự, năm, tên viết tắt cơ quan, số khóa Quốc hội",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:10"
+   ]
+  },
+  {
+   "gia_tri": "số, ký hiệu nghị quyết liên tịch, thông tư liên tịch: số thứ tự, năm, viết tắt loại, viết tắt các cơ quan cùng ban hành",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:11"
+   ]
+  },
+  {
+   "gia_tri": "số, ký hiệu lệnh, quyết định Chủ tịch nước: số thứ tự, năm, viết tắt loại, chữ viết tắt chức danh Chủ tịch nước",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:12"
+   ]
+  },
+  {
+   "gia_tri": "số, ký hiệu VBQPPL khác: số thứ tự, năm ban hành, viết tắt tên loại, viết tắt cơ quan hoặc chức danh ban hành",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:13"
+   ]
+  },
+  {
+   "gia_tri": "ký hiệu: in hoa, cỡ 13, đứng; giữa số và ký hiệu có \"/\", giữa các nhóm chữ viết tắt có \"-\", không cách chữ",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:14"
+   ]
+  },
+  {
+   "gia_tri": "số thứ tự đánh theo từng loại văn bản trong năm, từ 01 (01/01–31/12); cơ quan hình thành do sắp xếp bộ máy: số 01 tính từ ngày chính thức hoạt động; năm ghi đủ các số",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:15"
+   ]
+  },
+  {
+   "gia_tri": "từ \"Số\" in thường, cỡ 13, sau có dấu hai chấm; số nhỏ hơn 10 thêm 0 phía trước",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:16"
+   ]
+  },
+  {
+   "gia_tri": "số khóa Quốc hội trong số, ký hiệu: số Ả Rập (vd. QH15)",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:17"
+   ]
+  },
+  {
+   "gia_tri": "tên luật, pháp lệnh: in hoa, cỡ 14, đứng, đậm, canh giữa; tên loại và tên gọi trên các dòng riêng",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:18"
+   ]
+  },
+  {
+   "gia_tri": "văn bản khác: tên loại in hoa, cỡ 14, đứng, đậm, canh giữa; tên gọi in thường, cỡ 13–14, đứng, đậm, dưới tên loại",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:19"
+   ]
+  },
+  {
+   "gia_tri": "địa danh văn bản trung ương: tên tỉnh, thành phố nơi cơ quan đóng trụ sở; địa phương: tên chính thức của đơn vị hành chính",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:20"
+   ]
+  },
+  {
+   "gia_tri": "ngày, tháng, năm: ngày thông qua hoặc ký ban hành, viết đủ, số Ả Rập; số nhỏ hơn 10 và tháng 1, 2 thêm 0",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:21"
+   ]
+  },
+  {
+   "gia_tri": "địa danh, ngày tháng năm cùng dòng với số, ký hiệu (trừ văn bản Quốc hội, UBTVQH, HĐND); in thường, cỡ 13–14, nghiêng",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:22"
+   ]
+  },
+  {
+   "gia_tri": "nghị định, nghị quyết Chính phủ: TM. Chính phủ, Thủ tướng ký; nghị quyết HĐTP: Chánh án ký TM.; quyết định UBND các cấp: TM. UBND, Chủ tịch ký",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:23"
+   ]
+  },
+  {
+   "gia_tri": "quyết định Thủ tướng, thông tư (Bộ trưởng, Chánh án, Viện trưởng, Tổng KTNN), quyết định Chủ tịch UBND cấp tỉnh: ghi chức vụ người ký (không TM.)",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:24"
+   ]
+  },
+  {
+   "gia_tri": "nghị quyết liên tịch: Chủ tịch Quốc hội, Thủ tướng, Chủ tịch UBTƯ MTTQ ký TM. từng cơ quan",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:25"
+   ]
+  },
+  {
+   "gia_tri": "thông tư liên tịch: người đứng đầu các cơ quan cùng ký; cơ quan chủ trì bên phải, cơ quan cùng ký bên trái",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:26"
+   ]
+  },
+  {
+   "gia_tri": "nghị quyết HĐND các cấp: Chủ tịch HĐND ký",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:27"
+   ]
+  },
+  {
+   "gia_tri": "cấp phó được giao ký thay: ghi \"KT.\" trước chức vụ người có thẩm quyền",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:28"
+   ]
+  },
+  {
+   "gia_tri": "chức vụ người ký: in hoa, cỡ 13, đứng, đậm; họ tên: in thường, cỡ 13–14, đứng, đậm",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:29"
+   ]
+  },
+  {
+   "gia_tri": "dấu đóng sau khi người có thẩm quyền ký, theo pháp luật về công tác văn thư",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:30"
+   ]
+  },
+  {
+   "gia_tri": "nơi nhận có thể gồm: cơ quan giám sát, kiểm tra; cơ quan công báo; cơ quan thi hành; cơ quan, tổ chức, cá nhân liên quan; đơn vị lưu và đơn vị soạn thảo",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:31"
+   ]
+  },
+  {
+   "gia_tri": "\"Nơi nhận\" in thường, cỡ 12, nghiêng, đậm; danh sách cỡ 11, mỗi nơi một dòng, gạch đầu dòng, cuối dòng chấm phẩy",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:32"
+   ]
+  },
+  {
+   "gia_tri": "dòng cuối nơi nhận: \"Lưu: VT, <viết tắt đơn vị soạn thảo> (số bản).\"",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:33"
+   ]
+  },
+  {
+   "gia_tri": "căn cứ ban hành: in thường, cỡ 14, nghiêng, dưới tên văn bản; mỗi căn cứ một dòng, cuối dòng chấm phẩy",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:34"
+   ]
+  },
+  {
+   "gia_tri": "nghị quyết Quốc hội, UBTVQH: sau căn cứ là \"QUYẾT NGHỊ:\" in hoa, cỡ 14, đứng, đậm, canh giữa",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:35"
+   ]
+  },
+  {
+   "gia_tri": "nội dung: in thường, cỡ 13–14, đứng, căn đều hai lề; lùi đầu dòng 1–1,27 cm; cách đoạn tối thiểu 6 pt; cách dòng từ đơn đến 1,5 lines",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:36"
+   ]
+  },
+  {
+   "gia_tri": "\"Phần\", \"Chương\": số thứ tự số La Mã; tên phần, chương in hoa, cỡ 14, đứng, đậm, canh giữa",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:37"
+   ]
+  },
+  {
+   "gia_tri": "bản NĐ 78/2025 (01/4–30/6/2025): số khóa Quốc hội trong số, ký hiệu ghi bằng số La Mã",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:38"
+   ]
+  },
+  {
+   "gia_tri": "bản NĐ 78/2025 (01/4–30/6/2025): nghị quyết HĐND các cấp do Chủ tịch HĐND ký chứng thực",
+   "claim": [
+    "vbqppl.ky_thuat_trinh_bay:39"
+   ]
+  }
+ ],
+ "vbqppl.van_ban": [
+  {
+   "gia_tri": "Luật 64/2025/QH15 có hiệu lực từ 01/4/2025",
+   "claim": [
+    "vbqppl.van_ban:01"
+   ]
+  },
+  {
+   "gia_tri": "Luật 80/2015/QH13 (sửa đổi bởi Luật 63/2020/QH14) hết hiệu lực khi Luật 64/2025 có hiệu lực, trừ các khoản chuyển tiếp",
+   "claim": [
+    "vbqppl.van_ban:02"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 78/2025/NĐ-CP có hiệu lực từ 01/4/2025",
+   "claim": [
+    "vbqppl.van_ban:03"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 34/2016/NĐ-CP và NĐ 154/2020/NĐ-CP hết hiệu lực từ 01/4/2025 (khi NĐ 78/2025 có hiệu lực)",
+   "claim": [
+    "vbqppl.van_ban:04"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 187/2025/NĐ-CP có hiệu lực từ 01/7/2025, sửa đổi NĐ 78/2025 và NĐ 79/2025",
+   "claim": [
+    "vbqppl.van_ban:05"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 187/2025 thay Phụ lục I (thể thức, kỹ thuật trình bày) và Phụ lục II, III, IV của NĐ 78/2025",
+   "claim": [
+    "vbqppl.van_ban:06"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 187/2025 căn cứ Luật 64/2025 được sửa đổi, bổ sung bởi Luật 87/2025/QH15",
+   "claim": [
+    "vbqppl.van_ban:07"
    ]
   }
  ]
