@@ -1,0 +1,1139 @@
+             Người ký: CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ
+             Email: [EMAIL]
+             Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+             Thời gian ký: 21.12.2026 16:25:30 +07:00
+
+
+
+
+BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+                                                                    Độc lập - Tự do - Hạnh phúc
+
+    Số: 83   /2026/TT-BNNMT                                      Hà Nội, ngày 18 tháng 12 năm 2026
+
+
+                                                        THÔNG TƯ
+     Quy định về hoạt động chăn nuôi và sản phẩm xử lý chất thải chăn nuôi
+
+
+         Căn cứ Luật Chăn nuôi số 32/2018/QH14 được sửa đổi, bổ sung bởi Luật
+   số 146/2025/QH15 và Luật số 21/2026/QH16;
+         Căn cứ Nghị định số 13/2020/NĐ-CP của Chính phủ hướng dẫn chi tiết
+   Luật Chăn nuôi được sửa đổi, bổ sung bởi Nghị định số 46/2022/NĐ-CP và Nghị
+   định số 32/2026/NĐ-CP;
+        Căn cứ Nghị định số 355/2026/NĐ-CP của Chính phủ quy định chức năng,
+   nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Môi trường;
+         Theo đề nghị của Cục trưởng Cục Chăn nuôi và Thú y;
+         Bộ trưởng Bộ Nông nghiệp và Môi trường ban hành Thông tư quy định về
+   hoạt động chăn nuôi và sản phẩm xử lý chất thải chăn nuôi.
+                                                     Chương I
+                                                 QUY ĐỊNH CHUNG
+         Điều 1. Phạm vi điều chỉnh
+         1. Quy định chi tiết một số điều của Luật Chăn nuôi, gồm:
+        a) Khoản 4 Điều 11 về mã số cơ sở chăn nuôi, truy xuất nguồn gốc sản
+   phẩm chăn nuôi;
+         b) Khoản 2 Điều 52 về quy mô chăn nuôi;
+         c) Khoản 4 Điều 53 về mật độ chăn nuôi;
+         d) Khoản 2 Điều 54 về loại, số lượng vật nuôi phải thực hiện kê khai, thời
+   điểm kê khai và mẫu kê khai hoạt động chăn nuôi;
+         đ) Khoản 3 Điều 55 về khoảng cách an toàn trong chăn nuôi trang trại;
+         e) Khoản 3 Điều 65 về khoảng cách giữa các điểm đặt ong mật, phương
+   thức di chuyển đàn ong mật;
+         g) Khoản 2 Điều 68 về Danh mục động vật khác được phép chăn nuôi và
+   quy định quản lý động vật thuộc Danh mục này.
+         2. Quy định chi tiết khoản 1 Điều 31 Nghị định số 13/2020/NĐ-CP được
+   sửa đổi, bổ sung bởi Nghị định số 46/2022/NĐ-CP và Nghị định số 32/2026/NĐ-
+                                       2
+
+CP về Danh mục hóa chất, chế phẩm sinh học, vi sinh vật được phép sử dụng
+trong sản phẩm xử lý chất thải chăn nuôi tại Việt Nam.
+      Điều 2. Đối tượng áp dụng
+      Thông tư này áp dụng đối với cơ quan nhà nước, tổ chức, cá nhân liên quan
+đến hoạt động quy định tại Điều 1 Thông tư này.
+      Điều 3. Giải thích từ ngữ
+      Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
+       1. Truy xuất nguồn gốc sản phẩm chăn nuôi là hoạt động theo dõi, giám
+sát, xác định được một đơn vị sản phẩm chăn nuôi theo thời gian và địa điểm qua
+từng công đoạn của chuỗi cung ứng.
+      2. Vật mang dữ liệu truy xuất nguồn gốc là phương tiện hoặc vật thể chứa
+đựng dữ liệu hoặc đường dẫn đến dữ liệu sản phẩm, hàng hóa (bao gồm nhưng
+không giới hạn: tem, nhãn, thẻ và vật thể phù hợp khác), bảo đảm thiết bị có thể
+đọc được; dữ liệu có thể xác thực được.
+      3. Thiết bị có thể đọc được là các phương tiện công nghệ như máy quét mã
+vạch, đầu đọc RFID, điện thoại thông minh, camera quét mã và các thiết bị khác
+có khả năng thu nhận và giải mã dữ liệu được lưu trữ trên vật mang dữ liệu.
+      4. Dữ liệu truy xuất nguồn gốc là các dữ liệu từ các bộ phận và quá trình
+khác nhau trong phạm vi truy xuất nguồn gốc đã xác định. Dữ liệu truy xuất nguồn
+gốc bao gồm dữ liệu về chất lượng, an toàn và các thông tin cơ bản của kiểu loại,
+lô hoặc một đơn vị sản phẩm, hàng hóa.
+      5. Cộng đồng dân cư là nơi tập hợp người dân, hộ gia đình cư trú tập trung
+trong phạm vi một khu vực nhất định, gồm: thôn, xóm, làng, bản, ấp, buôn, phum,
+sóc, khóm, tổ dân phố và đơn vị dân cư tương đương.
+       6. Nguồn nước sinh hoạt là nguồn nước có chức năng cấp nước cho mục
+đích sinh hoạt.
+      7. Chất nền là nguyên liệu hoặc hỗn hợp nguyên liệu mà giun quế, ruồi lính
+đen sống và phát triển trên đó.
+                         Chương II
+      MÃ SỐ CƠ SỞ CHĂN NUÔI VÀ TRUY XUẤT NGUỒN GỐC
+                   SẢN PHẨM CHĂN NUÔI
+      Điều 4. Quản lý mã số cơ sở chăn nuôi
+      1. Chủ cơ sở chăn nuôi truy cập Hệ thống cơ sở dữ liệu quốc gia về chăn
+nuôi và thú y để lập tài khoản và thực hiện kê khai như sau:
+      a) Chủ cơ sở chăn nuôi lập tài khoản để đăng nhập tại địa chỉ tên miền
+csdlchannuoi.mae.gov.vn. Thông tin lập tài khoản gồm tên đăng nhập là mã số
+                                        3
+
+doanh nghiệp hoặc mã số thuế hoặc số định danh cá nhân của chủ cơ sở chăn nuôi.
+Thông tin kê khai khi lập tài khoản gồm các trường thông tin quy định trong Hệ
+thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y;
+      b) Thực hiện kê khai thông tin theo quy định tại Phụ lục V ban hành kèm
+theo Thông tư này, áp dụng đối với tất cả các cơ sở chăn nuôi thuộc đối tượng
+phải kê khai hoạt động chăn nuôi;
+      c) Khuyến khích cơ sở chăn nuôi thuộc đối tượng phải kê khai chăn nuôi;
+cơ sở hoạt động chăn nuôi khác gồm: cơ sở chăn nuôi không thuộc đối tượng phải
+kê khai chăn nuôi, cơ sở thu gom, giết mổ, pha lóc, sơ chế, chế biến, kinh doanh
+sản phẩm chăn nuôi, sản phẩm giống vật nuôi thực hiện kê khai để đăng ký truy
+xuất nguồn gốc sản phẩm chăn nuôi trên Hệ thống cơ sở dữ liệu quốc gia về chăn
+nuôi và thú y.
+      2. Cấp mã số định danh cơ sở chăn nuôi
+       a) Đối với trường hợp kê khai quy định tại điểm b khoản 1 Điều này, Hệ
+thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y tự động cấp mã số định danh
+cho cơ sở ngay khi hoàn thành kê khai hoạt động chăn nuôi trên Hệ thống cơ sở
+dữ liệu quốc gia về chăn nuôi và thú y;
+       b) Đối với trường hợp kê khai quy định tại điểm c khoản 1 Điều này, Hệ
+thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y tự động cấp mã số định danh
+cho cơ sở ngay khi hoàn thành kê khai đầy đủ thông tin đăng ký truy xuất nguồn
+gốc trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y;
+       c) Mã số do Hệ thống cấp được thông báo trên tài khoản và gửi đến thư
+điện tử của tổ chức, cá nhân hoặc các nền tảng số khác mà tổ chức, cá nhân đăng
+ký. Trường hợp từ chối cấp, phải nêu rõ lý do;
+      d) Cấu trúc mã số định danh cơ sở chăn nuôi gồm:
+                       (414) 893 MMMM PPPPP C (254) X Y
+      Trong đó:
+      (414): Số phân định địa điểm toàn cầu GS1;
+      893: Tiền tố GS1 được tổ chức GS1 cấp cho GS1 Việt Nam;
+      MMMM: Số định danh do GS1 Việt Nam cấp cho Cục Chăn nuôi và Thú y;
+     PPPPP: Số tham chiếu cơ sở để xác định cơ sở đơn nhất tại tỉnh, thành phố
+do Cục Chăn nuôi và Thú y cấp;
+      C: Số kiểm tra tính theo thuật toán;
+      (254): Số phân định mở rộng cho mã số địa điểm toàn cầu;
+      X: Loại hình cơ sở chăn nuôi được quy ước theo Phụ lục I ban hành kèm
+theo Thông tư này;
+                                         4
+
+     Y: Mã đối tượng vật nuôi được quy ước theo Phụ lục I ban hành kèm theo
+Thông tư này.
+      3. Thu hồi mã số định danh cơ sở chăn nuôi
+      Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y tự động thu hồi mã
+số định danh cơ sở chăn nuôi và thông báo đến thư điện tử hoặc các nền tảng số
+khác mà tổ chức, cá nhân đăng ký trong các trường hợp sau:
+       a) Tổ chức, cá nhân chăn nuôi thông báo ngừng sử dụng mã số định danh
+cơ sở trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y;
+       b) Quá thời hạn 60 ngày kể từ ngày nhận được thông báo yêu cầu khắc
+phục của Cơ quan được Chủ tịch Ủy ban nhân dân cấp tỉnh giao quản lý trong
+lĩnh vực chăn nuôi và thú y nhưng tổ chức, cá nhân không khắc phục được thông
+tin sai lệch được phát hiện qua kiểm tra, giám sát trên Hệ thống cơ sở dữ liệu
+quốc gia về chăn nuôi và thú y.
+      4. Cấp lại mã số định danh cơ sở chăn nuôi đối với trường hợp quy định tại
+điểm b khoản 3 Điều này.
+      Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y tự động cấp lại mã
+số định danh cơ sở chăn nuôi và thông báo đến thư điện tử hoặc các nền tảng số
+khác mà tổ chức, cá nhân đăng ký trên cơ sở kiểm tra, xác nhận thông tin của Cơ
+quan được Chủ tịch Ủy ban nhân dân cấp tỉnh giao quản lý trong lĩnh vực chăn
+nuôi và thú y; trường hợp từ chối cấp, phải nêu rõ lý do.
+      5. Trường hợp thay đổi thông tin kê khai theo quy định tại khoản 1 Điều này,
+tổ chức, cá nhân tự cập nhật thông tin thay đổi trên Hệ thống cơ sở dữ liệu quốc gia
+về chăn nuôi và thú y.
+      Điều 5. Quản lý mã số sản phẩm chăn nuôi
+       1. Khuyến khích tổ chức, cá nhân sản xuất, kinh doanh sản phẩm chăn nuôi
+và sản phẩm giống vật nuôi thiết lập dữ liệu phục vụ truy xuất nguồn gốc và kê
+khai trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y để được cấp mã
+số sản phẩm chăn nuôi.
+      2. Tổ chức, cá nhân đã được cấp mã số định danh cơ sở chăn nuôi có nhu
+cầu được cấp mã số sản phẩm chăn nuôi đăng nhập Hệ thống cơ sở dữ liệu quốc
+gia về chăn nuôi và thú y và thực hiện kê khai để truy xuất nguồn gốc sản phẩm
+chăn nuôi như sau:
+       a) Tổ chức, cá nhân đã được cấp mã số định danh cơ sở chăn nuôi đăng nhập
+tài khoản trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y tại địa chỉ tên
+miền csdlchannuoi.mae.gov.vn. Thông tin đăng nhập là mã số doanh nghiệp hoặc
+mã số thuế đối với tổ chức hoặc số định danh cá nhân đối với cá nhân;
+                                        5
+
+      b) Thực hiện kê khai thông tin sản phẩm để cấp mã số sản phẩm chăn nuôi
+theo quy định tại Điều 6 Thông tư này trên Hệ thống cơ sở dữ liệu quốc gia về
+chăn nuôi và thú y.
+      3. Sau khi nhận đầy đủ thông tin theo quy định tại điểm b khoản 2 Điều
+này, Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y tự động cấp mã số sản
+phẩm chăn nuôi cho cơ sở sản xuất, kinh doanh sản phẩm chăn nuôi và sản phẩm
+giống vật nuôi.
+      Mã số do Hệ thống cấp được thông báo trên tài khoản và thư điện tử hoặc
+các nền tảng số khác mà tổ chức, cá nhân đăng ký. Trường hợp từ chối cấp, phải
+nêu rõ lý do.
+      4. Cấu trúc mã số sản phẩm chăn nuôi gồm:
+                   (01) i 893 MMMM PPPPP C (10 hoặc 21) XYZS
+      Trong đó:
+      (01): Số phân định sản phẩm toàn cầu GS1;
+      i (từ số 0 đến số 9): Cấp độ đóng gói của sản phẩm;
+      893: Tiền tố GS1 được tổ chức GS1 cấp cho GS1 Việt Nam;
+      MMMM: Số định danh do GS1 Việt Nam cấp cho Cục Chăn nuôi và Thú y;
+      PPPPP: Số tham chiếu sản phẩm để xác định loại sản phẩm đơn nhất của
+cơ sở do Cục Chăn nuôi và Thú y cấp;
+      C: Số kiểm tra tính theo thuật toán;
+      (10 hoặc 21): Số lô/mẻ (10) hoặc số sê-ri (21) phân định đơn nhất cho một sản
+phẩm riêng rẽ của từng công đoạn;
+      X: Loại hình cơ sở chăn nuôi được quy ước theo Phụ lục I ban hành kèm
+theo Thông tư này;
+     Y: Mã đối tượng vật nuôi được quy ước theo Phụ lục I ban hành kèm theo
+Thông tư này;
+      Z: Mã phân loại sản phẩm chăn nuôi được quy ước theo Phụ lục I ban hành
+kèm theo Thông tư này.
+      S: Chuỗi ký tự bổ sung bảo đảm số sê-ri XYZS không trùng lặp giữa các
+đơn vị sản phẩm có cùng mã số sản phẩm chăn nuôi.
+      5. Thu hồi mã số sản phẩm chăn nuôi
+      Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y tự động thu hồi mã số
+sản phẩm chăn nuôi và thông báo đến thư điện tử hoặc các nền tảng số khác mà tổ
+chức, cá nhân đăng ký trong các trường hợp sau:
+                                         6
+
+       a) Tổ chức, cá nhân đã được cấp mã số sản phẩm chăn nuôi thông báo ngừng
+sử dụng mã số sản phẩm chăn nuôi trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi
+và thú y;
+      b) Quá thời hạn 60 ngày kể từ ngày nhận được thông báo yêu cầu khắc
+phục của Cơ quan được Chủ tịch Ủy ban nhân dân cấp tỉnh giao quản lý trong
+lĩnh vực chăn nuôi và thú y trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và
+thú y nhưng tổ chức, cá nhân không khắc phục được thông tin sai lệch được
+phát hiện qua kiểm tra, giám sát trên Hệ thống cơ sở dữ liệu quốc gia về chăn
+nuôi và thú y;
+       c) Tổ chức, cá nhân không lưu trữ hồ sơ theo quy định liên quan đến quá trình
+truy xuất nguồn gốc sản phẩm.
+       Điều 6. Yêu cầu đối với hệ thống truy xuất nguồn gốc sản phẩm chăn
+nuôi
+      1. Việc truy xuất nguồn gốc bắt buộc thực hiện đối với sản phẩm chăn nuôi
+thuộc diện phải truy xuất nguồn gốc theo quy định của pháp luật về chất lượng
+sản phẩm, hàng hóa và quy định chuyên ngành có liên quan. Khuyến khích tổ
+chức, cá nhân thực hiện truy xuất nguồn gốc đối với sản phẩm chăn nuôi khác.
+       2. Tổ chức, cá nhân thực hiện truy xuất nguồn gốc sản phẩm chăn nuôi phù hợp
+với Tiêu chuẩn quốc gia TCVN 13274:2020 Truy xuất nguồn gốc - Hướng dẫn định
+dạng các mã dùng cho truy vết.
+       3. Tổ chức, cá nhân thực hiện truy xuất nguồn gốc sản phẩm chăn nuôi sử
+dụng vật mang dữ liệu bảo đảm phù hợp với Tiêu chuẩn quốc gia TCVN
+13275:2020 Truy xuất nguồn gốc - Định dạng vật mang dữ liệu. Vật mang dữ liệu
+được dán, in, đính, đúc, chạm, khắc, gắn, hiển thị trực tiếp trên sản phẩm hoặc
+trên bao bì hoặc trong tài liệu kỹ thuật hoặc trên nhãn gắn trên sản phẩm ở vị trí
+dễ thấy, dễ đọc.
+      4. Khi thiết lập dữ liệu truy xuất nguồn gốc sản phẩm chăn nuôi, cơ sở sản
+xuất sản phẩm chăn nuôi phải ghi chép, lưu trữ, bảo đảm trích xuất và báo cáo
+được các thông tin sau:
+       a) Thông tin về lô sản xuất của sản phẩm:
+       Tên sản phẩm;
+       Số lô sản xuất của sản phẩm;
+       Số lượng hoặc khối lượng sản phẩm thuộc lô sản phẩm đã sản xuất;
+       Ngày sản xuất của lô sản phẩm;
+       Hạn sử dụng đối với sản phẩm;
+       Hình ảnh nhận diện sản phẩm;
+                                        7
+
+      Các công đoạn trong sản xuất, kinh doanh (bao gồm tối thiểu thông tin: mã
+truy vết sản phẩm, mã truy vết địa điểm và thời gian sự kiện truy xuất nguồn gốc
+của từng công đoạn);
+       Các tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia, tiêu chuẩn quốc tế,
+tiêu chuẩn khu vực, tiêu chuẩn cơ sở được áp dụng.
+      b) Số lượng sản phẩm đã xuất, còn tồn tại kho theo từng lô sản xuất của cơ
+sở sản xuất sản phẩm;
+      c) Danh sách tên, địa chỉ của khách hàng, các đại lý phân phối sản phẩm
+(nếu có); số lượng sản phẩm của lô sản xuất đã nhập, đã bán và còn tồn tại kho.
+      5. Khi thiết lập dữ liệu truy xuất nguồn gốc sản phẩm chăn nuôi, cơ sở kinh
+doanh sản phẩm chăn nuôi phải tổ chức ghi chép, lưu trữ, bảo đảm trích xuất và
+báo cáo được các thông tin sau đây:
+     a) Tên, địa chỉ của cơ sở cung cấp sản phẩm chăn nuôi cho cơ sở kinh
+doanh;
+     b) Thông tin về loại sản phẩm chăn nuôi, số lượng sản phẩm của lô sản
+phẩm đã nhập, đã bán và còn tồn tại kho của cơ sở kinh doanh;
+      c) Danh sách tên, địa chỉ của khách hàng, các đại lý phân phối sản phẩm
+(nếu có); số lượng sản phẩm của lô sản xuất đã nhập, đã bán.
+      6. Hệ thống truy xuất nguồn gốc sản phẩm chăn nuôi do tổ chức, cá nhân
+sử dụng phải bảo đảm:
+      a) Đầy đủ quá trình truy xuất nguồn gốc theo quy định trong tiêu chuẩn
+quốc gia, tiêu chuẩn quốc tế, tiêu chuẩn khu vực, tiêu chuẩn nước ngoài, tiêu
+chuẩn cơ sở đáp ứng quy định pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật;
+      b) Được công bố hợp chuẩn theo quy định của pháp luật về tiêu chuẩn và
+quy chuẩn kỹ thuật.
+      Trường hợp có quy chuẩn kỹ thuật quốc gia về hệ thống truy xuất nguồn
+gốc sản phẩm, hàng hóa, tổ chức, cá nhân phải thực hiện công bố hợp quy theo
+quy định của pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật.
+      7. Dữ liệu truy xuất nguồn gốc của từng sản phẩm chăn nuôi trong hệ thống
+truy xuất nguồn gốc sản phẩm bao gồm tối thiểu các thông tin sau:
+      a) Tên sản phẩm chăn nuôi và mã số sản phẩm chăn nuôi;
+      b) Hình ảnh sản phẩm chăn nuôi;
+      c) Tên và mã số đơn vị sản xuất, kinh doanh;
+      d) Địa chỉ đơn vị sản xuất, kinh doanh;
+      đ) Xuất xứ sản phẩm chăn nuôi;
+                                         8
+
+     e) Các sự kiện theo dõi trọng yếu và thời gian diễn ra sự kiện trong chuỗi
+cung ứng theo tiêu chuẩn quốc gia TCVN 12850 hoặc tiêu chuẩn về truy xuất
+nguồn gốc toàn cầu của GS1;
+      g) Thương hiệu, nhãn hiệu, số lô/mẻ hoặc số sê-ri sản phẩm (nếu có);
+      h) Thời hạn sử dụng của sản phẩm chăn nuôi (nếu có);
+        i) Các tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia, tiêu chuẩn quốc
+tế, tiêu chuẩn khu vực, tiêu chuẩn cơ sở được áp dụng.
+        8. Thông tin truy xuất nguồn gốc của cơ sở chăn nuôi, sản phẩm chăn nuôi
+được quản lý tập trung tại Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y
+và sẵn sàng kết nối với các hệ thống truy xuất nguồn gốc khác bao gồm các thông
+tin tối thiểu được quy định tại khoản 7 Điều này. Việc kết nối, chia sẻ và khai thác
+dữ liệu phải đúng mục đích, phạm vi, thẩm quyền, phân quyền truy cập và tuân
+thủ pháp luật về dữ liệu, bảo vệ dữ liệu cá nhân, bảo vệ bí mật nhà nước và bí mật
+kinh doanh.
+       9. Dữ liệu truy xuất nguồn gốc sản phẩm chăn nuôi để phục vụ người tiêu
+dùng tra cứu trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y, bao gồm
+tối thiểu các thông tin sau:
+      a) Tên sản phẩm chăn nuôi;
+      b) Hình ảnh sản phẩm chăn nuôi;
+      c) Tên đơn vị sản xuất, kinh doanh;
+      d) Địa chỉ đơn vị sản xuất, kinh doanh;
+      đ) Xuất xứ sản phẩm, hàng hóa;
+      e) Thương hiệu, nhãn hiệu, số lô/mẻ hoặc số sê-ri sản phẩm (nếu có);
+      g) Thời hạn sử dụng của sản phẩm chăn nuôi (nếu có).
+      10. Mỗi lô/mẻ sản phẩm chăn nuôi được định danh đơn nhất bởi một mã
+truy xuất nguồn gốc để truy xuất nguồn gốc. Mã truy xuất nguồn gốc được mã
+hóa trong vật mang dữ liệu.
+       Trường hợp vật mang dữ liệu chứa đường dẫn truy xuất nguồn gốc, đường
+dẫn được thiết lập theo tiêu chuẩn GS1 Digital Link, sử dụng các thành phần mã
+số sản phẩm chăn nuôi kết hợp với số lô/mẻ hoặc số sê-ri tương ứng, theo cấu
+trúc sau:
+      a) Truy xuất theo lô/mẻ sản phẩm:
+      https://{ten-mien}/01/{ma-san-pham}/10/{so-lo}
+      b) Truy xuất theo từng đơn vị sản phẩm:
+      https://{ten-mien}/01/{ma-san-pham}/21/{so-se-ri}
+                                       9
+
+      c) Truy xuất theo từng đơn vị sản phẩm, đồng thời thể hiện lô/mẻ:
+      https://{ten-mien}/01/{ma-san-pham}/10/{so-lo}/21/{so-se-ri}
+      Trong đó:
+      {ten-mien}: Tên miền của hệ thống cung cấp thông tin truy xuất nguồn gốc;
+      {ma-san-pham}: phần mã i893MMMMPPPPPC tại khoản 4 Điều 5 Thông
+tư này;
+      {so-lo}: Số lô/mẻ sản phẩm;
+     {so-se-ri}: Số sê-ri XYZS của từng đơn vị sản phẩm theo khoản 4 Điều 5
+Thông tư này.
+       Các nội dung trong dấu ngoặc nhọn được thay bằng giá trị tương ứng khi
+tạo lập đường dẫn. Định dạng, độ dài, tập ký tự và cách mã hóa các giá trị trên
+đường dẫn tuân thủ tiêu chuẩn GS1.
+      Đường dẫn được mã hóa trong vật mang dữ liệu và bảo đảm truy cập đến
+thông tin truy xuất nguồn gốc của đúng lô/mẻ hoặc đơn vị sản phẩm tương ứng.
+       11. Vật mang dữ liệu để truy xuất nguồn gốc bảo đảm tuân thủ quy định tại
+khoản 3 Điều này. Thông tin thu nhận trực tiếp sau khi giải mã vật mang dữ liệu
+hoặc được truy cập thông qua đường dẫn chứa trong vật mang dữ liệu bao gồm
+tối thiểu các thông tin quy định tại khoản 9 Điều này.
+      Đối với sản phẩm chăn nuôi không bắt buộc ghi hạn sử dụng, thời gian lưu
+trữ dữ liệu truy xuất nguồn gốc tối thiểu kể từ ngày sản xuất là 06 tháng đối với
+sản phẩm tươi sống và 24 tháng đối với sản phẩm đông lạnh, chế biến.
+       Đối với sản phẩm chăn nuôi phải ghi hạn sử dụng, thời gian lưu trữ dữ
+liệu truy xuất nguồn gốc tối thiểu là 12 tháng kể từ ngày hết hạn sử dụng của lô
+sản phẩm.
+      12. Tiếp cận hệ thống truy xuất nguồn gốc sản phẩm chăn nuôi trên Hệ
+thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y
+      a) Tổ chức, cá nhân chăn nuôi truy cập hệ thống truy xuất nguồn gốc sản
+phẩm chăn nuôi tại địa chỉ tên miền csdlchannuoi.mae.gov.vn hoặc ứng dụng di
+động do Cục Chăn nuôi và Thú y cung cấp và hướng dẫn;
+       b) Người tiêu dùng tra cứu thông tin truy xuất nguồn gốc sản phẩm chăn
+nuôi bằng cách quét mã QR hoặc thông qua các phần mềm đọc mã số, mã vạch
+theo tiêu chuẩn quốc gia hoặc tiêu chuẩn quốc tế.
+       13. Hệ thống truy xuất nguồn gốc sản phẩm chăn nuôi trên Hệ thống cơ sở
+dữ liệu quốc gia về chăn nuôi và thú y phải bảo đảm các yêu cầu như sau:
+       a) Hệ thống truy xuất nguồn gốc sản phẩm chăn nuôi được thiết kế theo các
+tiêu chuẩn về truy xuất nguồn gốc và quy định của pháp luật;
+                                       10
+
+       b) Hệ thống truy xuất nguồn gốc sản phẩm chăn nuôi có cơ chế thu thập,
+lưu trữ, xử lý và đồng bộ hóa dữ liệu theo thời gian thực hoặc theo định kỳ, bảo
+đảm tính chính xác, toàn vẹn và khả năng xác minh của thông tin truy xuất;
+      c) Hệ thống truy xuất nguồn gốc sản phẩm chăn nuôi được tích hợp các
+chức năng tự động kiểm tra, giám sát và có tín hiệu cảnh báo khi phát hiện dữ liệu
+không hợp lệ;
+      d) Hỗ trợ phân quyền truy cập, truy vết và phân tích lịch sử dữ liệu phục vụ
+công tác kiểm tra, giám sát.
+                        Chương III
+   QUY ĐỊNH VỀ HOẠT ĐỘNG CHĂN NUÔI VÀ SẢN PHẨM XỬ LÝ
+                  CHẤT THẢI CHĂN NUÔI
+                          Mục 1
+            QUY ĐỊNH VỀ HOẠT ĐỘNG CHĂN NUÔI
+      Điều 7. Quy mô chăn nuôi
+       1. Quy mô chăn nuôi được xác định bằng số đơn vị vật nuôi tại cùng một
+thời điểm đối với các loại vật nuôi được quy định tại Phụ lục II ban hành kèm theo
+Thông tư này.
+      2. Quy mô chăn nuôi được quy định như sau:
+      a) Chăn nuôi trang trại quy mô lớn: Từ 300 đơn vị vật nuôi trở lên;
+      b) Chăn nuôi trang trại quy mô vừa: Từ 30 đến dưới 300 đơn vị vật nuôi;
+      c) Chăn nuôi trang trại quy mô nhỏ: Từ 10 đến dưới 30 đơn vị vật nuôi;
+      d) Chăn nuôi nông hộ: Dưới 10 đơn vị vật nuôi.
+      3. Hệ số đơn vị vật nuôi quy định như sau:
+      a) Hệ số đơn vị vật nuôi sử dụng làm căn cứ quy đổi số lượng vật nuôi sang
+đơn vị vật nuôi;
+       b) Hệ số đơn vị vật nuôi, công thức chuyển đổi số lượng vật nuôi sang đơn
+vị vật nuôi quy định tại Phụ lục II ban hành kèm theo Thông tư này.
+      Điều 8. Mật độ chăn nuôi
+      1. Các tỉnh, thành phố trực thuộc trung ương được quy định thành các vùng
+như sau để xác định mật độ chăn nuôi:
+      a) Vùng Trung du và miền núi phía Bắc gồm 9 tỉnh: Lạng Sơn, Cao Bằng,
+Thái Nguyên, Tuyên Quang, Phú Thọ, Lào Cai, Lai Châu, Điện Biên, Sơn La;
+     b) Vùng Đồng bằng sông Hồng gồm 6 tỉnh, thành phố: Hà Nội, Hải Phòng,
+Ninh Bình, Hưng Yên, Bắc Ninh, Quảng Ninh;
+                                      11
+
+      c) Vùng Bắc Trung Bộ gồm 5 tỉnh, thành phố: Thanh Hóa, Nghệ An, Hà
+Tĩnh, Quảng Trị, Huế;
+     d) Vùng Duyên hải Nam Trung Bộ và Tây Nguyên gồm 6 tỉnh, thành phố:
+Đà Nẵng, Quảng Ngãi, Gia Lai, Đắk Lắk, Khánh Hòa, Lâm Đồng;
+     đ) Vùng Đông Nam Bộ gồm 3 tỉnh, thành phố: Thành phố Hồ Chí Minh,
+Đồng Nai, Tây Ninh;
+      e) Vùng Đồng bằng sông Cửu Long gồm 5 tỉnh, thành phố: Cần Thơ, Vĩnh
+Long, Đồng Tháp, An Giang, Cà Mau.
+      2. Mật độ chăn nuôi vùng áp dụng đối với địa phương thuộc từng vùng
+được quy định tại Phụ lục III ban hành kèm theo Thông tư này.
+      3. Mật độ chăn nuôi của tỉnh, thành phố thực hiện theo quy định tại khoản
+5 Điều 53 Luật Chăn nuôi.
+      Điều 9. Kê khai hoạt động chăn nuôi
+      1. Tổ chức, cá nhân chăn nuôi phải kê khai hoạt động chăn nuôi về loại, số
+lượng vật nuôi theo quy định tại Phụ lục IV ban hành kèm theo Thông tư này.
+      2. Tổ chức, cá nhân chăn nuôi thực hiện kê khai hoạt động chăn nuôi theo
+quy định tại Phụ lục V ban hành kèm theo Thông tư này như sau:
+      a) Kê khai định kỳ 02 lần/năm. Kỳ kê khai 6 tháng đầu năm, gửi kê khai từ
+ngày 25 tháng 6 đến ngày 30 tháng 6; kỳ kê khai 6 tháng cuối năm, gửi kê khai từ
+ngày 25 tháng 12 đến ngày 31 tháng 12 của năm kê khai;
+      b) Kê khai đột xuất trong thời hạn 03 ngày kể từ khi nhập về nuôi mới hoặc
+theo yêu cầu của cơ quan có thẩm quyền.
+      3. Hình thức kê khai
+      Tổ chức, cá nhân thực hiện kê khai hoạt động chăn nuôi trên Hệ thống cơ
+sở dữ liệu quốc gia về chăn nuôi và thú y hoặc bằng hình thức trực tiếp hoặc qua
+dịch vụ bưu chính hoặc qua môi trường mạng về Ủy ban nhân dân cấp xã.
+      Điều 10. Quy định khoảng cách an toàn trong chăn nuôi trang trại
+      1. Nguyên tắc xác định khoảng cách trong chăn nuôi trang trại
+       a) Khoảng cách từ trang trại chăn nuôi đến đối tượng chịu ảnh hưởng của
+hoạt động chăn nuôi là khoảng cách ngắn nhất từ chuồng nuôi hoặc khu vực chứa
+chất thải chăn nuôi đến tường rào hoặc ranh giới của đối tượng chịu ảnh hưởng;
+      b) Khoảng cách từ trang trại chăn nuôi đến trang trại chăn nuôi là khoảng
+cách ngắn nhất từ chuồng nuôi hoặc khu vực chứa chất thải chăn nuôi đến chuồng
+nuôi hoặc khu vực chứa chất thải chăn nuôi của trang trại khác.
+      2. Quy định khoảng cách trong chăn nuôi trang trại
+                                       12
+
+       a) Khoảng cách từ trang trại chăn nuôi quy mô nhỏ đến khu tập trung xử lý
+chất thải sinh hoạt, công nghiệp, đất ở hoặc nhà ở hợp pháp gần nhất của cộng
+đồng dân cư tối thiểu là 100 mét; trường học, bệnh viện, chợ tối thiểu là 150 mét;
+       b) Khoảng cách từ trang trại chăn nuôi quy mô vừa đến khu tập trung xử lý
+chất thải sinh hoạt, công nghiệp, đất ở hoặc nhà ở hợp pháp gần nhất của cộng
+đồng dân cư tối thiểu là 200 mét; trường học, bệnh viện, chợ, nguồn nước sinh
+hoạt cho cộng đồng dân cư tối thiểu là 300 mét;
+       c) Khoảng cách từ trang trại chăn nuôi quy mô lớn đến khu tập trung xử lý
+chất thải sinh hoạt, công nghiệp, đất ở hoặc nhà ở hợp pháp gần nhất của cộng
+đồng dân cư tối thiểu là 400 mét; trường học, bệnh viện, chợ, nguồn nước sinh
+hoạt cho cộng đồng dân cư tối thiểu là 500 mét;
+       d) Khoảng cách giữa 02 trang trại chăn nuôi của 02 chủ thể khác nhau tối
+thiểu là 50 mét;
+      đ) Trường hợp khoảng cách không đáp ứng quy định tại các điểm a, b và c
+khoản này, căn cứ điều kiện thực tế, Ủy ban nhân dân cấp tỉnh trình Hội đồng
+nhân dân cùng cấp xem xét, quyết định khoảng cách tối thiểu từ trang trại chăn
+nuôi đến đối tượng chịu ảnh hưởng của hoạt động chăn nuôi nhưng phải bảo đảm
+an toàn sinh học, an toàn dịch bệnh và bảo vệ môi trường.
+      Điều 11. Quy định về khoảng cách, phương thức di chuyển đàn ong mật
+      1. Khoảng cách giữa các điểm đặt ong mật
+     a) Điểm đặt ong mật là nơi có tối thiểu 50 đàn ong nội hoặc 100 đàn
+ong ngoại;
+      b) Khoảng cách tối thiểu giữa 02 điểm đặt ong nội là 01 ki-lô-mét; giữa 02
+điểm đặt ong ngoại là 02 ki-lô-mét; giữa 02 điểm đặt ong nội với ong ngoại là 02
+ki-lô-mét.
+      2. Phương thức di chuyển đàn ong mật
+      Đàn ong mật khi được di chuyển phải có nguồn gốc rõ ràng; có lịch trình
+trước khi di chuyển; có phương tiện phù hợp bảo đảm an toàn sinh học cho đàn
+ong, an toàn cho người và môi trường.
+     Điều 12. Quy định quản lý động vật khác thuộc Danh mục động vật
+khác được phép chăn nuôi
+      1. Danh mục động vật khác được phép chăn nuôi
+      a) Tiêu chí:
+      Không nằm trong Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo
+vệ, danh mục động vật rừng nguy cấp, quý, hiếm, động vật rừng thông thường,
+động vật thủy sản; các loài động vật thuộc các Phụ lục của Công ước về buôn
+                                        13
+
+bán quốc tế các loài động vật, thực vật hoang dã nguy cấp, Danh mục loài ngoại
+lai xâm hại;
+      Có tài liệu khoa học kiểm chứng xác định loài không gây ảnh hưởng đến
+môi trường, đa dạng sinh học và sức khỏe con người;
+      Có giá trị kinh tế và có nguồn gốc hợp pháp.
+      b) Danh mục động vật khác được phép chăn nuôi quy định tại Phụ lục VI
+ban hành kèm theo Thông tư này.
+      c) Khi có yêu cầu bằng văn bản của tổ chức, cá nhân, Cục Chăn nuôi và
+Thú y rà soát, đánh giá và trình Bộ trưởng Bộ Nông nghiệp và Môi trường ban
+hành Thông tư sửa đổi, bổ sung Danh mục động vật khác được phép chăn nuôi.
+      2. Quy định về quản lý chăn nuôi giun quế, ruồi lính đen, dế, bò cạp
+      a) Yêu cầu đối với cơ sở chăn nuôi
+      Cơ sở chăn nuôi phải có diện tích nuôi phù hợp, bảo đảm không gây ảnh
+hưởng đến sức khỏe con người, vật nuôi và môi trường. Khu vực nuôi phải có
+hàng rào làm bằng vật liệu phù hợp bao quanh;
+      Có chuồng nuôi, trang thiết bị chăn nuôi phù hợp với từng loại vật nuôi;
+      Lưu trữ dữ liệu về việc sử dụng thức ăn chăn nuôi và các dữ liệu khác bảo
+đảm truy xuất nguồn gốc trong thời gian tối thiểu một năm sau khi kết thúc chu
+kỳ nuôi;
+      Không sử dụng phân của động vật hoặc xác động vật mắc bệnh làm chất nền
+cho chăn nuôi giun quế, ruồi lính đen với mục đích làm thực phẩm, nguyên liệu chế
+biến cho người, thức ăn chăn nuôi; có thể sử dụng giun quế, ruồi lính đen, dế, bò
+cạp thu hoạch tự nhiên hợp pháp làm nguồn giống bổ sung cho cơ sở chăn nuôi;
+        Trường hợp cơ sở sử dụng ruồi lính đen, dế và sản phẩm giống của chúng
+nhập khẩu để chăn nuôi, phải lưu trữ hồ sơ do tổ chức, cá nhân xuất khẩu cung
+cấp để phục vụ công tác thanh tra, kiểm tra và truy xuất nguồn gốc sản phẩm. Việc
+nhập khẩu phải tuân thủ các quy định của pháp luật về chăn nuôi, thú y và pháp
+luật liên quan.
+       b) Tổ chức, cá nhân chăn nuôi ruồi lính đen, bò cạp vì mục đích thương mại
+phải thông báo phương án chăn nuôi, phương án quản lý và kiểm soát nguy cơ rủi
+ro trong hoạt động chăn nuôi theo biểu mẫu tại Phụ lục VII ban hành kèm theo
+Thông tư này.
+      c) Phương thức thông báo phương án chăn nuôi, phương án quản lý và kiểm
+soát nguy cơ rủi ro trong hoạt động chăn nuôi ruồi lính đen, bò cạp.
+      Tổ chức, cá nhân đã được cấp mã số định danh cơ sở chăn nuôi đăng nhập
+tài khoản trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y tại địa chỉ
+                                       14
+
+tên miền csdlchannuoi.mae.gov.vn; trường hợp chưa có tài khoản thì thực hiện
+đăng ký theo Điều 4 Thông tư này;
+      Thực hiện kê khai thông tin về phương án chăn nuôi, phương án quản lý và
+kiểm soát nguy cơ rủi ro trong hoạt động chăn nuôi theo Phụ lục VII ban hành
+kèm theo Thông tư này trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y.
+      d) Sau khi nhận đầy đủ thông tin theo quy định tại điểm c khoản này, Hệ
+thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y tự động cập nhật trạng thái cơ
+sở chăn nuôi đã thông báo phương án chăn nuôi, phương án quản lý và kiểm soát
+nguy cơ rủi ro trong hoạt động chăn nuôi và công khai thông báo này trên Hệ
+thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y;
+      đ) Kiểm tra việc thực hiện phương án chăn nuôi, phương án quản lý và kiểm
+soát nguy cơ rủi ro trong hoạt động chăn nuôi
+       Cơ quan kiểm tra: Cục Chăn nuôi và Thú y kiểm tra việc thực hiện phương
+án chăn nuôi, phương án quản lý và kiểm soát nguy cơ rủi ro trong hoạt động chăn
+nuôi trên phạm vi cả nước; cơ quan được Chủ tịch Ủy ban nhân dân cấp tỉnh giao
+quản lý nhà nước lĩnh vực chăn nuôi và thú y kiểm tra việc thực hiện phương án
+chăn nuôi, phương án quản lý và kiểm soát nguy cơ rủi ro trong hoạt động chăn
+nuôi trên địa bàn tỉnh.
+      Tần suất kiểm tra: Định kỳ 36 tháng/lần; kiểm tra đột xuất theo quy định.
+      Nội dung kiểm tra: Kiểm tra việc tuân thủ quy định tại điểm a, điểm b khoản
+2 Điều này; việc thực hiện phương án chăn nuôi, phương án quản lý và kiểm soát
+nguy cơ rủi ro trong hoạt động chăn nuôi của cơ sở chăn nuôi ruồi lính đen, bò
+cạp đã thông báo trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y.
+      3. Quy định quản lý chăn nuôi vịt trời, dông
+      Căn cứ quy mô chăn nuôi, cơ sở chăn nuôi vịt trời, dông phải đáp ứng quy
+định tại Điều 54 và các khoản 1, 2 Điều 55 hoặc Điều 56 Luật Chăn nuôi và các
+yêu cầu sau:
+       a) Tổ chức, cá nhân chỉ được nuôi vịt trời, dông có nguồn gốc hợp pháp và
+chịu trách nhiệm trước pháp luật về nguồn gốc của vịt trời, dông được nuôi;
+       b) Tổ chức, cá nhân nuôi vịt trời, dông phải có chuồng nuôi phù hợp với
+tập tính sinh học của vật nuôi, an toàn cho con người, vật nuôi khác, an toàn sinh
+học và an toàn thực phẩm theo quy định của pháp luật;
+       c) Cơ sở chăn nuôi phải thu thập, cập nhật và lưu trữ các thông tin trong
+quá trình chăn nuôi, truy xuất nguồn gốc vịt trời, dông.
+      4. Quy định quản lý chăn nuôi tằm
+       a) Tổ chức, cá nhân sản xuất, mua bán giống tằm thực hiện theo quy định
+tại khoản 1, các điểm b, c và đ khoản 2, khoản 3 Điều 22; khoản 6 Điều 23; Điều
+24 và Điều 25 Luật Chăn nuôi;
+                                        15
+
+      b) Khảo nghiệm, kiểm định giống tằm mới thực hiện theo quy định tại các
+Điều 26, 28, 29, 30 và 31 Luật Chăn nuôi;
+      c) Giống tằm được tạo ra bằng công nghệ biến đổi gen và giống tằm, nguồn
+gen tằm biến đổi gen nhập khẩu phải tuân thủ quy định của pháp luật về đa dạng
+sinh học.
+                           Mục 2
+      QUY ĐỊNH VỀ SẢN PHẨM XỬ LÝ CHẤT THẢI CHĂN NUÔI
+     Điều 13. Danh mục hóa chất, chế phẩm sinh học, vi sinh vật được phép
+sử dụng trong sản phẩm xử lý chất thải chăn nuôi tại Việt Nam
+      1. Danh mục hóa chất, chế phẩm sinh học, vi sinh vật được phép sử dụng
+trong sản phẩm xử lý chất thải chăn nuôi tại Việt Nam quy định tại Phụ lục VIII
+ban hành kèm theo Thông tư này.
+       2. Theo yêu cầu của tổ chức, cá nhân, Cục Chăn nuôi và Thú y cập nhật,
+công khai thông tin về hóa chất, chế phẩm sinh học, vi sinh vật, enzym, axit amin
+trong sản phẩm xử lý chất thải chăn nuôi thuộc trường hợp quy định tại Mục 4
+Phụ lục VIII ban hành kèm theo Thông tư này trên Hệ thống cơ sở dữ liệu quốc
+gia về chăn nuôi và thú y.
+      3. Khi có yêu cầu bằng văn bản của tổ chức, cá nhân, Cục Chăn nuôi và
+Thú y rà soát, điều tra, đánh giá thực tiễn, tổng hợp trình Bộ trưởng Bộ Nông
+nghiệp và Môi trường ban hành Thông tư sửa đổi, bổ sung Danh mục.
+                                Chương IV
+                           TỔ CHỨC THỰC HIỆN
+      Điều 14. Trách nhiệm thực hiện
+      1. Cơ quan thuộc Bộ Nông nghiệp và Môi trường
+      a) Cục Chăn nuôi và Thú y
+       Chủ trì, phối hợp với Sở Nông nghiệp và Môi trường các tỉnh, thành phố
+kiểm tra việc thực hiện Thông tư này, kịp thời phát hiện các tồn tại, bất cập trong
+quá trình quản lý để đề xuất với Bộ trưởng Bộ Nông nghiệp và Môi trường và
+Chủ tịch Ủy ban nhân dân cấp tỉnh các biện pháp xử lý.
+       Chủ trì, tham mưu xây dựng, tổ chức quản lý, vận hành Hệ thống cơ sở dữ
+liệu quốc gia về chăn nuôi và thú y để triển khai, quản lý mã số định danh cơ sở
+chăn nuôi, mã số sản phẩm chăn nuôi; xây dựng, vận hành, quản trị hệ thống truy
+xuất nguồn gốc sản phẩm chăn nuôi, kết nối dữ liệu với Cổng thông tin truy xuất
+nguồn gốc nông, lâm, thủy sản của Bộ Nông nghiệp và Môi trường; Cổng thông
+tin truy xuất nguồn gốc sản phẩm, hàng hóa quốc gia. Thông báo mã số cơ sở chăn
+nuôi xuất khẩu theo yêu cầu của nước nhập khẩu. Chủ trì xây dựng, trình Bộ Nông
+nghiệp và Môi trường ban hành hoặc ban hành theo thẩm quyền quy trình thực
+hành chăn nuôi tốt trong chăn nuôi động vật khác; định mức kinh tế - kỹ thuật,
+                                       16
+
+quy trình kỹ thuật chăn nuôi động vật khác trong Danh mục động vật khác được
+phép chăn nuôi bảo đảm an toàn sinh học và an toàn thực phẩm; ban hành tài liệu
+hướng dẫn kỹ thuật thực hiện các biện pháp chăn nuôi an toàn sinh học, vệ sinh
+môi trường cho cơ sở chăn nuôi gia súc, gia cầm và chăn nuôi động vật khác được
+phép chăn nuôi.
+      Chủ trì, phối hợp với Sở Nông nghiệp và Môi trường các tỉnh, thành phố
+thực hiện kiểm tra định kỳ, đột xuất việc thực hiện hoạt động chăn nuôi động vật
+khác thuộc Danh mục động vật khác được phép chăn nuôi.
+       Chủ trì, phối hợp với các cơ quan, đơn vị liên quan ban hành tài liệu hướng
+dẫn sử dụng Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y, tổ chức đào
+tạo hỗ trợ cơ sở chăn nuôi về đăng ký tài khoản, nhập dữ liệu và tra cứu thông tin
+trên Hệ thống nêu trên; cung cấp, hỗ trợ kỹ thuật cho các tổ chức, cá nhân tham
+gia hệ thống truy xuất nguồn gốc sản phẩm chăn nuôi.
+      b) Cục Chuyển đổi số
+      Bảo đảm hạ tầng kỹ thuật, an ninh mạng, an toàn thông tin; kết nối, chia sẻ,
+sao lưu, phục hồi dữ liệu khi Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú
+y được cài đặt, vận hành trên nền tảng hạ tầng dùng chung của Bộ Nông nghiệp
+và Môi trường.
+       Hướng dẫn các tiêu chí, yêu cầu kỹ thuật để kết nối, chia sẻ với Hệ thống
+truy xuất nguồn gốc nông, lâm, thủy sản của Bộ Nông nghiệp và Môi trường;
+Cổng thông tin truy xuất nguồn gốc sản phẩm, hàng hóa quốc gia; hướng dẫn chi
+tiết về chuẩn kết nối cho từng lĩnh vực chuyên môn khi kết nối với Cổng Thông
+tin truy xuất nguồn gốc nông, lâm, thủy sản của Bộ Nông nghiệp và Môi trường.
+      2. Ủy ban nhân dân cấp tỉnh
+      a) Tổ chức, hướng dẫn triển khai, kiểm tra việc thực hiện Thông tư này tại
+địa phương;
+      b) Tổ chức triển khai việc áp dụng hệ thống truy xuất nguồn gốc sản phẩm
+chăn nuôi, cơ sở chăn nuôi tại địa phương. Tuyên truyền, phổ biến hệ thống truy
+xuất nguồn gốc đối với sản phẩm chăn nuôi, cơ sở chăn nuôi; chỉ đạo cơ quan,
+đơn vị liên quan tổ chức đào tạo, hướng dẫn tổ chức, cá nhân chăn nuôi trên địa
+bàn thực hiện kê khai hoạt động chăn nuôi trên Hệ thống cơ sở dữ liệu quốc gia
+về chăn nuôi và thú y;
+      c) Tổng hợp, báo cáo kết quả kê khai định kỳ hoạt động chăn nuôi trên địa
+bàn 06 tháng đầu năm về Cục Chăn nuôi và Thú y trước ngày 10 tháng 7 hằng
+năm và kết quả kê khai hoạt động chăn nuôi 06 tháng cuối năm trước ngày 10
+tháng 01 của năm kế tiếp hoặc khi có yêu cầu của cơ quan có thẩm quyền; định
+kỳ hằng năm hoặc đột xuất khi có yêu cầu, báo cáo kết quả kiểm tra hoạt động
+truy xuất nguồn gốc thuộc phạm vi quản lý của địa phương;
+                                        17
+
+       d) Khai thác dữ liệu trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và
+thú y phục vụ công tác quản lý, chỉ đạo, điều hành sản xuất về chăn nuôi và thú y
+trên địa bàn; bảo đảm đúng mục đích, phạm vi, thẩm quyền, phân quyền truy cập
+và tuân thủ pháp luật về dữ liệu, bảo vệ dữ liệu cá nhân, bảo vệ bí mật nhà nước
+và bí mật kinh doanh;
+      đ) Chủ trì, phối hợp với Bộ Nông nghiệp và Môi trường quản lý kê khai
+hoạt động chăn nuôi, truy xuất nguồn gốc sản phẩm chăn nuôi trên địa bàn theo
+phân cấp và chức năng, nhiệm vụ được giao;
+       e) Kiểm tra, giám sát tổ chức, cá nhân chăn nuôi thực hiện biện pháp an
+toàn sinh học, vệ sinh môi trường trong chăn nuôi tại các cơ sở chăn nuôi trên địa
+bàn; kiểm tra, giám sát việc thực hiện phương án chăn nuôi, phương án quản lý
+và kiểm soát nguy cơ rủi ro trong hoạt động chăn nuôi ruồi lính đen, bò cạp trên
+địa bàn.
+      3. Tổ chức, cá nhân chăn nuôi; tổ chức, cá nhân thực hiện truy xuất nguồn
+gốc sản phẩm chăn nuôi và tổ chức, cá nhân cung cấp dịch vụ, giải pháp truy xuất
+nguồn gốc sản phẩm chăn nuôi
+      a) Tổ chức, cá nhân chăn nuôi
+      Thực hiện các biện pháp an toàn sinh học, vệ sinh môi trường trong chăn nuôi;
+      Tuân thủ quy định quản lý chăn nuôi động vật khác trong Danh mục động
+vật khác được phép chăn nuôi tại Điều 12 Thông tư này và quy định của pháp luật
+chăn nuôi;
+      Thực hiện kê khai hoạt động chăn nuôi theo quy định tại Điều 9 Thông tư này;
+      Chịu sự kiểm tra giám sát định kỳ hoặc đột xuất của cơ quan quản lý nhà
+nước có thẩm quyền.
+      b) Tổ chức, cá nhân thực hiện truy xuất nguồn gốc sản phẩm chăn nuôi
+       Lưu trữ đầy đủ dữ liệu phục vụ truy xuất nguồn theo quy định tại các khoản
+4, 5 và 11 Điều 6 Thông tư này;
+       Thực hiện công bố hệ thống truy xuất nguồn gốc sản phẩm phù hợp theo
+tiêu chuẩn quốc gia, quy chuẩn kỹ thuật quốc gia (nếu có), tiêu chuẩn quốc tế, tiêu
+chuẩn khu vực tương ứng;
+      Thực hiện truy xuất nguồn gốc sản phẩm chăn nuôi không bảo đảm an toàn
+ngay khi tự phát hiện hoặc nhận được thông tin cảnh báo của tổ chức, cá nhân về
+sản phẩm chăn nuôi không bảo đảm an toàn của cơ sở hoặc có yêu cầu của cơ
+quan có thẩm quyền; gửi báo cáo kết quả thực hiện truy xuất nguồn gốc về Cục
+Chăn nuôi và Thú y trong thời hạn 05 ngày làm việc kể từ khi tự phát hiện hoặc
+nhận được thông tin cảnh báo của tổ chức, cá nhân về sản phẩm chăn nuôi không
+bảo đảm an toàn của cơ sở hoặc yêu cầu của cơ quan có thẩm quyền. Báo cáo có
+đầy đủ các thông tin theo quy định tại các khoản 4, 5 Điều 6 Thông tư này. Trường
+hợp sản phẩm chăn nuôi không bảo đảm an toàn, phải thực hiện biện pháp thu hồi
+                                       18
+
+và xử lý theo quy định của pháp luật; đồng thời chịu mọi chi phí cho việc thu hồi,
+xử lý sản phẩm chăn nuôi không bảo đảm an toàn;
+       Khai báo đầy đủ, chính xác các trường thông tin có trong Hệ thống cơ sở
+dữ liệu quốc gia về chăn nuôi và thú y được quy định tại các Điều 4, 5 và 6 Thông
+tư này;
+      Chịu sự kiểm tra, giám sát của cơ quan quản lý nhà nước có thẩm quyền.
+     c) Trách nhiệm của tổ chức, cá nhân cung cấp dịch vụ, giải pháp truy xuất
+nguồn gốc sản phẩm chăn nuôi
+      Cung cấp dịch vụ, giải pháp truy xuất nguồn gốc sản phẩm chăn nuôi đáp
+ứng yêu cầu quy định tại Điều 6 Thông tư này;
+       Chịu trách nhiệm trước pháp luật về dịch vụ, giải pháp cung cấp cho tổ
+chức, cá nhân liên quan đến truy xuất nguồn gốc sản phẩm chăn nuôi. Trường hợp
+tổ chức, cá nhân cung cấp dịch vụ, giải pháp truy xuất nguồn gốc sản phẩm chăn
+nuôi có nhu cầu kết nối với Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú
+y thì phối hợp với Cục Chăn nuôi và Thú y để thực hiện, bảo đảm duy trì dữ liệu
+Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y;
+       Chịu sự kiểm tra, giám sát của cơ quan quản lý nhà nước về chăn nuôi và
+thú y, cơ quan có thẩm quyền về truy xuất nguồn gốc sản phẩm chăn nuôi theo
+quy định của pháp luật.
+      Điều 15. Hiệu lực thi hành
+      1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 02 năm 2027.
+      2. Thông tư này thay thế:
+      a) Thông tư số 23/2019/TT-BNNPTNT ngày 30 tháng 11 năm 2019 của Bộ
+trưởng Bộ Nông nghiệp và Phát triển nông thôn hướng dẫn một số điều của Luật
+Chăn nuôi về hoạt động chăn nuôi;
+      b) Thông tư số 18/2023/TT-BNNPTNT ngày 15 tháng 12 năm 2023 của Bộ
+trưởng Bộ Nông nghiệp và Phát triển nông thôn sửa đổi, bổ sung một số điều của
+Thông tư số 23/2019/TT-BNNPTNT ngày 30 tháng 11 năm 2019 hướng dẫn một
+số điều của Luật Chăn nuôi về hoạt động chăn nuôi;
+       c) Thông tư số 19/2023/TT-BNNPTNT ngày 15 tháng 12 năm 2023 của Bộ
+trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Danh mục hóa chất, chế
+phẩm sinh học, vi sinh vật được phép sử dụng trong sản phẩm xử lý chất thải chăn
+nuôi tại Việt Nam;
+      d) Thông tư số 66/2025/TT-BNNMT ngày 21 tháng 11 năm 2025 của Bộ
+trưởng Bộ Nông nghiệp và Môi trường quy định về chăn nuôi động vật khác thuộc
+Danh mục động vật khác được phép chăn nuôi và truy xuất nguồn gốc sản phẩm
+chăn nuôi.
+                                               19
+
+      3. Thông tư này bãi bỏ:
+     a) Điều 15, Điều 16, Điều 17 và các Phụ lục IV, V, VI ban hành kèm theo
+Thông tư số 94/2025/TT-BNNMT ngày 31 tháng 12 năm 2025 của Bộ trưởng Bộ
+Nông nghiệp và Môi trường hướng dẫn chi tiết một số điều của Luật Chăn nuôi;
+       b) Điều 12 Thông tư số 22/2026/TT-BNNMT ngày 19 tháng 5 năm 2026
+của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số Thông tư
+liên quan phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính thuộc phạm vi quản
+lý nhà nước của Bộ Nông nghiệp và Môi trường.
+      Điều 16. Điều khoản chuyển tiếp
+       1. Tổ chức, cá nhân đã được cơ quan nhà nước, người có thẩm quyền giải
+quyết thủ tục hành chính trước ngày Thông tư này có hiệu lực mà chưa có kết quả
+giải quyết thủ tục hành chính thì tiếp tục được giải quyết theo quy định của pháp
+luật tại thời điểm tiếp nhận; trừ trường hợp tổ chức, cá nhân đề nghị thực hiện
+theo quy định của Thông tư này.
+      2. Tổ chức, cá nhân đã được cơ quan có thẩm quyền tiếp nhận Thông báo
+phương án chăn nuôi, phương án quản lý, kiểm soát nguy cơ rủi ro trong hoạt
+động chăn nuôi trước ngày Thông tư này có hiệu lực thì trong thời hạn 06 tháng
+kể từ ngày Thông tư này có hiệu lực thi hành thực hiện cập nhật Thông báo
+phương án chăn nuôi, phương án quản lý, kiểm soát nguy cơ rủi ro trong hoạt
+động chăn nuôi trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y theo
+quy định tại điểm c khoản 2 Điều 12 Thông tư này.
+      Trong quá trình triển khai thực hiện, nếu có vướng mắc, đề nghị tổ chức,
+cá nhân kịp thời phản ánh về Bộ Nông nghiệp và Môi trường (qua Cục Chăn nuôi
+và Thú y) để xem xét, sửa đổi, bổ sung cho phù hợp./.
+ Nơi nhận:                                             KT. BỘ TRƯỞNG
+- Thủ tướng Chính phủ;                                  THỨ TRƯỞNG
+- Các Phó Thủ tướng Chính phủ;
+- Văn phòng Chính phủ;
+- Các Bộ, cơ quan ngang Bộ;
+- Bộ trưởng, các Thứ trưởng Bộ NN&MT;
+- Cục Kiểm tra văn bản và Tổ chức thi hành pháp luật
+(Bộ Tư pháp);
+- UBND các tỉnh, thành phố;
+- Sở NN&MT các tỉnh, thành phố;                         Nguyễn Quốc Trị
+- Công báo Chính phủ;
+- Cổng thông tin điện tử Chính phủ;
+- Cơ sở dữ liệu quốc gia về pháp luật;
+- Các cơ quan, đơn vị trực thuộc Bộ NN&MT;
+- Cổng thông tin điện tử Bộ NN&MT;
+- Lưu: VT, CNTY (05b).
+                              Phụ lục I
+              MÃ ĐỐI TƯỢNG VẬT NUÔI, MÃ CƠ SỞ
+                  VÀ MÃ SẢN PHẨM CHĂN NUÔI
+(Kèm theo Thông tư số   /2026/TT-BNNMT ngày tháng năm 2026 của
+               Bộ trưởng Bộ Nông nghiệp và Môi trường)
+
+    1. Mã đối tượng vật nuôi được quy ước như sau:
+ Số quy ước       Đối tượng vật nuôi   Số quy ước       Đối tượng vật nuôi
+
+      01                Ngựa               15                 Vịt trời
+
+  02, 28, 29             Bò                16                  Tằm
+
+  03, 30, 31            Trâu               17                Giun quế
+
+04, 40, 41, 42,
+                         Lợn               18              Ruồi lính đen
+    43, 44
+
+      05                 Dê                19                   Dế
+
+      06                 Cừu               20                 Bò cạp
+
+07, 70, 71, 72,
+                         Gà                21                 Dông
+  73, 74, 75
+
+08, 80, 81, 82,
+                         Vịt               22               Chim yến
+      83
+
+      09                Ngan               23               Hươu sao
+
+      10               Ngỗng               24                Ong mật
+
+                                       25, 55, 56,
+      11                 Thỏ                                   Chó
+                                       57, 58, 59
+
+                                       26 , 65, 66,
+      12             Chim bồ câu                               Mèo
+                                        67, 68, 69
+
+      13              Chim cút             27         Đối tượng vật nuôi khác
+
+      14               Đà điểu
+                                       2
+
+  2. Mã loại hình cơ sở trong Thông tư này được quy ước như sau:
+    Số quy ước                               Loại hình cơ sở
+          01          Cơ sở chăn nuôi
+          02          Cơ sở ấp nở
+          03          Cơ sở giết mổ
+          04          Cơ sở pha lóc
+          05          Cơ sở sơ chế
+          06          Cơ sở chế biến
+          07          Cơ sở đóng gói
+          08          Tổ chức đánh giá sự phù hợp
+          09          Cơ sở sản xuất/kinh doanh thức ăn chăn nuôi
+                      Cơ sở sản xuất/kinh doanh sản phẩm xử lý chất thải
+          10
+                      chăn nuôi
+          11          Cơ sở sản xuất/kinh doanh thuốc thú y
+                       Cơ sở nhập khẩu vật nuôi/ sản phẩm chăn nuôi/ sản
+          12
+                       phẩm giống vật nuôi
+Đối với các cơ sở trên cùng một địa chỉ mà tham gia từ hai công đoạn trong
+chuỗi sản xuất sản phẩm chăn nuôi trở lên thì mã số cơ sở được cấp theo mã cơ
+sở đứng trước trong chuỗi.
+  3. Mã sản phẩm chăn nuôi được quy ước như sau:
+Số quy ước     Sản phẩm chăn nuôi          Số quy ước   Sản phẩm chăn nuôi
+     01                Thịt                    11                 Lông
+     02               Trứng                    12                  Da
+                                                         Sản phẩm chăn nuôi
+     03                 Sữa                    13
+                                                                khác
+     04          Mật ong/sáp ong               14              Con giống
+     05              Kén tằm                   15                 Tinh
+     06               Tổ yến                   16                 Phôi
+     07               Xương                    17              Trứng giống
+     08                Sừng                    18               Ấu trùng
+     09               Móng                     19       Vật liệu di truyền khác
+     10              Nội tạng
+                             Phụ lục II
+    HỆ SỐ ĐƠN VỊ VẬT NUÔI VÀ CÔNG THỨC CHUYỂN ĐỔI
+(Kèm theo Thông tư số   /2026/TT-BNNMT ngày tháng năm 2026 của
+               Bộ trưởng Bộ Nông nghiệp và Môi trường)
+
+    1. Hệ số đơn vị vật nuôi:
+
+                                  Khối lượng hơi    Hệ số đơn vị
+STT             Loại vật nuôi
+                                  trung bình (kg)    vật nuôi
+   I    Lợn
+  1     Lợn dưới 28 ngày tuổi           8              0,016
+  2     Lợn thịt:
+ 2.1    Lợn nội                        80               0,16
+ 2.2    Lợn ngoại                      100              0,2
+  3     Lợn nái:
+ 3.1    Lợn nội                        200              0,4
+ 3.2    Lợn ngoại                      250              0,5
+  4     Lợn đực:                       300              0,6
+  II    Gia cầm
+  1     Gà:
+ 1.1    Gà nội                          1,5            0,003
+ 1.2    Gà công nghiệp:
+1.2.1   Gà hướng thịt                   2,5           0,005
+1.2.2   Gà hướng trứng                  1,8           0,0036
+  2     Vịt:
+ 2.1    Vịt hướng thịt:
+2.1.1   Vịt nội                        1,8            0,0036
+2.1.2   Vịt ngoại                      2,5            0,005
+ 2.2    Vịt hướng trứng:               1,5            0,003
+  3     Ngan                           2,8            0,0056
+  4     Ngỗng                            4            0,008
+  5     Chim cút                       0,15           0,0003
+  6     Bồ câu                         0,6            0,0012
+  7     Đà điểu                         80             0,16
+ III    Bò
+  1     Bê dưới 6 tháng tuổi           100              0,2
+  2     Bò thịt:
+ 2.1    Bò nội                         170              0,34
+                                       2
+
+                                            Khối lượng hơi      Hệ số đơn vị
+STT               Loại vật nuôi
+                                            trung bình (kg)      vật nuôi
+2.2     Bò ngoại, bò lai                          350               0,7
+ 3      Bò sữa                                    500                1
+IV      Trâu
+ 1      Nghé dưới 6 tháng tuổi                    120                0,24
+ 2      Trâu                                      350                0,7
+ V      Gia súc khác
+ 1      Ngựa                                      200                0,4
+ 2      Dê                                        25                 0,05
+ 3      Cừu                                       30                 0,06
+ 4      Thỏ                                       2,5               0,005
+VI      Động vật khác
+ 1      Hươu sao                                   50                0,1
+ 2      Chó nuôi để kinh doanh
+2.1     Chó có khối lượng dưới 5 kg              2,75              0,0055
+        Chó có khối lượng từ 5 kg đến
+2.2                                              12,5               0,025
+        dưới 20 kg
+        Chó có khối lượng từ 20 kg
+2.3                                                35                0,07
+        đến dưới 50 kg
+        Chó có khối lượng từ 50 kg
+2.4                                                60                0,12
+        trở lên
+ 3      Vịt trời                                 1,5                0,003
+ 4      Dông                                     0,36              0,00072
+    2. Công thức tính:
+      a) Hệ số đơn vị vật nuôi = Khối lượng hơi trung bình của vật nuôi/500.
+      b) Công thức tính đơn vị vật nuôi thông qua hệ số đơn vị vật nuôi:
+                           ĐVN = HSVN × Số con
+      Trong đó:
+                  - ĐVN: Đơn vị vật nuôi;
+                  - HSVN: Hệ số đơn vị vật nuôi.
+                             Phụ lục III
+          MẬT ĐỘ CHĂN NUÔI TỐI ĐA TẠI CÁC VÙNG
+(Kèm theo Thông tư số   /2026/TT-BNNMT ngày tháng năm 2026 của
+               Bộ trưởng Bộ Nông nghiệp và Môi trường)
+
+                                                   Mật độ chăn
+                                                  nuôi đến năm
+STT                         Vùng                  2030 (ĐVN/ha
+                                                    đất nông
+                                                     nghiệp)
+ 1    Trung du và miền núi phía Bắc                    1,2
+ 2    Đồng bằng sông Hồng                              2,0
+ 3    Bắc Trung Bộ                                     1,2
+ 4    Duyên hải Nam Trung Bộ và Tây Nguyên             1,5
+ 5    Đông Nam Bộ                                      2,2
+ 6    Đồng bằng sông Cửu Long                          1,2
+                             Phụ lục IV
+     LOẠI VẬT NUÔI VÀ SỐ LƯỢNG VẬT NUÔI TỐI THIỂU
+                          PHẢI KÊ KHAI
+(Kèm theo Thông tư số   /2026/TT-BNNMT ngày tháng năm 2026 của
+               Bộ trưởng Bộ Nông nghiệp và Môi trường)
+
+
+TT           Loại vật nuôi              ĐVT        Số lượng
+I Gia súc
+1 Trâu, nghé                            Con           01
+2 Bò, bê                                Con           01
+3 Ngựa                                  Con           01
+4 Dê                                    Con           25
+5 Cừu                                   Con           25
+6 Thỏ                                   Con           25
+7 Lợn thịt                              Con           25
+8 Lợn nái                               Con           5
+9 Lợn đực giống                         Con           01
+II Gia cầm
+1 Gà                                    Con           50
+2 Vịt                                   Con           50
+3 Ngan                                  Con           50
+4 Ngỗng                                 Con           50
+5 Đà điểu                               Con           05
+6 Chim cút                              Con          200
+7 Bồ câu                                Con          200
+III Động vật khác được phép chăn nuôi
+1 Hươu sao                              Con           01
+2 Chim yến                              Nhà           01
+3 Ong mật                               Đàn           15
+4 Chó                                   Con           01
+5 Mèo                                   Con           01
+6 Dông                                  Con           50
+                                         2
+
+TT             Loại vật nuôi                 ĐVT   Số lượng
+7 Vịt trời                                   Con     50
+8 Dế                                         m2      05
+9 Bò cạp                                     m2      05
+     Tằm (đa hệ, lưỡng hệ, thầu dầu lá
+10                                           Ổ       50
+     sắn)
+11 Giun quế (trùn quế)                       m2      05
+12 Ruồi lính đen                             m2      05
+                               Phụ lục V
+              MẪU KÊ KHAI HOẠT ĐỘNG CHĂN NUÔI
+  (Kèm theo Thông tư số   /2026/TT-BNNMT ngày tháng năm 2026 của
+                 Bộ trưởng Bộ Nông nghiệp và Môi trường)
+
+                 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+                       Độc lập - Tự do - Hạnh phúc
+                               ---------------
+
+                       KÊ KHAI HOẠT ĐỘNG CHĂN NUÔI
+
+Tên tổ chức, cá nhân chăn nuôi:
+Mã số cơ sở chăn nuôi (nếu có):
+Địa chỉ cơ sở chăn nuôi:
+Số điện thoại (nếu có):
+Thời điểm kê khai:
+Kê khai theo (định kỳ hoặc nhập nuôi mới hoặc theo yêu cầu của cơ quan quản lý):
+                                Số
+                              lượng
+                                                              Số    Sản lượng
+                               nuôi
+                                               Thời Dự kiến lượng vật nuôi
+                               hoặc     Mục
+ Số     Loại vật    Đơn vị                   gian bắt thời vật nuôi hoặc sản Ghi
+                               diện     đích
+ TT      nuôi        tính                      đầu    gian   xuất phẩm chăn chú
+                               tích     nuôi
+                                               nuôi   xuất  trong nuôi xuất
+                               nuôi
+                                                             kỳ(a)   trong kỳ
+                              trong
+                                kỳ
+  1
+  2
+  …
+Tổng số lượng nuôi hoặc diện tích nuôi trong kỳ:
+
+                                                     ……, ngày... tháng... năm ……
+                                                    Tên tổ chức, cá nhân chăn nuôi
+                                                           (Ký, ghi rõ họ tên)
+
+
+       Ghi chú:
+       - Tổ chức, cá nhân thực hiện kê khai hoạt động chăn nuôi trên Hệ thống cơ sở dữ liệu
+quốc gia về chăn nuôi và thú y hoặc bằng hình thức trực tiếp hoặc qua dịch vụ bưu chính hoặc
+qua môi trường mạng về Ủy ban nhân dân cấp xã.
+       - (a) Đối với chim yến, dế, bò cạp, tằm, giun quế, ruồi lính đen, số lượng vật nuôi xuất
+trong kỳ: (để trống).
+                                   Phụ lục VI
+    DANH MỤC ĐỘNG VẬT KHÁC ĐƯỢC PHÉP CHĂN NUÔI
+(Kèm theo Thông tư số   /2026/TT-BNNMT ngày tháng năm 2026 của
+               Bộ trưởng Bộ Nông nghiệp và Môi trường)
+
+STT        Tên vật nuôi         Tên khoa học         Tên phân loài
+ 1    Dông                        Leiolepis         Leiolepis belliana
+                             Anas poecilorhyncha   Anas poecilorhyncha
+ 2    Vịt trời
+                                 haringtoni             haringtoni
+ 3    Dế                          Gryllidae        Acheta domesticus
+
+ 4    Bò cạp                     Scorpiones            Arachnida
+
+      Tằm (đa hệ, lưỡng
+ 5                              Bombyx mori           Bombyx mori
+      hệ, thầu dầu lá sắn)
+ 6    Giun quế (trùn quế)    Perionyx excavatus    Perionyx excavatus
+
+ 7    Ruồi lính đen           Hermetia illucens     Hermetia illucens
+                       Phụ lục VII
+   THÔNG BÁO PHƯƠNG ÁN CHĂN NUÔI, PHƯƠNG ÁN QUẢN LÝ
+     VÀ KIỂM SOÁT NGUY CƠ RỦI RO TRONG HOẠT ĐỘNG
+            CHĂN NUÔI RUỒI LÍNH ĐEN, BÒ CẠP
+  (Kèm theo Thông tư số /2026/TT-BNNMT ngày tháng năm 2026 của
+                 Bộ trưởng Bộ Nông nghiệp và Môi trường)
+
+
+
+          TÊN CƠ SỞ                  CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+             ________
+                                             Độc lập - Tự do - Hạnh phúc
+                                                 ____________________________
+
+
+
+   THÔNG BÁO PHƯƠNG ÁN CHĂN NUÔI, PHƯƠNG ÁN QUẢN LÝ
+     VÀ KIỂM SOÁT NGUY CƠ RỦI RO TRONG HOẠT ĐỘNG
+            CHĂN NUÔI RUỒI LÍNH ĐEN, BÒ CẠP
+
+     1. Tên cơ sở: ……………………………………………………………
+     - Địa chỉ sản xuất: ………………………………………………………
+     - Số điện thoại: …………… E-mail: …………………………………..
+     2. Diện tích chuồng nuôi (m2): ………………………………………...
+     3. Sản phẩm dự kiến sản xuất: ………………………………………….
+     4. Giấy chứng nhận hệ thống phù hợp tiêu chuẩn (nếu có)
+     - Hệ thống phân tích mối nguy và điểm kiểm soát tới Có □ Không □
+hạn (HACCP)
+     - Hệ thống quản lý an toàn thực phẩm (ISO 22000)        Có □    Không □
+     - Hệ thống quản lý chất lượng (ISO 9001)                Có □    Không □
+     - Hệ thống khác: ………………………………..                         Có □    Không □
+     5. Thông báo chi tiết phương án chăn nuôi, phương án quản lý và kiểm soát
+nguy cơ rủi ro trong hoạt động chăn nuôi ruồi lính đen, bò cạp
+     a) Phương án chăn nuôi: ……………………………………………………
+     b) Phương án quản lý và kiểm soát nguy cơ rủi ro trong hoạt động chăn nuôi:
+     c) Tài liệu gửi kèm theo (nếu có) gồm: ………………………
+                                          ………., ngày … tháng … năm …..
+                                                    CHỦ CƠ SỞ
+                                        (Ký, ghi rõ họ tên, đóng dấu (nếu có))
+
+
+
+
+       Ghi chú: Phương án chăn nuôi được xây dựng trên cơ sở các yêu cầu quản lý tại khoản
+2 Điều 12 Thông tư này.
+                             Phụ lục VIII
+DANH MỤC HÓA CHẤT, CHẾ PHẨM SINH HỌC, VI SINH VẬT ĐƯỢC
+PHÉP SỬ DỤNG TRONG SẢN PHẨM XỬ LÝ CHẤT THẢI CHĂN NUÔI
+                           TẠI VIỆT NAM
+ (Kèm theo Thông tư số   /2026/TT-BNNMT ngày tháng năm 2026 của
+                Bộ trưởng Bộ Nông nghiệp và Môi trường)
+
+      1. Hóa chất được phép sử dụng trong sản phẩm xử lý chất thải chăn
+nuôi tại Việt Nam
+
+   STT                                Tên hóa chất
+     1     Vôi nung
+     2     Vôi tôi
+     3     Canxi carbonat
+     4     Zinc sulfate
+     5     Nano bạc
+     6     Axit hipoclorơ
+     7     Carbon hoạt tính
+     8     Zeolite
+     9     Polyaluminium chloride
+      2. Chế phẩm sinh học, vi sinh vật, enzym, axit amin được phép sử dụng
+trong sản phẩm xử lý chất thải chăn nuôi tại Việt Nam
+
+   STT           Tên chế phẩm sinh học, vi sinh vật, enzym, axit amin
+     I     Sản phẩm chiết xuất từ sinh vật
+     1     Sản phẩm chiết xuất từ Yucca schidigera
+    II     Vi sinh vật
+           Bacillus subtilis, Bacillus licheniformis, Bacillus megaterium,
+     2     Bacillus amyloliquefaciens, Bacillus paramycoides, Bacillus
+           tropicus, Bacillus velezensis, Bacillus coagulans
+           Lactobacillus fermentum, Lactobacillus acidophilus, Lactobacillus
+     3
+           rhamnosus, Lactobacillus plantarum, Lactobacillus paracasei
+     4     Pediococcus pentosaceus, Pediococcus acidilactici
+     5     Rhodopseudomonas palustris, Rhodobacter sphaeroides
+     6     Saccharomyces cerevisiae
+     7     Streptomyces rochei
+                                     2
+
+   STT           Tên chế phẩm sinh học, vi sinh vật, enzym, axit amin
+     8     Trichoderma asperellum
+    III    Enzym
+     9     Amylase
+    10     Beta glucanase
+    11     Protease
+    12     Xylanase
+    IV     Axit amin
+    13     Alanine
+    14     Arginine
+    15     Aspartic acid
+    16     Cystine
+    17     Glutamic acid
+    18     Glycine
+    19     Histidine
+    20     Lysine
+    21     Leucine, Isoleucine
+    22     Methionine
+    23     Phenylalanine
+    24     Proline
+    25     Serine
+    26     Threonine
+    27     Tyrosine
+    28     Valine
+      3. Hóa chất, chế phẩm sinh học, vi sinh vật, enzym, axit amin khác
+được sử dụng trong sản phẩm xử lý môi trường nuôi trồng thủy sản theo quy
+định của pháp luật.
+      4. Hóa chất, chế phẩm sinh học, vi sinh vật, enzym, axit amin trong sản
+phẩm xử lý chất thải chăn nuôi là kết quả khảo nghiệm đã được công nhận
+hoặc kết quả nhiệm vụ khoa học và công nghệ cấp Bộ, cấp quốc gia đã được
+công nhận./.
+
