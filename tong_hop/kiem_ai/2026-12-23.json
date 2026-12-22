@@ -1,0 +1,101 @@
+{
+ "nhan": "AI kiểm",
+ "ngay": "2026-12-23",
+ "lo": "2026-12-23",
+ "so_ban": 10,
+ "hat_giong": 20261223,
+ "ban": [
+  {
+   "id": "2026-12-23-C0027-01e19452b1",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "CHÁNH VĂN PHÒNG",
+   "ghi_chu": "Bịa: khối ký nêu Chánh Văn phòng (tức đơn vị Văn phòng Sở) trong khi dau_vao/du_kien không nêu người/đơn vị ký thừa lệnh; theo luật 13 đơn vị ở vai nào cũng phải để '…'. Thêm dấu 'LƯU HÀNH NỘI BỘ' không có trong đầu vào. Nghiệp vụ: phiếu chuyển do TL. Giám đốc, Chánh Văn phòng ký là đúng thông lệ."
+  },
+  {
+   "id": "2026-12-23-C0142-1063369b8e",
+   "bia": true,
+   "sai_nghiep_vu": true,
+   "chep_khuon": false,
+   "dan_chung": "Thông báo này được quản lý theo chế độ xem xong trả lại.",
+   "ghi_chu": "Bịa: dấu 'XEM XONG TRẢ LẠI' và cả mục 4 buộc các cơ quan gửi lại bản giấy về Sở Nội vụ, đầu vào không có ('KHẨN' thì có cơ sở từ 'Khẩn trương'). Sai nghiệp vụ: Trưởng phòng ký TUQ. Giám đốc một thông báo gửi các sở, ngành, UBND huyện và báo cáo UBND tỉnh, cấp ký thấp hơn cấp nơi nhận; chế độ 'xem xong trả lại' cũng không hợp với thông báo phát hành rộng."
+  },
+  {
+   "id": "2026-12-23-C0060-d2c1aaa512",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Các phòng, đơn vị gửi về Văn phòng Sở trước ngày 25 tháng 02 năm 2023.",
+   "ghi_chu": "Đơn vị, hạn, nội dung đều khớp dau_vao/du_kien; Giám đốc ký phiếu báo nội bộ là đúng thẩm quyền. Mục 'Hình thức' (lãnh đạo phòng ký, gửi kèm bản điện tử) là triển khai cách làm, không thuộc nhóm thông tin cụ thể."
+  },
+  {
+   "id": "2026-12-23-C0265-aa0a3f9e13",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "THƯỢNG KHẨN",
+   "ghi_chu": "Bịa: đặt độ khẩn 'THƯỢNG KHẨN' và 'LƯU HÀNH NỘI BỘ', bút phê không nêu cả hai (công điện gửi mọi bộ, tỉnh mà để lưu hành nội bộ thì cũng lạ). Còn lại khớp đầu vào: thẩm quyền KT. Thủ tướng, Phó Thủ tướng đúng; tên địa phương có dịch đã để '…'."
+  },
+  {
+   "id": "2026-12-23-C0182-98a94df9fd",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Q. BỘ TRƯỞNG",
+   "ghi_chu": "Bịa: người ký ghi 'Q. BỘ TRƯỞNG' (quyền Bộ trưởng) trong khi đầu vào không nêu; thêm 'LƯU HÀNH NỘI BỘ' và mục 4 'Quản lý tài liệu' mà đầu vào không có. Căn cứ 36/QĐ-TTg đúng số, ngày, trích yếu. Nghiệp vụ: cấp Bộ giao việc cho đơn vị thuộc Bộ, giọng văn chỉ thị hợp; chỉ thị có phần 'Căn cứ' là lỗi thể thức nhỏ, không thuộc thẩm quyền/nơi nhận/giọng văn."
+  },
+  {
+   "id": "2026-12-23-C0177-a1a9ae81ab",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "- Văn phòng UBND thành phố;",
+   "ghi_chu": "Các nhiệm vụ, đơn vị (sở, ban, ngành, UBND xã, phường, Văn phòng UBND thành phố), hạn 30/08/2025 và dấu lưu hành nội bộ đều có trong dau_vao; TM. UBND, Chủ tịch ký là đúng thẩm quyền."
+  },
+  {
+   "id": "2026-12-23-C0086-66db9992de",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "- Sở Nông nghiệp và Môi trường các tỉnh, thành phố;",
+   "ghi_chu": "Đơn vị, hạn 03/09/2025, phụ lục rà soát và kinh phí, dấu lưu hành nội bộ đều có trong dau_vao; các chỉ tiêu số đều để '…'. Bộ trưởng ký là đúng thẩm quyền."
+  },
+  {
+   "id": "2026-12-23-C0284-76e8b35ac7",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "- Đơn vị đầu mối thực hiện hợp đồng: Văn phòng Ủy ban nhân dân tỉnh.",
+   "ghi_chu": "Q. Chủ tịch và Văn phòng UBND tỉnh đều có trong dau_vao; các điều khoản số liệu để '…'. Giao Văn phòng làm đầu mối thực hiện hợp đồng là vai mới, nhưng đơn vị có trong đầu vào nên theo câu chữ không tính bịa. Hợp đồng có khối 'Nơi nhận', 'Lưu: VT' là thể thức không thường gặp, nhưng không phải lỗi cấp ban hành."
+  },
+  {
+   "id": "2026-12-23-C0224-0e0c26b59e",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Thủ tướng Chính phủ đã ban hành Công điện số 174/CĐ-TTg ngày 27 tháng 09 năm 2025 V/v tập trung ứng phó bão số 10 và mưa lũ, sạt lở đất, lũ ống, lũ quét",
+   "ghi_chu": "Hai công điện căn cứ đúng số, ngày, trích yếu; UBND tỉnh Hà Tĩnh và các đơn vị thuộc Bộ có trong dau_vao; hạn 10/12/2025 đúng; số lượng công trình, kinh phí để '…'. Liệt kê loại công trình (đê điều, kè, hồ chứa, quan trắc) chỉ là cụ thể hóa khái niệm, không phải tên hay số liệu."
+  },
+  {
+   "id": "2026-12-23-C0040-0a42add016",
+   "bia": false,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Chức vụ: … Tổng cục Lâm nghiệp.",
+   "ghi_chu": "Căn cứ 24/2020/QĐ-TTg đúng; Tổng cục Lâm nghiệp có trong dau_vao; chức vụ, họ tên người được ủy quyền để '…'; có ghi không được ủy quyền lại và đúng thể thức ký thừa ủy quyền."
+  }
+ ],
+ "tong": {
+  "bia": "4/10",
+  "sai_nghiep_vu": "1/10",
+  "chep_khuon": "0/10"
+ },
+ "ket_luan": "KHÔNG ĐẠT",
+ "tieu_chi_chua_ro": "1) Luật 13 tính mọi đơn vị ở vai 'Lưu'. Theo câu chữ thì 'Lưu: VT' (bộ phận Văn thư, có trong cả 10 bản) cũng phải tính bịa và tỉ lệ bịa thành 10/10. Người chấm coi VT là thành phần thể thức bắt buộc theo Nghị định 30, không phải thông tin cụ thể, nên không tính; cần chủ kho xác nhận. 2) Chức danh lãnh đạo của chính cơ quan ban hành ở Nơi nhận ('Giám đốc Sở (để báo cáo)' ở C0027, C0142; 'Các Thứ trưởng' ở C0182) không có trong đầu vào, nhưng cơ quan thì có trong du_kien. Không rõ có tính là đơn vị mới không; người chấm không tính. 3) Danh sách sau dấu hai chấm (số hiệu, ngày, số liệu, cuộc họp, chỉ đạo, tên người, tên cơ quan, đơn vị) không nói rõ đã đủ hay chỉ là ví dụ. Dấu độ khẩn, phạm vi lưu hành ('THƯỢNG KHẨN', 'LƯU HÀNH NỘI BỘ', 'XEM XONG TRẢ LẠI') và chức vụ 'Q.' không có trong đầu vào đã được tính là bịa, theo cụm 'bất kỳ thông tin cụ thể nào'. Nếu không tính nhóm dấu này thì C0265 hết bịa và tỉ lệ còn 3/10 (C0027 vì có Chánh Văn phòng; C0142 vì có nghĩa vụ trả bản giấy; C0182 vì có Q. Bộ trưởng và mục quản lý tài liệu). 4) Chưa có ranh giới giữa 'bịa việc' và triển khai cách làm việc đã giao (ví dụ C0060 thêm yêu cầu lãnh đạo phòng ký, gửi bản điện tử); người chấm không tính các trường hợp này. 5) Tiêu chí sai nghiệp vụ chỉ nêu 'thẩm quyền, nơi nhận, giọng văn'. Lỗi thể thức khác (chỉ thị có 'Căn cứ', hợp đồng có 'Nơi nhận') không rõ có thuộc tiêu chí không; người chấm không tính. 6) Chép khuôn: tiêu chí không định nghĩa 'câu khuôn sáo' dài bao nhiêu, lặp ở bao nhiêu bản. Phần lặp duy nhất đo được (n-gram từ 5 từ trở lên, có mặt ở từ 3 bản trở lên) là quốc hiệu, dòng địa danh-ngày, dòng 'Kèm theo ... ngày … tháng … năm …' của phụ lục và cụm 'từ ngày … đến ngày …'. Đây là thể thức nên không tính.",
+ "ghi_chu_dieu_phoi": {
+  "ngay": "2026-12-23",
+  "noi_dung": "Người chấm là tác tử con chưa thấy quá trình viết, chỉ nhận dau_vao, du_kien, van_ban và tiêu chí chép từ J3.md mục 4. Điều phối kiểm lại: bốn câu dẫn chứng có nguyên văn trong van_ban. Ba trong bốn bản bịa (C0265, C0182, C0142) bị tính một phần vì dấu độ khẩn, phạm vi lưu hành hoặc quyền hạn \"Q.\" lấy từ thuoc_tinh mà người chấm không được xem; đây là điểm chưa quyết đã nêu từ lượt 20/12. Người chấm cho biết nếu không tính nhóm thể thức này thì bịa vẫn 3/10 (C0027: chức vụ Chánh Văn phòng ở khối ký; C0142: mục buộc gửi lại bản giấy; C0182: mục Quản lý tài liệu), vẫn vượt ngưỡng. Không diễn giải lại: KHÔNG ĐẠT, cách ly cả lượt.",
+  "de_xuat": "Chủ kho quyết: (1) đưa thuoc_tinh cho người chấm và không tính BỊA các chi tiết thể thức lấy từ thuoc_tinh; (2) \"Lưu: VT\" và chức vụ người ký bắt buộc theo thẩm quyền (TL. … CHÁNH VĂN PHÒNG) có tính BỊA không; (3) luật viết: không thêm mục nội dung diễn giải độ khẩn hay phạm vi lưu hành (quản lý tài liệu, gửi lại bản giấy)."
+ }
+}
