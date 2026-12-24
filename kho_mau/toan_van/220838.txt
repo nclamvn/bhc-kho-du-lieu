@@ -1,0 +1,2027 @@
+                                                                     Người ký: CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ
+                                                                     Email: [EMAIL]
+                                                                     Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+                                                                     Thời gian ký: 24.12.2026 09:47:27 +07:00
+
+
+
+
+BỘ KHOA HỌC VÀ CÔNG NGHỆ             CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+                                             Độc lập - Tự do - Hạnh phúc
+
+       Số: 76 /2026/TT-BKHCN                 Hà Nội, ngày 22 tháng 12 năm 2026
+
+                                   THÔNG TƯ
+           Quy định về an ninh vật liệu hạt nhân, thiết bị hạt nhân,
+                      cơ sở hạt nhân và thanh sát hạt nhân
+
+
+       Căn cứ Luật Năng lượng nguyên tử số 94/2025/QH15;
+       Căn cứ Nghị định số 316/2025/NĐ-CP của Chính phủ quy định chi tiết một
+ số điều và biện pháp thi hành Luật Năng lượng nguyên tử về nhà máy điện hạt
+ nhân, lò phản ứng hạt nhân nghiên cứu;
+        Căn cứ Nghị định số 332/2025/NĐ-CP của Chính phủ quy định chi tiết và
+ biện pháp thi hành một số điều của Luật Năng lượng nguyên tử về bảo đảm an toàn
+ bức xạ, an toàn, an ninh, thanh sát hạt nhân, thông báo, khai báo, cấp phép, thanh
+ tra, kiểm tra về an toàn bức xạ và hạt nhân, ứng phó sự cố bức xạ, sự cố hạt nhân
+ và bồi thường thiệt hại hạt nhân;
+       Căn cứ Nghị định số 225/2026/NĐ-CP của Chính phủ quy định chức năng,
+ nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ;
+       Theo đề nghị của Cục trưởng Cục An toàn bức xạ và hạt nhân;
+       Bộ trưởng Bộ Khoa học và Công nghệ ban hành Thông tư quy định về an
+ ninh vật liệu hạt nhân, thiết bị hạt nhân, cơ sở hạt nhân và thanh sát hạt nhân.
+
+                                    Chương I
+                              QUY ĐỊNH CHUNG
+
+       Điều 1. Phạm vi điều chỉnh
+       Thông tư này quy định chi tiết một số nội dung và quy định các biện pháp
+ bảo đảm an ninh vật liệu hạt nhân, thiết bị hạt nhân, cơ sở hạt nhân và thực hiện
+ thanh sát hạt nhân, bao gồm:
+       1. Yêu cầu đối với hệ thống bảo vệ thực thể, yêu cầu bảo đảm an ninh hạt
+ nhân và kế hoạch bảo đảm an ninh nhà máy điện hạt nhân, lò phản ứng hạt nhân
+ nghiên cứu theo quy định tại khoản 5 Điều 8, khoản 6 Điều 11 và khoản 2 Điều
+ 50 Nghị định số 316/2025/NĐ-CP.
+                                         2
+
+       2. Hướng dẫn chuyên môn, các biện pháp bảo vệ thực thể đối với vật liệu
+hạt nhân trong sử dụng, lưu giữ; yêu cầu, tiêu chí đánh giá hệ thống bảo vệ thực
+thể và kế hoạch bảo đảm an ninh vật liệu hạt nhân theo quy định tại điểm c khoản
+2 Điều 10 và khoản 2 Điều 11 Nghị định số 332/2025/NĐ-CP.
+       3. Các biện pháp bảo vệ thực thể đối với vật liệu hạt nhân trong vận chuyển;
+trách nhiệm phối hợp bảo đảm an ninh trong vận chuyển nhiên liệu hạt nhân, thiết
+bị hạt nhân theo quy định tại khoản 6 và khoản 8 Điều 15 Nghị định số
+332/2025/NĐ-CP.
+      4. Thanh sát hạt nhân theo quy định tại khoản 1 Điều 97 Nghị định số
+332/2025/NĐ-CP.
+      Điều 2. Đối tượng áp dụng
+      Thông tư này áp dụng đối với cơ quan quản lý nhà nước; tổ chức, cá nhân
+trong nước, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài,
+tổ chức quốc tế tiến hành các hoạt động liên quan đến vật liệu hạt nhân, vật liệu
+hạt nhân nguồn, vật liệu phi hạt nhân, thiết bị được đặc biệt thiết kế, chế tạo để sử
+dụng trong chu trình nhiên liệu hạt nhân, thiết bị hạt nhân và cơ sở hạt nhân; hoạt
+động nghiên cứu và triển khai có liên quan đến chu trình nhiên liệu hạt nhân.
+      Điều 3. Giải thích từ ngữ
+      Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
+       1. Dòng dịch chuyển vật liệu là sự dịch chuyển, biến đổi hoặc lưu thông về
+lượng vật liệu hạt nhân, vật liệu hạt nhân nguồn đi vào, đi ra hoặc thay đổi trạng
+thái bên trong vùng cân bằng vật liệu trong một khoảng thời gian xác định làm
+thay đổi lượng tồn kho và được theo dõi, đo lường hoặc xác định thông qua số
+liệu kế toán hạt nhân tại các điểm đo then chốt.
+       2. Điểm đo then chốt (ký hiệu là KMP) là điểm tại đó vật liệu hạt nhân, vật
+liệu hạt nhân nguồn ở dạng có thể đo lường hoặc xác định thông qua việc đo đạc,
+kiểm đếm kết hợp với việc tính toán số liệu kế toán hạt nhân để kiểm kê hoặc xác
+định dòng dịch chuyển của vật liệu hoặc lượng tồn kho của vật liệu.
+      3. Hậu quả phóng xạ là hậu quả đối với con người và môi trường gây ra bởi
+các chất phóng xạ.
+      4. Khu vực bảo vệ thực thể là khu vực được thiết lập và kiểm soát ranh giới
+để bảo vệ mục tiêu bảo vệ gồm khu vực hạn chế ra vào, khu vực được bảo vệ, khu
+vực kiểm soát đặc biệt và khu vực trọng yếu theo quy định tại Phụ lục IV Nghị
+định số 332/2025/NĐ-CP.
+                                        3
+
+       5. Khu vực cơ sở là vùng được phân định trong thông tin thiết kế của cơ sở
+chịu thanh sát hạt nhân hoặc trong thông tin khai báo về địa điểm ngoài cơ sở, nơi
+vật liệu hạt nhân, vật liệu hạt nhân nguồn được lưu giữ, sử dụng thường xuyên với
+khối lượng không quá 01 (một) kg hiệu dụng. Khu vực này bao gồm các công trình
+cùng địa điểm phục vụ hoặc sử dụng các dịch vụ thiết yếu của cơ sở, địa điểm và
+các nhà, công trình liên quan đến hoạt động sản xuất, lắp ráp thuộc diện khai báo.
+       6. Lô vật liệu là phần vật liệu hạt nhân, vật liệu hạt nhân nguồn được quản
+lý như một đơn vị dùng cho mục đích kế toán hạt nhân tại một điểm đo then chốt,
+có thành phần và số lượng được xác định bởi một tập hợp thông số kỹ thuật hoặc
+phép đo xác định. Vật liệu hạt nhân, vật liệu hạt nhân nguồn trong một lô vật liệu
+có thể ở dạng rời hoặc được chứa trong nhiều cấu kiện riêng biệt.
+      7. Mục tiêu bảo vệ là vật liệu hạt nhân, cấu trúc, hệ thống và bộ phận quan
+trọng cần được bảo vệ khỏi hành vi chiếm đoạt trái phép hoặc phá hoại.
+       8. Nghiên cứu và triển khai liên quan đến chu trình nhiên liệu hạt nhân là
+hoạt động nghiên cứu và triển khai liên quan đến việc phát triển quy trình hoặc hệ
+thống về chuyển hóa vật liệu hạt nhân; làm giàu vật liệu hạt nhân; chế tạo nhiên
+liệu hạt nhân; lò phản ứng hạt nhân; cơ cấu tới hạn; tái chế nhiên liệu hạt nhân;
+xử lý các chất thải phóng xạ mức trung bình hoặc mức cao có chứa plutoni, urani
+có độ làm giàu cao hoặc urani-233 (không bao gồm việc đóng gói lại hoặc điều
+kiện hóa chất thải để lưu giữ hoặc chôn cất nếu không tách các nguyên tố; nghiên
+cứu lý thuyết hoặc nghiên cứu khoa học cơ bản; nghiên cứu và triển khai về ứng
+dụng đồng vị phóng xạ trong công nghiệp, y tế, thủy văn, nông nghiệp; tác động
+đối với sức khỏe, môi trường và cải tiến công tác bảo dưỡng).
+       9. Nguyên tắc theo thẩm quyền và nhiệm vụ là nguyên tắc quản lý theo đó
+các cá nhân chỉ được phép tiếp cận vật liệu hạt nhân, thiết bị hạt nhân, khu vực có
+yêu cầu bảo đảm an ninh và truy cập, sử dụng các thông tin, tài liệu, ở mức độ
+phù hợp và đúng phạm vi để hoàn thành chức trách, nhiệm vụ được giao.
+       10. Thiết kế bảo đảm an ninh là việc tích hợp các yêu cầu bảo đảm an ninh
+hạt nhân ngay từ giai đoạn quy hoạch, lựa chọn địa điểm và thiết kế cơ sở hạt
+nhân nhằm ưu tiên giải quyết các nguy cơ an ninh thông qua các giải pháp kỹ
+thuật, cấu trúc công trình và bố trí mặt bằng, giúp tối ưu hóa hiệu quả bảo vệ và
+giảm thiểu sự phụ thuộc vào các biện pháp hành chính hoặc sự can thiệp của con
+người trong quá trình vận hành.
+      11. Thông tin nhạy cảm là các tài liệu, dữ liệu, hồ sơ liên quan đến việc bảo
+đảm an ninh vật liệu hạt nhân, thiết bị hạt nhân, cơ sở hạt nhân và thanh sát hạt
+nhân, bao gồm: thông tin về hệ thống bảo vệ thực thể, kế hoạch bảo đảm an ninh
+                                         4
+
+hạt nhân, mục tiêu bảo vệ; mối đe dọa về an ninh, xác định các nguy cơ xâm nhập
+trái phép, phá hoại, tấn công khủng bố; vận chuyển vật liệu hạt nhân, an ninh máy
+tính, an ninh mạng, nhân sự thực hiện nhiệm vụ bảo đảm an ninh hạt nhân; thông
+tin về thanh sát, kế toán, kiểm soát vật liệu hạt nhân; việc tiết lộ trái phép có thể
+bị lợi dụng để thực hiện hành vi trộm cắp, phá hoại vật liệu hạt nhân, thiết bị hạt
+nhân hoặc cơ sở hạt nhân.
+       12. Trạm báo động trung tâm là nơi tiếp nhận, hiển thị, xử lý và quản lý
+các tín hiệu báo động từ hệ thống bảo vệ thực thể, phục vụ việc đánh giá tình hình
+an ninh và điều phối lực lượng ứng phó.
+      13. Trạm báo động thứ cấp là cơ sở an ninh được thiết lập để dự phòng cho
+trạm báo động trung tâm có chức năng duy trì việc tiếp nhận, xử lý báo động và
+điều phối lực lượng ứng phó khi trạm báo động trung tâm không thể hoạt động
+hoặc bị suy giảm khả năng hoạt động.
+       14. Urani có độ làm giàu cao (ký hiệu là HEU) là urani có hàm lượng đồng
+vị urani-235 từ 20% trở lên.
+       15. Vùng cân bằng vật liệu (ký hiệu là MBA) là vùng bên trong cơ sở hạt
+nhân hoặc tại địa điểm ngoài cơ sở, nơi có thể xác định được lượng vật liệu hạt
+nhân trong từng thời điểm chuyển vào, chuyển ra và có thể tiến hành kiểm kê trên
+thực tế theo quy trình khi cần thiết để thiết lập cân bằng vật liệu.
+       Điều 4. Nguyên tắc và yêu cầu trong bảo đảm an ninh vật liệu hạt nhân,
+thiết bị hạt nhân, cơ sở hạt nhân, thanh sát hạt nhân
+       1. Tổ chức, cá nhân có vật liệu hạt nhân chịu trách nhiệm chính trong việc
+bảo đảm an ninh đối với vật liệu hạt nhân, thiết bị hạt nhân và cơ sở hạt nhân.
+Việc xây dựng, duy trì và vận hành hiệu quả hệ thống bảo vệ thực thể trong quá
+trình lưu giữ, sử dụng và vận chuyển vật liệu hạt nhân phải đáp ứng các yêu cầu
+áp dụng tương ứng tại khoản 3 Điều 8 Nghị định số 316/2025/NĐ-CP, Điều 11
+và Điều 15 Nghị định số 332/2025/NĐ-CP. Đối với nhà máy điện hạt nhân, lò
+phản ứng hạt nhân nghiên cứu, chủ đầu tư, nhà thầu, tổ chức vận hành và tổ chức,
+cá nhân có liên quan có trách nhiệm thực hiện các yêu cầu, biện pháp bảo đảm an
+ninh hạt nhân phù hợp với vai trò, phạm vi hoạt động trong từng giai đoạn của
+vòng đời của cơ sở.
+       2. Việc bảo vệ thông tin nhạy cảm nhằm ngăn ngừa hành vi tiết lộ, sửa đổi,
+phá hủy thông tin trái phép hoặc làm gián đoạn khả năng tiếp cận, sử dụng thông
+tin hợp pháp là yêu cầu bắt buộc. Việc tiếp cận thông tin phải được kiểm soát theo
+nguyên tắc theo thẩm quyền và nhiệm vụ nhằm ngăn chặn việc lợi dụng thông tin
+để trộm cắp hoặc phá hoại.
+                                        5
+
+       3. Yêu cầu và biện pháp bảo đảm an ninh hạt nhân phải được xem xét, tích
+hợp trong từng giai đoạn theo vòng đời cơ sở hạt nhân nhằm bảo đảm tính đồng
+bộ, hỗ trợ lẫn nhau và không gây ảnh hưởng bất lợi đến việc đáp ứng các yêu cầu
+về an toàn hạt nhân, thanh sát hạt nhân, ứng phó sự cố và vận hành cơ sở. Đối với
+nhà máy điện hạt nhân, lò phản ứng hạt nhân nghiên cứu, việc bảo đảm an ninh
+hạt nhân phải tuân thủ quy định của pháp luật về bảo vệ công trình quan trọng liên
+quan đến an ninh quốc gia.
+      4. Việc bảo đảm an ninh hạt nhân phải gắn với việc xây dựng, duy trì và
+thúc đẩy văn hóa an ninh; bảo đảm văn hóa an ninh được hình thành và phát triển
+trong nhận thức, thái độ và hành vi của tổ chức, cá nhân, góp phần nâng cao trách
+nhiệm, tính chủ động và tinh thần cảnh giác trong phòng ngừa, phát hiện và ứng
+phó với các mối đe dọa về an ninh, nguy cơ xâm nhập trái phép, phá hoại, tấn
+công khủng bố.
+      5. Tổ chức, cá nhân có trách nhiệm thực hiện các quy định của pháp luật về
+thanh sát hạt nhân, tuân thủ cam kết của Việt Nam theo quy định tại Hiệp định
+giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Cơ quan Năng lượng nguyên
+tử quốc tế về việc áp dụng thanh sát theo Hiệp ước Không phổ biến vũ khí hạt
+nhân (sau đây viết tắt là Hiệp định Thanh sát) và Nghị định thư bổ sung của Hiệp
+định Thanh sát (sau đây viết tắt là Nghị định thư bổ sung).
+      Điều 5. Bảo vệ thông tin liên quan đến vật liệu hạt nhân, thiết bị hạt
+nhân, cơ sở hạt nhân và thanh sát hạt nhân
+      1. Cơ quan, tổ chức, cá nhân tiến hành các hoạt động liên quan đến vật liệu
+hạt nhân, thiết bị hạt nhân, cơ sở hạt nhân, thanh sát hạt nhân có trách nhiệm bảo
+vệ các thông tin sau đây:
+      a) Thông tin về hệ thống bảo vệ thực thể, bao gồm thông tin về khu vực bảo
+vệ thực thể, rào cản vật lý, hệ thống kiểm soát tiếp cận, hệ thống phát hiện, hệ
+thống đánh giá báo động, hệ thống thông tin liên lạc và các biện pháp bảo vệ khác;
+      b) Thông tin về kế hoạch bảo đảm an ninh hạt nhân, kế hoạch bảo đảm an
+ninh hạt nhân trong vận chuyển và các phương án, kịch bản luyện tập, diễn tập
+được lập để thực hiện các kế hoạch này;
+      c) Thông tin về mục tiêu bảo vệ; đánh giá mối đe dọa về an ninh, nguy cơ
+xâm nhập trái phép, phá hoại, tấn công khủng bố; đánh giá lỗ hổng, đánh giá hiệu
+quả hệ thống bảo vệ thực thể và các thông tin khác phục vụ công tác bảo đảm an
+ninh hạt nhân;
+                                         6
+
+      d) Thông tin về vận chuyển vật liệu hạt nhân, bao gồm lịch trình, tuyến
+đường vận chuyển, địa điểm dừng nghỉ, phương án bảo vệ, phương thức liên lạc
+và các thông tin khác có thể ảnh hưởng đến an ninh của hoạt động vận chuyển;
+      đ) Thông tin về an ninh máy tính, an ninh mạng và các hệ thống số có liên
+quan đến bảo đảm an toàn, an ninh hạt nhân, bao gồm kiến trúc hệ thống, cấu hình
+kỹ thuật, thông tin về điểm yếu, lỗ hổng hoặc biện pháp bảo vệ của hệ thống;
+      e) Thông tin về nhân sự thực hiện nhiệm vụ bảo đảm an ninh hạt nhân, bao
+gồm thông tin đánh giá độ tin cậy, phân công nhiệm vụ và các thông tin liên quan
+đến tổ chức lực lượng bảo vệ, lực lượng ứng phó;
+       g) Thông tin về thanh sát hạt nhân, kiểm soát vật liệu hạt nhân và kế toán
+vật liệu hạt nhân, bao gồm thông tin thiết kế cơ sở, hồ sơ kế toán hạt nhân, báo
+cáo kế toán vật liệu hạt nhân, vị trí lưu giữ vật liệu hạt nhân và các thông tin khác
+theo quy định của pháp luật.
+       2. Đối với các thông tin quy định tại khoản 1 Điều này thuộc Danh mục bí
+mật nhà nước, tổ chức, cá nhân có trách nhiệm quản lý, sử dụng, lưu giữ, chuyển
+giao và bảo vệ theo quy định của pháp luật về bảo vệ bí mật nhà nước và pháp
+luật có liên quan.
+     3. Đối với các thông tin quy định tại khoản 1 Điều này không thuộc Danh
+mục bí mật nhà nước, tổ chức, cá nhân có trách nhiệm:
+      a) Xác định mức độ bảo vệ phù hợp trên cơ sở phương pháp tiếp cận theo
+cấp độ, hậu quả có thể xảy ra và nguy cơ đối với an ninh hạt nhân trong trường
+hợp thông tin bị lộ, bị mất hoặc bị truy cập trái phép;
+       b) Kiểm soát việc tiếp cận thông tin áp dụng nguyên tắc theo thẩm quyền
+và nhiệm vụ; bảo đảm cá nhân chỉ được tiếp cận thông tin ở mức độ cần thiết để
+thực hiện công việc. Việc đánh giá độ tin cậy của nhân viên làm việc tại các vị trí
+có liên quan đến an ninh hạt nhân được thực hiện theo quy định tại điểm c khoản
+1 Điều 11 Nghị định số 332/2025/NĐ-CP;
+      c) Thiết lập và duy trì quy định nội bộ đối với thông tin nhạy cảm, bao gồm
+các biện pháp quản lý việc tạo lập, sao chép, lưu giữ, chuyển giao, khai thác, sử
+dụng và tiêu hủy thông tin; áp dụng các biện pháp bảo vệ phù hợp đối với tài liệu
+giấy và dữ liệu số;
+       d) Việc cung cấp, chuyển giao, chia sẻ thông tin nhạy cảm không thuộc
+Danh mục bí mật nhà nước phải được thực hiện trên cơ sở nhu cầu phục vụ công
+việc, phù hợp với thẩm quyền, nhiệm vụ của bên cung cấp và bên tiếp nhận thông
+tin; xác định rõ phạm vi thông tin được cung cấp, đối tượng tiếp nhận, mục đích
+                                       7
+
+sử dụng và các yêu cầu, biện pháp bảo vệ thông tin trong quá trình cung cấp,
+chuyển giao và sử dụng. Việc áp dụng các biện pháp bảo vệ thông tin không được
+cản trở việc thực hiện nghĩa vụ báo cáo, khai báo và cung cấp thông tin theo quy
+định của pháp luật và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt
+Nam là thành viên.
+      4. Tổ chức, cá nhân có trách nhiệm định kỳ hằng năm và khi có thay đổi có
+ảnh hưởng đến mức độ nhạy cảm của thông tin hoặc yêu cầu bảo đảm an ninh hạt
+nhân, rà soát danh mục thông tin nhạy cảm và áp dụng các biện pháp bảo vệ phù
+hợp với mức độ nhạy cảm của thông tin, mục tiêu bảo vệ, hậu quả có thể xảy ra
+và yêu cầu bảo đảm an ninh hạt nhân.
+
+                                    Phần I
+     THỰC HIỆN QUY ĐỊNH VỀ BẢO ĐẢM AN NINH HẠT NHÂN
+                                  Chương II
+           BẢO ĐẢM AN NINH NHÀ MÁY ĐIỆN HẠT NHÂN,
+     LÒ PHẢN ỨNG HẠT NHÂN NGHIÊN CỨU THEO VÒNG ĐỜI
+
+      Điều 6. Bảo đảm an ninh trong giai đoạn đánh giá địa điểm
+      1. Chủ đầu tư có trách nhiệm khảo sát, đánh giá các nội dung có ảnh hưởng
+đến an ninh hạt nhân theo quy định tại điểm i, k, l, m, n và o khoản 1 Điều 16
+Nghị định số 316/2025/NĐ-CP, làm cơ sở cho việc thiết kế, thiết lập, duy trì và
+vận hành hệ thống bảo vệ thực thể.
+      2. Trong quá trình khảo sát, đánh giá địa điểm, trường hợp địa điểm dự kiến
+xây dựng nhà máy điện hạt nhân, lò phản ứng hạt nhân nghiên cứu có yếu tố nhạy
+cảm liên quan đến quốc phòng, an ninh hoặc có nguy cơ ảnh hưởng đến công trình
+quốc phòng, công trình quân sự, chủ đầu tư có trách nhiệm:
+      a) Trao đổi, cung cấp thông tin cần thiết về địa điểm, phạm vi dự kiến xây
+dựng, các hạng mục công trình chính và các nội dung có liên quan đến yêu cầu
+bảo đảm an ninh hạt nhân cho cơ quan quân đội có thẩm quyền theo yêu cầu phối
+hợp;
+      b) Phối hợp với cơ quan quân đội có thẩm quyền để xem xét, đánh giá các
+yếu tố có thể ảnh hưởng đến quốc phòng, an ninh và yêu cầu bảo đảm an ninh hạt
+nhân của địa điểm;
+      c) Tiếp nhận, nghiên cứu và xem xét các ý kiến trao đổi, phối hợp để cập
+nhật kết quả đánh giá địa điểm và đề xuất các biện pháp bảo đảm an ninh hạt nhân
+phù hợp.
+                                        8
+
+      3. Trường hợp có thay đổi đối với các nội dung quy định tại khoản 1 Điều
+này hoặc xuất hiện thông tin mới có khả năng làm thay đổi kết quả đánh giá an
+ninh hạt nhân của địa điểm, mục tiêu bảo vệ hoặc các yêu cầu bảo đảm an ninh
+hạt nhân, chủ đầu tư phải rà soát, cập nhật kết quả đánh giá và thực hiện các biện
+pháp cần thiết nhằm bảo đảm an ninh hạt nhân.
+      Điều 7. Bảo đảm an ninh hạt nhân trong giai đoạn thiết kế
+       1. Yêu cầu bảo đảm an ninh hạt nhân phải được xem xét, tích hợp và cập
+nhật theo từng bước thiết kế được thực hiện đối với dự án theo quy định của pháp
+luật về xây dựng. Mức độ chi tiết của nội dung bảo đảm an ninh hạt nhân phải phù
+hợp với mục đích, nội dung và mức độ hoàn thiện của từng bước thiết kế.
+      2. Việc thiết kế biện pháp bảo đảm an ninh hạt nhân phải căn cứ vào:
+      a) Kết quả đánh giá địa điểm quy định tại Điều 6 Thông tư này;
+      b) Mục tiêu bảo vệ đối với cơ sở hạt nhân;
+     c) Mối đe dọa về an ninh, nguy cơ xâm nhập trái phép, phá hoại, tấn công
+khủng bố và yêu cầu bảo đảm an ninh hạt nhân theo quy định của pháp luật;
+      d) Đặc điểm thiết kế, công nghệ và cấu hình của cơ sở hạt nhân;
+       đ) Hậu quả phóng xạ có thể xảy ra do hành vi chiếm đoạt hoặc phá hoại vật
+liệu hạt nhân, phá hoại cơ sở hạt nhân;
+      e) Kết quả phối hợp với cơ quan công an có thẩm quyền theo quy định tại
+khoản 5 Điều này; kết quả trao đổi, phối hợp với cơ quan quân đội có thẩm quyền
+theo quy định tại Điều 6 Thông tư này đối với địa điểm có yếu tố nhạy cảm liên
+quan đến quốc phòng, an ninh hoặc có nguy cơ ảnh hưởng đến công trình quốc
+phòng, công trình quân sự.
+      3. Thiết kế bảo đảm an ninh hạt nhân phải:
+      a) Áp dụng nguyên tắc bảo vệ theo chiều sâu trong bảo đảm an ninh hạt nhân;
+      b) Xác định mục tiêu bảo vệ; thiết lập các khu vực được bảo vệ, khu vực
+kiểm soát đặc biệt, khu vực trọng yếu và các biện pháp bảo vệ tương ứng, phù
+hợp với mục tiêu bảo vệ và yêu cầu bảo đảm an ninh hạt nhân;
+      c) Tạo điều kiện cho việc thiết lập, vận hành, kiểm tra, bảo dưỡng và nâng
+cấp hệ thống bảo vệ thực thể trong toàn bộ vòng đời cơ sở;
+      d) Hỗ trợ phát hiện, đánh giá, trì hoãn và ứng phó đối với các hành vi xâm
+nhập trái phép, chiếm đoạt vật liệu hạt nhân hoặc phá hoại cơ sở hạt nhân;
+                                        9
+
+       đ) Hạn chế các điểm yếu có thể bị lợi dụng để thực hiện hành vi phá hoại
+hoặc tiếp cận trái phép.
+       4. Chủ đầu tư phải đánh giá và giải quyết các vấn đề phát sinh trong quá
+trình phối hợp bảo đảm an toàn hạt nhân và an ninh hạt nhân ngay từ giai đoạn
+thiết kế, nhằm bảo đảm các biện pháp an ninh hạt nhân không làm ảnh hưởng bất
+lợi đến an toàn hạt nhân và ngược lại.
+       5. Trong quá trình thiết kế bảo đảm an ninh hạt nhân, chủ đầu tư có trách
+nhiệm phối hợp với cơ quan công an có thẩm quyền đối với các nội dung: mối đe
+dọa về an ninh, nguy cơ xâm nhập trái phép, phá hoại, tấn công khủng bố; yêu cầu
+bảo vệ công trình quan trọng liên quan đến an ninh quốc gia đối với cơ sở thuộc
+danh mục công trình quan trọng liên quan đến an ninh quốc gia; yêu cầu phối hợp
+của lực lượng ứng phó bên ngoài cơ sở. Việc cung cấp, trao đổi thông tin thực
+hiện theo quy định tại Điều 5 Thông tư này.
+      6. Chủ đầu tư phải xem xét, tích hợp vào thiết kế bảo đảm an ninh hạt nhân
+các yêu cầu, biện pháp phù hợp theo kết quả phối hợp với cơ quan công an có
+thẩm quyền quy định tại khoản 5 Điều này và kết quả đánh giá địa điểm, ý kiến
+phối hợp của cơ quan quân đội có thẩm quyền trong trường hợp xác định có nguy
+cơ ảnh hưởng đến quốc phòng, an ninh hoặc công trình quốc phòng, công trình
+quân sự; việc tiếp thu, xử lý các nội dung này phải được thể hiện trong hồ sơ thiết
+kế và hồ sơ đánh giá an ninh hạt nhân.
+      7. Kết quả thiết kế bảo đảm an ninh hạt nhân là cơ sở để xây dựng hệ thống
+bảo vệ thực thể, kế hoạch bảo đảm an ninh hạt nhân và các biện pháp bảo đảm an
+ninh hạt nhân trong các giai đoạn tiếp theo của vòng đời cơ sở hạt nhân.
+     Điều 8. Bảo đảm an ninh trong giai đoạn xây dựng và thử nghiệm
+không có nhiên liệu hạt nhân
+      1. Trong giai đoạn xây dựng và thử nghiệm không có nhiên liệu hạt nhân,
+chủ đầu tư và tổ chức vận hành cơ sở hạt nhân trong phạm vi trách nhiệm được
+giao phải thực hiện các biện pháp bảo đảm an ninh hạt nhân phù hợp nhằm bảo
+vệ công trường xây dựng, các hệ thống, thiết bị quan trọng liên quan đến an ninh
+hạt nhân và các thông tin nhạy cảm về an ninh hạt nhân.
+      2. Chủ đầu tư phải áp dụng các biện pháp kiểm soát phù hợp đối với người,
+phương tiện, vật tư, thiết bị và hoạt động của nhà thầu, nhà thầu phụ tham gia xây
+dựng cơ sở hạt nhân nhằm ngăn ngừa các hành vi xâm nhập trái phép, phá hoại
+hoặc các hành vi khác có thể ảnh hưởng đến an ninh hạt nhân.
+      3. Các hệ thống, thiết bị và công trình liên quan đến bảo đảm an ninh hạt
+                                       10
+
+nhân phải được lắp đặt, kiểm tra và thử nghiệm theo thiết kế được phê duyệt.
+       4. Chủ đầu tư phải xây dựng và thực hiện chương trình kiểm tra chức năng,
+thử nghiệm tổng thể và đánh giá khả năng hoạt động của hệ thống bảo vệ thực thể
+trước khi đưa cơ sở vào giai đoạn vận hành thử có nhiên liệu hạt nhân. Chương
+trình phải có các nội dung sau:
+      a) Phạm vi, đối tượng và yêu cầu kiểm tra, thử nghiệm, đánh giá đối với
+từng bộ phận và toàn bộ hệ thống bảo vệ thực thể;
+      b) Phương pháp, trình tự và điều kiện thực hiện kiểm tra, thử nghiệm;
+      c) Tiêu chí, yêu cầu đánh giá khả năng hoạt động và mức độ đáp ứng yêu
+cầu bảo đảm an ninh hạt nhân theo thiết kế được phê duyệt;
+       d) Việc kiểm tra, thử nghiệm khả năng phát hiện, đánh giá báo động, thông
+tin liên lạc, chỉ huy, điều hành, phối hợp và ứng phó với các tình huống mất an
+ninh hạt nhân;
+      đ) Trách nhiệm của tổ chức, cá nhân tham gia thực hiện;
+      e) Việc lập, quản lý kết quả kiểm tra, thử nghiệm và đánh giá; xử lý các
+khiếm khuyết, bất thường và các nội dung không đáp ứng yêu cầu được phát hiện
+trong quá trình thực hiện chương trình;
+       g) Kiểm tra, thử nghiệm khả năng phối hợp giữa chủ đầu tư, tổ chức vận
+hành, lực lượng bảo vệ, lực lượng ứng phó tại cơ sở với cơ quan công an, quân
+đội và các lực lượng ứng phó bên ngoài có liên quan, bao gồm cơ chế thông tin
+liên lạc, thông báo, huy động, phối hợp triển khai và chuyển giao việc xử lý tình
+huống theo chức năng, nhiệm vụ và thẩm quyền.
+      5. Việc kiểm tra chức năng, thử nghiệm theo quy định tại khoản 4 Điều này
+phải đánh giá được khả năng hoạt động của hệ thống bảo vệ thực thể, bao gồm các
+nội dung sau:
+      a) Kiểm soát tiếp cận;
+      b) Rào cản vật lý;
+      c) Hệ thống phát hiện;
+      d) Hệ thống đánh giá báo động;
+      đ) Trạm báo động trung tâm và trạm báo động thứ cấp;
+      e) Hệ thống thông tin liên lạc an ninh;
+      g) Lực lượng bảo vệ và cơ chế phối hợp ứng phó.
+                                        11
+
+      6. Trước khi tiếp nhận lô nhiên liệu hạt nhân đầu tiên tại cơ sở, chủ đầu tư
+phải hoàn thành việc thiết lập hệ thống bảo vệ thực thể và các biện pháp bảo đảm
+an ninh hạt nhân cần thiết để bảo vệ nhiên liệu hạt nhân. Hệ thống và các biện
+pháp này phải sẵn sàng hoạt động, đáp ứng yêu cầu bảo đảm an ninh hạt nhân trên
+cơ sở kết quả kiểm tra, thử nghiệm và đánh giá theo chương trình quy định tại
+khoản 4 Điều này. Chủ đầu tư phải phối hợp với cơ quan công an, quân đội và các
+lực lượng có liên quan để rà soát, xác nhận khả năng duy trì thông tin liên lạc và
+phối hợp ứng phó bên ngoài cơ sở theo phương án phối hợp đã được thiết lập.
+      7. Chủ đầu tư phải xây dựng và cập nhật kế hoạch bảo đảm an ninh hạt nhân
+phù hợp với tiến độ xây dựng và chuẩn bị đưa cơ sở vào giai đoạn vận hành thử
+có nhiên liệu hạt nhân.
+      8. Trước khi chuyển sang giai đoạn vận hành thử có nhiên liệu hạt nhân,
+chủ đầu tư phải hoàn thành việc triển khai, thử nghiệm hệ thống bảo vệ thực thể;
+đánh giá khả năng đáp ứng các yêu cầu bảo đảm an ninh hạt nhân theo thiết kế
+được phê duyệt; hoàn thành việc rà soát cơ chế phối hợp với các cơ quan, lực
+lượng có liên quan, bảo đảm khả năng sẵn sàng phối hợp ứng phó khi xảy ra sự
+cố mất an ninh hạt nhân.
+       9. Trường hợp chủ đầu tư và tổ chức vận hành cơ sở hạt nhân là các tổ chức,
+cá nhân khác nhau, hai bên phải hoàn thành việc bàn giao trách nhiệm bảo đảm
+an ninh hạt nhân đối với cơ sở trước khi chuyển sang giai đoạn vận hành thử có
+nhiên liệu hạt nhân. Việc bàn giao phải được lập thành văn bản, bảo đảm cung
+cấp các thông tin cần thiết liên quan đến hệ thống bảo vệ thực thể, kế hoạch bảo
+đảm an ninh hạt nhân và tình trạng thực hiện các biện pháp bảo đảm an ninh hạt
+nhân. Trách nhiệm bảo đảm an ninh hạt nhân phải được xác định rõ và duy trì liên
+tục trước, trong và sau khi bàn giao, kể cả trong thời gian tiếp nhận, lưu giữ nhiên
+liệu trước khi vận hành thử.
+       10. Trước khi tiếp nhận lô nhiên liệu hạt nhân đầu tiên tại cơ sở và trước
+khi nạp nhiên liệu hạt nhân lần đầu, Cục An toàn bức xạ và hạt nhân chủ trì, phối
+hợp với cơ quan công an, quân đội có thẩm quyền kiểm tra mức độ sẵn sàng của
+hệ thống bảo vệ thực thể và các biện pháp bảo đảm an ninh hạt nhân theo thiết kế
+được phê duyệt và kế hoạch bảo đảm an ninh hạt nhân được xây dựng, cập nhật
+theo quy định tại khoản 7 Điều này. Chủ đầu tư, tổ chức vận hành cơ sở có trách
+nhiệm cung cấp hồ sơ, tài liệu, kết quả kiểm tra, thử nghiệm theo chương trình
+quy định tại khoản 4 Điều này, tạo điều kiện cho việc kiểm tra và khắc phục các
+tồn tại được phát hiện.
+                                       12
+
+      Điều 9. Bảo đảm an ninh trong giai đoạn vận hành thử có nhiên liệu
+hạt nhân và vận hành
+      1. Trước khi nạp nhiên liệu hạt nhân lần đầu vào nhà máy điện hạt nhân
+hoặc lò phản ứng hạt nhân nghiên cứu, tổ chức vận hành cơ sở phải bảo đảm
+hệ thống bảo vệ thực thể đã được thiết lập theo thiết kế được phê duyệt và sẵn
+sàng hoạt động; lực lượng bảo vệ, lực lượng ứng phó đã được bố trí, sẵn sàng
+thực hiện nhiệm vụ; các biện pháp bảo đảm an ninh hạt nhân đã được triển
+khai; các tồn tại được phát hiện qua việc kiểm tra quy định tại khoản 10 Điều
+8 Thông tư này đã được khắc phục.
+      2. Trong giai đoạn vận hành thử có nhiên liệu hạt nhân và vận hành, tổ chức
+vận hành cơ sở có trách nhiệm:
+      a) Áp dụng các biện pháp bảo đảm an ninh hạt nhân theo quy định tương
+ứng tại Mục 1 và Mục 2 Chương III Thông tư này;
+      b) Định kỳ ít nhất 01 lần trong 01 năm và khi có thay đổi có ảnh hưởng đến
+an ninh hạt nhân, rà soát, cập nhật mục tiêu bảo vệ, các khu vực bảo vệ thực thể,
+kế hoạch bảo đảm an ninh hạt nhân và đánh giá hiệu quả của hệ thống bảo vệ thực
+thể nhằm bảo đảm đáp ứng các yêu cầu bảo đảm an ninh hạt nhân hiện hành.
+       3. Tổ chức vận hành cơ sở phải xây dựng và duy trì cơ chế phối hợp với cơ
+quan công an, quân đội và các lực lượng ứng phó bên ngoài có liên quan trong
+toàn bộ giai đoạn vận hành thử có nhiên liệu hạt nhân và vận hành; định kỳ rà
+soát, cập nhật cơ chế phối hợp, tổ chức luyện tập, diễn tập phù hợp với yêu cầu
+bảo đảm an ninh hạt nhân và phương án phối hợp đã được thiết lập.
+      Điều 10. Quản lý thay đổi có ảnh hưởng đến an ninh hạt nhân
+      1. Tổ chức vận hành nhà máy điện hạt nhân, lò phản ứng hạt nhân nghiên
+cứu phải đánh giá ảnh hưởng đến an ninh hạt nhân trước khi thực hiện hoặc xuất
+hiện các thay đổi có khả năng ảnh hưởng đến mục tiêu bảo vệ hoặc hiệu quả của
+hệ thống bảo vệ thực thể.
+      2. Các thay đổi quy định tại khoản 1 Điều này bao gồm:
+      a) Thay đổi thiết kế, bố trí, chức năng, đặc tính kỹ thuật hoặc phương thức
+vận hành của công trình, hệ thống, thiết bị có liên quan đến bảo đảm an ninh hạt
+nhân;
+      b) Thay đổi loại, dạng, nhóm, số lượng, mục đích sử dụng hoặc vị trí sử
+dụng, lưu giữ vật liệu hạt nhân;
+      c) Thay đổi hệ thống bảo vệ thực thể hoặc các thành phần của hệ thống bảo
+vệ thực thể, gồm khu vực bảo vệ thực thể, rào cản vật lý, hệ thống phát hiện xâm
+                                        13
+
+nhập, hệ thống giám sát, kiểm soát tiếp cận, hệ thống thông tin liên lạc, trạm báo
+động trung tâm, trạm báo động thứ cấp và các thiết bị bảo đảm an ninh khác;
+      d) Thay đổi cơ cấu tổ chức, số lượng hoặc việc bố trí nhân sự, lực lượng
+bảo vệ, lực lượng ứng phó có ảnh hưởng đến việc thực hiện nhiệm vụ bảo đảm an
+ninh hạt nhân; thay đổi phương thức tổ chức thực hiện nhiệm vụ bảo đảm an ninh
+hạt nhân;
+      đ) Thay đổi mối đe dọa về an ninh, nguy cơ xâm nhập trái phép, phá hoại,
+tấn công khủng bố; mục tiêu bảo vệ hoặc các yêu cầu về bảo đảm an ninh hạt nhân
+theo quy định của pháp luật;
+      e) Các thay đổi khác có khả năng ảnh hưởng đến hiệu quả của hệ thống bảo
+vệ thực thể hoặc việc thực hiện các biện pháp bảo đảm an ninh hạt nhân.
+      3. Nội dung đánh giá ảnh hưởng đến an ninh hạt nhân bao gồm:
+      a) Mức độ ảnh hưởng đến mục tiêu bảo vệ;
+      b) Mức độ ảnh hưởng đến hiệu quả của hệ thống bảo vệ thực thể;
+      c) Mức độ ảnh hưởng đến khả năng phát hiện, đánh giá, trì hoãn và ứng phó
+đối với hành vi chiếm đoạt hoặc phá hoại vật liệu hạt nhân, phá hoại cơ sở hạt nhân;
+       d) Sự phù hợp của thay đổi với mối đe dọa về an ninh, nguy cơ xâm nhập
+trái phép, phá hoại, tấn công khủng bố và các yêu cầu bảo đảm an ninh hạt nhân
+theo quy định và khả năng duy trì hiệu quả của hệ thống bảo vệ thực thể sau khi
+thực hiện thay đổi.
+      4. Căn cứ kết quả đánh giá quy định tại khoản 3 Điều này, tổ chức vận hành
+cơ sở phải phân loại thay đổi theo mức độ ảnh hưởng đến an ninh hạt nhân để xác
+định mức độ kiểm soát và các biện pháp kiểm soát tương ứng. Việc phân loại,
+kiểm soát và quản lý thay đổi phải được thực hiện theo hệ thống quản lý của tổ
+chức vận hành.
+       5. Trường hợp kết quả đánh giá cho thấy thay đổi có ảnh hưởng đến an ninh
+hạt nhân, tổ chức vận hành cơ sở phải thực hiện các biện pháp cần thiết nhằm duy
+trì hoặc nâng cao hiệu quả của hệ thống bảo vệ thực thể trước khi đưa thay đổi
+vào áp dụng.
+      6. Tổ chức vận hành cơ sở phải rà soát và cập nhật mục tiêu bảo vệ, các khu
+vực bảo vệ thực thể, hệ thống bảo vệ thực thể, kế hoạch bảo đảm an ninh hạt nhân
+và các tài liệu liên quan tương ứng với mức độ ảnh hưởng của thay đổi.
+                                        14
+
+
+      7. Tổ chức vận hành cơ sở phải lập, lưu giữ hồ sơ đánh giá và quản lý thay
+đổi có ảnh hưởng đến an ninh hạt nhân, cung cấp cho cơ quan có thẩm quyền khi
+có yêu cầu.
+       8. Đối với thay đổi làm giảm mức độ bảo vệ hoặc làm thay đổi nội dung kế
+hoạch bảo đảm an ninh hạt nhân đã được phê duyệt, tổ chức vận hành cơ sở phải
+báo cáo Cục An toàn bức xạ và hạt nhân trước khi thực hiện; trường hợp phải sửa
+đổi giấy phép thì thực hiện theo quy định của pháp luật về cấp phép.
+      Điều 11. Bảo đảm an ninh trong giai đoạn chấm dứt hoạt động
+      1. Trong giai đoạn chấm dứt hoạt động nhà máy điện hạt nhân hoặc lò phản
+ứng hạt nhân nghiên cứu, tổ chức vận hành cơ sở phải tiếp tục thực hiện các biện
+pháp bảo đảm an ninh hạt nhân phù hợp với tình trạng thực tế của cơ sở, vật liệu
+hạt nhân và mục tiêu bảo vệ.
+      2. Trước khi thực hiện việc chấm dứt hoạt động, tổ chức vận hành cơ sở
+phải đánh giá ảnh hưởng đối với:
+      a) Mục tiêu bảo vệ;
+      b) Các khu vực bảo vệ thực thể;
+      c) Hệ thống bảo vệ thực thể;
+      d) Lực lượng bảo vệ và lực lượng ứng phó;
+      đ) Kế hoạch bảo đảm an ninh hạt nhân.
+      3. Trên cơ sở kết quả đánh giá quy định tại khoản 2 Điều này, tổ chức vận
+hành cơ sở phải rà soát, cập nhật và thực hiện các biện pháp bảo đảm an ninh hạt
+nhân phù hợp với tình trạng thực tế của cơ sở.
+      4. Trường hợp tại cơ sở còn sử dụng hoặc lưu giữ vật liệu hạt nhân, tổ chức
+vận hành cơ sở phải tiếp tục áp dụng các yêu cầu bảo đảm an ninh hạt nhân theo
+quy định tương ứng tại Mục 1 và Mục 2 Chương III Thông tư này.
+       5. Việc thay đổi, giảm bớt hoặc loại bỏ các biện pháp bảo đảm an ninh hạt
+nhân phải căn cứ vào kết quả đánh giá an ninh hạt nhân, phù hợp với tình trạng
+thực tế của cơ sở và đáp ứng các yêu cầu bảo đảm an ninh hạt nhân theo quy định
+của pháp luật. Việc quản lý các thay đổi này thực hiện theo Điều 10 Thông tư này.
+      6. Tổ chức vận hành cơ sở phải lập, lưu giữ hồ sơ đánh giá, cập nhật và
+thực hiện các biện pháp bảo đảm an ninh hạt nhân trong giai đoạn chấm dứt hoạt
+động; cung cấp hồ sơ cho Cục An toàn bức xạ và hạt nhân khi có yêu cầu.
+                                        15
+
+
+                                  Chương III
+    BẢO ĐẢM AN NINH VẬT LIỆU HẠT NHÂN, CƠ SỞ HẠT NHÂN
+                 TRONG SỬ DỤNG, LƯU GIỮ
+                                     Mục 1
+ YÊU CẦU VỀ HỆ THỐNG BẢO VỆ THỰC THỂ VÀ CÁC BIỆN PHÁP
+                   BẢO ĐẢM AN NINH
+
+      Điều 12. Mục tiêu bảo vệ
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; tổ chức vận hành cơ
+sở hạt nhân có trách nhiệm xác định mục tiêu bảo vệ phù hợp với loại, nhóm vật
+liệu hạt nhân, đặc điểm của cơ sở hạt nhân và hậu quả phóng xạ có thể xảy ra do
+hành vi chiếm đoạt hoặc phá hoại.
+      2. Việc xác định mục tiêu bảo vệ phải căn cứ vào:
+      a) Loại, nhóm và số lượng vật liệu hạt nhân;
+       b) Chức năng và tầm quan trọng của cấu trúc, hệ thống và bộ phận quan
+trọng trong cơ sở hạt nhân;
+      c) Hậu quả phóng xạ có thể xảy ra do hành vi chiếm đoạt hoặc phá hoại;
+      d) Kết quả đánh giá mối đe dọa về an ninh, nguy cơ xâm nhập trái phép,
+phá hoại, tấn công khủng bố và các yêu cầu bảo đảm an ninh hạt nhân do cơ quan
+có thẩm quyền quy định.
+      3. Mục tiêu bảo vệ là cơ sở để:
+      a) Phân loại và thiết lập các khu vực bảo vệ thực thể theo các yêu cầu tương
+ứng quy định tại Thông tư này;
+      b) Thiết kế, triển khai và duy trì hệ thống bảo vệ thực thể;
+      c) Xây dựng kế hoạch bảo đảm an ninh hạt nhân;
+      d) Đánh giá hiệu quả hệ thống bảo vệ thực thể và xác định các biện pháp
+bảo vệ bổ sung.
+      4. Tổ chức, cá nhân quy định tại khoản 1 Điều này phải rà soát, cập nhật
+mục tiêu bảo vệ khi có thay đổi về:
+      a) Loại, nhóm hoặc số lượng vật liệu hạt nhân;
+      b) Thiết kế, cấu hình hoặc công năng của cơ sở hạt nhân;
+      c) Kết quả đánh giá mối đe dọa về an ninh, nguy cơ xâm nhập trái phép,
+                                         16
+
+phá hoại, tấn công khủng bố;
+     d) Các yếu tố khác có thể ảnh hưởng đến hậu quả phóng xạ, yêu cầu bảo
+đảm an ninh hạt nhân.
+       5. Đối với tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân, các yêu cầu
+tại Mục này được áp dụng tương ứng với từng nhóm vật liệu hạt nhân theo quy
+định tại Mục 2 Chương này. Đối với tổ chức vận hành cơ sở hạt nhân, ngoài các
+yêu cầu áp dụng theo nhóm vật liệu hạt nhân, phải thực hiện các yêu cầu tại Mục
+này phù hợp với mục tiêu bảo vệ và yêu cầu bảo đảm an ninh đối với cơ sở quy
+định tại Chương II Thông tư này.
+      Điều 13. Kiểm soát tiếp cận
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; tổ chức vận hành cơ
+sở hạt nhân phải thiết lập và duy trì các biện pháp kiểm soát tiếp cận nhằm ngăn
+ngừa, phát hiện và xử lý việc tiếp cận trái phép đối với vật liệu hạt nhân, cơ sở hạt
+nhân và các khu vực bảo vệ thực thể.
+      2. Việc kiểm soát tiếp cận phải được áp dụng đối với người, phương tiện,
+hàng hóa, vật tư, thiết bị và tài sản ra vào các khu vực bảo vệ thực thể.
+      3. Mức độ kiểm soát tiếp cận phải phù hợp với:
+      a) Loại khu vực bảo vệ thực thể;
+      b) Mục tiêu bảo vệ;
+      c) Nhóm vật liệu hạt nhân;
+      d) Hậu quả phóng xạ có thể xảy ra do hành vi chiếm đoạt hoặc phá hoại;
+      đ) Kết quả đánh giá mối đe dọa về an ninh và nguy cơ xâm nhập trái phép,
+phá hoại, tấn công khủng bố.
+      4. Việc tiếp cận các khu vực bảo vệ thực thể tương ứng được thực hiện đối
+với cá nhân có nhiệm vụ, quyền hạn phù hợp và được người có thẩm quyền theo
+quy định nội bộ của tổ chức cho phép.
+      5. Việc tiếp cận khu vực được bảo vệ, khu vực kiểm soát đặc biệt và khu
+vực trọng yếu phải được kiểm soát, ghi nhận và giám sát theo quy định nội bộ của
+tổ chức.
+      6. Tổ chức, cá nhân quy định tại khoản 1 Điều này phải thiết lập các biện
+pháp kiểm tra, giám sát nhằm phát hiện và ngăn ngừa việc đưa vào hoặc đưa ra
+khỏi khu vực bảo vệ thực thể các vật phẩm, thiết bị hoặc vật liệu không được
+phép.
+                                       17
+
+      7. Quyền tiếp cận phải được rà soát định kỳ ít nhất 01 lần trong 01 năm và
+ngay khi có thay đổi về nhiệm vụ, vị trí công tác, mức độ được phép tiếp cận hoặc
+khi cá nhân không còn nhu cầu tiếp cận khu vực bảo vệ thực thể. Trên cơ sở kết
+quả rà soát, tổ chức, cá nhân phải kịp thời cập nhật hoặc thu hồi quyền tiếp cận
+không còn phù hợp.
+      8. Các biện pháp kiểm soát tiếp cận phải phù hợp với thẩm quyền, nhiệm
+vụ của người được phép tiếp cận, bảo đảm nguyên tắc bảo vệ theo chiều sâu và
+đáp ứng với yêu cầu bảo đảm an ninh hạt nhân đối với từng khu vực bảo vệ thực
+thể.
+      Điều 14. Phương tiện kiểm soát tiếp cận
+      1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; tổ chức vận hành cơ
+sở hạt nhân phải trang bị và duy trì các phương tiện kiểm soát tiếp cận phù hợp
+với loại khu vực bảo vệ thực thể, mục tiêu bảo vệ và mức độ nguy cơ đối với an
+ninh hạt nhân.
+      2. Phương tiện kiểm soát tiếp cận bao gồm một hoặc nhiều loại sau đây:
+      a) Thẻ nhận dạng;
+      b) Khóa cơ khí hoặc khóa điện tử;
+      c) Mật khẩu, mã số cá nhân;
+      d) Thiết bị nhận dạng sinh trắc học;
+      đ) Thiết bị xác thực điện tử;
+      e) Các phương tiện kiểm soát tiếp cận khác có chức năng tương đương.
+      3. Phương tiện kiểm soát tiếp cận phải bảo đảm:
+      a) Ngăn ngừa người không có quyền tiếp cận đi vào khu vực tương ứng;
+      b) Hạn chế khả năng sử dụng trái phép, sao chép, giả mạo hoặc vô hiệu hóa;
+      c) Việc sử dụng phương tiện kiểm soát tiếp cận phải được ghi nhận, lưu giữ
+thông tin phục vụ công tác quản lý, kiểm tra và điều tra khi cần thiết;
+       d) Đối với thiết bị hoặc hệ thống kiểm soát tiếp cận điện tử có chức năng
+ghi nhận dữ liệu, phải bảo đảm khả năng ghi nhận, lưu giữ và truy xuất nhật ký
+tiếp cận. Trường hợp kết nối với hệ thống giám sát trung tâm, phải bảo đảm đồng
+bộ thời gian với hệ thống này;
+      đ) Hoạt động ổn định trong điều kiện vận hành bình thường và có biện pháp
+bảo vệ phù hợp trước các tác động cố ý hoặc vô ý có thể làm suy giảm hiệu quả
+kiểm soát tiếp cận.
+                                         18
+
+      4. Đối với khu vực được bảo vệ, khu vực kiểm soát đặc biệt và khu vực
+trọng yếu, tổ chức phải áp dụng các phương tiện kiểm soát tiếp cận có mức độ bảo
+vệ phù hợp với yêu cầu bảo đảm an ninh hạt nhân của từng khu vực.
+      5. Việc lựa chọn, lắp đặt, vận hành và thay thế phương tiện kiểm soát tiếp
+cận phải được thực hiện theo quy trình quản lý nội bộ nhằm bảo đảm hiệu quả
+kiểm soát tiếp cận trong toàn bộ thời gian sử dụng.
+      Điều 15. Quản lý khóa, thẻ và phương tiện xác thực
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; tổ chức vận hành cơ
+sở hạt nhân phải thiết lập và duy trì chế độ quản lý đối với khóa, thẻ nhận dạng, mật
+khẩu, mã số cá nhân, thiết bị xác thực và các phương tiện kiểm soát tiếp cận khác.
+       2. Tổ chức phải xây dựng và ban hành quy trình quản lý nội bộ đối với việc
+cấp, thu hồi, thay đổi, thay thế hoặc hủy bỏ khóa, thẻ và phương tiện xác thực.
+Quy trình phải quy định cụ thể về:
+       a) Thẩm quyền quyết định cấp, thu hồi, thay đổi, thay thế hoặc hủy bỏ khóa,
+thẻ và phương tiện xác thực;
+      b) Điều kiện và hồ sơ làm căn cứ thực hiện việc cấp, thu hồi, thay đổi, thay
+thế hoặc hủy bỏ khóa, thẻ và phương tiện xác thực;
+       c) Trình tự thực hiện việc đề nghị, xem xét, phê duyệt, cấp, thay đổi, thay
+thế, thu hồi hoặc hủy bỏ khóa, thẻ và phương tiện xác thực;
+      d) Trách nhiệm của các tổ chức, cá nhân có liên quan trong quá trình thực hiện;
+      đ) Việc tiếp nhận, bàn giao, quản lý và xử lý khóa, thẻ và phương tiện xác
+thực sau khi bị thu hồi, thay thế hoặc hủy bỏ;
+      e) Việc lập hồ sơ, theo dõi và lưu giữ thông tin về quá trình cấp, thu hồi,
+thay đổi, thay thế hoặc hủy bỏ khóa, thẻ và phương tiện xác thực.
+      3. Khóa, thẻ và phương tiện xác thực chỉ được cấp cho cá nhân có nhiệm
+vụ, quyền hạn phù hợp với khu vực được phép tiếp cận.
+      4. Tổ chức phải áp dụng các biện pháp phù hợp để:
+     a) Ngăn ngừa việc sao chép, làm giả hoặc sử dụng trái phép khóa, thẻ và
+phương tiện xác thực;
+      b) Phát hiện việc mất, thất lạc, hư hỏng hoặc sử dụng bất thường;
+      c) Kịp thời vô hiệu hóa hoặc thu hồi khóa, thẻ và phương tiện xác thực khi
+không còn nhu cầu sử dụng hoặc khi phát hiện nguy cơ ảnh hưởng đến an ninh
+hạt nhân.
+                                        19
+
+      5. Tổ chức phải rà soát việc quản lý và sử dụng khóa, thẻ và phương tiện
+xác thực định kỳ ít nhất 01 lần trong 01 năm và khi có thay đổi có ảnh hưởng đến
+an ninh hạt nhân, bảo đảm phù hợp với quyền tiếp cận đã được cấp.
+      6. Trường hợp phát hiện khóa, thẻ hoặc phương tiện xác thực bị mất, bị
+đánh cắp, bị sao chép trái phép hoặc có dấu hiệu bị xâm phạm, tổ chức phải áp
+dụng ngay một hoặc một số biện pháp như vô hiệu hóa, thu hồi, thay đổi khóa,
+thẻ hoặc phương tiện xác thực; tăng cường kiểm soát tiếp cận, tuần tra, giám sát
+hoặc các biện pháp bảo vệ khác nhằm ngăn ngừa việc tiếp cận trái phép đối với
+khu vực bảo vệ thực thể.
+      Điều 16. Rào cản vật lý
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; tổ chức vận hành cơ
+sở hạt nhân phải thiết lập và duy trì rào cản vật lý phù hợp với mục tiêu bảo vệ,
+loại khu vực bảo vệ thực thể và yêu cầu bảo đảm an ninh hạt nhân.
+      2. Rào cản vật lý phải được thiết kế, xây dựng và bố trí nhằm:
+      a) Xác định rõ ranh giới và phân định các khu vực bảo vệ thực thể;
+      b) Ngăn ngừa và trì hoãn hành vi xâm nhập trái phép vào các khu vực bảo
+vệ thực thể và tiếp cận trái phép đến mục tiêu bảo vệ;
+       c) Tạo điều kiện cho việc phát hiện, đánh giá và xác minh hành vi xâm nhập
+trái phép;
+      d) Hỗ trợ hoạt động tuần tra, giám sát, ngăn chặn và ứng phó của lực lượng
+bảo vệ, lực lượng ứng phó.
+      3. Việc thiết lập và bố trí rào cản vật lý phải tuân thủ nguyên tắc bảo vệ
+theo chiều sâu, bảo đảm:
+      a) Các lớp rào cản vật lý được bố trí liên tiếp, phù hợp với đặc điểm của cơ
+sở, mục tiêu bảo vệ, loại khu vực bảo vệ thực thể và mức độ nguy cơ đối với an
+ninh hạt nhân;
+       b) Mỗi lớp rào cản có chức năng ngăn ngừa hoặc trì hoãn hành vi xâm nhập
+trái phép; việc bố trí các lớp rào cản phải tạo điều kiện cho hệ thống phát hiện,
+đánh giá và lực lượng bảo vệ kịp thời phát hiện, xác minh và xử lý hành vi xâm
+nhập trái phép;
+       c) Việc bố trí các lớp rào cản vật lý phải bảo đảm tính liên tục, khả năng hỗ
+trợ lẫn nhau và hạn chế các điểm yếu có thể bị lợi dụng để vượt qua hoặc vô hiệu
+hóa nhiều lớp bảo vệ;
+      d) Rào cản vật lý phải được tích hợp với các biện pháp kiểm soát tiếp cận,
+                                       20
+
+hệ thống phát hiện, hệ thống đánh giá báo động, hệ thống chiếu sáng an ninh và
+hoạt động của lực lượng bảo vệ, lực lượng ứng phó nhằm bảo đảm hiệu quả tổng
+thể của hệ thống bảo vệ thực thể.
+       4. Đối với khu vực được bảo vệ, rào cản vật lý phải được bố trí để xác định
+rõ ranh giới và ngăn ngừa hành vi xâm nhập trái phép. Vùng cách ly phải được
+thiết lập hoặc áp dụng các biện pháp tương đương phù hợp nhằm tạo điều kiện
+cho việc phát hiện, đánh giá và ngăn chặn hành vi xâm nhập trái phép.
+      5. Rào cản vật lý phải được duy trì trong tình trạng hoạt động hiệu quả và
+được kiểm tra định kỳ ít nhất 01 lần trong 01 năm và khi có thay đổi có ảnh hưởng
+đến an ninh hạt nhân nhằm phát hiện, khắc phục kịp thời các hư hỏng, suy giảm
+hoặc các yếu tố có thể ảnh hưởng đến khả năng bảo vệ.
+      6. Trường hợp rào cản vật lý không bảo đảm khả năng hoạt động hoặc bị
+suy giảm hiệu quả, tổ chức phải áp dụng kịp thời một hoặc một số biện pháp bảo
+vệ bổ sung như tăng cường kiểm soát tiếp cận, tuần tra, giám sát, bố trí lực lượng
+bảo vệ, sử dụng rào cản vật lý tạm thời hoặc các biện pháp bảo vệ khác nhằm duy
+trì mức độ bảo vệ tương đương cho đến khi hoàn thành việc khắc phục.
+      Điều 17. Hệ thống chiếu sáng an ninh
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; tổ chức vận hành cơ
+sở hạt nhân phải thiết lập và duy trì hệ thống chiếu sáng an ninh phù hợp với loại
+khu vực bảo vệ thực thể, mục tiêu bảo vệ và yêu cầu bảo đảm an ninh hạt nhân.
+      2. Hệ thống chiếu sáng an ninh phải hỗ trợ các hoạt động sau đây:
+      a) Hỗ trợ việc phát hiện, quan sát và đánh giá hành vi xâm nhập trái phép;
+      b) Kiểm soát tiếp cận các khu vực bảo vệ thực thể;
+      c) Hoạt động tuần tra, giám sát của lực lượng bảo vệ;
+       d) Hoạt động của hệ thống giám sát hình ảnh và các phương tiện bảo vệ
+thực thể khác;
+      đ) Hoạt động ứng phó đối với sự cố mất an ninh hạt nhân.
+      3. Hệ thống chiếu sáng an ninh phải được bố trí tại các vị trí cần thiết của
+khu vực được bảo vệ, khu vực kiểm soát đặc biệt, khu vực trọng yếu, các điểm
+kiểm soát tiếp cận và các khu vực khác có liên quan đến bảo đảm an ninh hạt
+nhân, phù hợp với đặc điểm của từng khu vực và mục tiêu bảo vệ.
+       4. Hệ thống chiếu sáng an ninh phải được kiểm tra, bảo trì và duy trì trong
+tình trạng hoạt động hiệu quả nhằm bảo đảm đáp ứng yêu cầu bảo đảm an ninh
+hạt nhân; việc bảo đảm nguồn điện cho hệ thống chiếu sáng an ninh thực hiện
+                                        21
+
+theo quy định tại Điều 22 Thông tư này.
+        5. Trường hợp hệ thống chiếu sáng an ninh bị hư hỏng hoặc suy giảm hiệu
+quả, tổ chức phải áp dụng kịp thời một hoặc một số biện pháp bảo vệ bổ sung như
+bố trí nguồn chiếu sáng thay thế, tăng cường tuần tra, giám sát, kiểm soát tiếp cận,
+bố trí lực lượng bảo vệ hoặc các biện pháp bảo vệ khác phù hợp cho đến khi hoàn
+thành việc khắc phục.
+      Điều 18. Hệ thống phát hiện
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; tổ chức vận hành cơ
+sở hạt nhân phải thiết lập và duy trì hệ thống phát hiện phù hợp với mục tiêu bảo
+vệ, loại khu vực bảo vệ thực thể và yêu cầu bảo đảm an ninh hạt nhân.
+      2. Hệ thống phát hiện phải có khả năng phát hiện kịp thời các hành vi hoặc
+dấu hiệu của các hành vi sau đây:
+      a) Xâm nhập trái phép vào khu vực bảo vệ thực thể;
+       b) Tiếp cận trái phép đối với vật liệu hạt nhân, hệ thống, thiết bị hoặc mục
+tiêu bảo vệ;
+      c) Hành vi phá hoại hoặc các dấu hiệu cho thấy có sự chuẩn bị thực hiện
+hành vi phá hoại đối với vật liệu hạt nhân, hệ thống, thiết bị hoặc cơ sở hạt nhân;
+      d) Các hành vi khác có khả năng đe dọa an ninh của mục tiêu bảo vệ.
+      3. Hệ thống phát hiện bao gồm một hoặc nhiều thành phần sau đây:
+      a) Thiết bị phát hiện xâm nhập;
+      b) Hệ thống giám sát hình ảnh;
+      c) Thiết bị phát hiện mở cửa, phá rào hoặc vượt rào trái phép;
+      d) Thiết bị phát hiện sự can thiệp trái phép đối với vật liệu hạt nhân, hệ
+thống hoặc thiết bị;
+      đ) Các phương tiện phát hiện khác có chức năng tương đương.
+      4. Hệ thống phát hiện phải được thiết kế và bố trí phù hợp với đặc điểm của
+từng khu vực bảo vệ thực thể, mục tiêu bảo vệ và yêu cầu bảo đảm an ninh hạt
+nhân, nhằm bảo đảm khả năng phát hiện kịp thời hành vi xâm nhập, tiếp cận trái
+phép hoặc phá hoại.
+       5. Tín hiệu từ hệ thống phát hiện phải được truyền kịp thời đến trạm báo
+động trung tâm hoặc vị trí tiếp nhận báo động được chỉ định để phục vụ việc đánh
+giá, xác minh và xử lý theo quy trình quy định tại Điều 19 Thông tư này.
+      6. Việc thiết kế và bố trí hệ thống phát hiện phải bảo đảm hạn chế ở mức cao
+                                        22
+
+nhất các khoảng trống trong phạm vi giám sát, giảm thiểu báo động giả và hỗ trợ
+hiệu quả cho việc đánh giá báo động và ứng phó đối với sự cố mất an ninh hạt nhân.
+      Điều 19. Đánh giá và xử lý tín hiệu báo động
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; tổ chức vận hành cơ
+sở hạt nhân phải thiết lập và duy trì quy trình đánh giá, xử lý tín hiệu báo động
+phát sinh từ hệ thống phát hiện và các nguồn thông tin khác có liên quan đến an
+ninh hạt nhân.
+      2. Việc đánh giá tín hiệu báo động phải bảo đảm:
+      a) Tiếp nhận và xem xét kịp thời các tín hiệu báo động, thông tin liên quan
+đến sự kiện có khả năng ảnh hưởng đến an ninh hạt nhân;
+       b) Xác định nguyên nhân, vị trí, tính chất và diễn biến của sự kiện phát sinh
+tín hiệu báo động trên cơ sở thông tin, dữ liệu thu thập được;
+     c) Xác minh, phân biệt báo động thực tế, báo động giả và các sự kiện bất
+thường khác;
+       d) Đánh giá mức độ đe dọa đối với mục tiêu bảo vệ và xác định biện pháp
+xử lý phù hợp.
+       3. Tổ chức, cá nhân quy định tại khoản 1 Điều này phải phân công nhân sự
+có trách nhiệm thực hiện việc xem xét, xác minh, đánh giá và xử lý tín hiệu báo
+động; bảo đảm nhân sự được phân công có đủ năng lực và được hướng dẫn thực
+hiện theo quy trình đã ban hành.
+      4. Căn cứ kết quả đánh giá, tổ chức, cá nhân phải kịp thời báo cáo, thông
+báo cho người có thẩm quyền để quyết định biện pháp xử lý phù hợp; việc triển
+khai lực lượng bảo vệ, lực lượng ứng phó và áp dụng các biện pháp bảo vệ bổ
+sung phải được thực hiện theo kế hoạch bảo đảm an ninh hạt nhân và quy định
+của pháp luật có liên quan.
+       5. Quá trình đánh giá và xử lý tín hiệu báo động phải được ghi nhận đầy
+đủ, bao gồm thời điểm phát sinh tín hiệu báo động, thông tin về tín hiệu báo động,
+kết quả xác minh và đánh giá, quyết định xử lý và việc thực hiện các biện pháp
+xử lý. Hồ sơ ghi nhận phải được lưu giữ để phục vụ công tác kiểm tra, đánh giá
+hiệu quả của hệ thống bảo vệ thực thể và xác định trách nhiệm của tổ chức, cá
+nhân có liên quan.
+      Điều 20. Trạm báo động trung tâm và trạm báo động thứ cấp
+        1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân thuộc đối tượng phải
+thiết lập trạm báo động trung tâm theo quy định tại Mục 2 Chương này; tổ chức
+                                       23
+
+vận hành cơ sở hạt nhân phải thiết lập trạm báo động trung tâm để tiếp nhận, hiển
+thị, xử lý và quản lý các tín hiệu báo động phát sinh từ hệ thống bảo vệ thực thể.
+      2. Trạm báo động trung tâm phải có khả năng:
+      a) Tiếp nhận và hiển thị các tín hiệu báo động từ hệ thống phát hiện và các
+thành phần khác của hệ thống bảo vệ thực thể;
+      b) Cung cấp thông tin, dữ liệu và phương tiện cần thiết để phục vụ việc xác
+minh, đánh giá và phân loại tín hiệu báo động theo quy trình quy định tại Điều 19
+Thông tư này;
+      c) Theo dõi tình trạng hoạt động của các thành phần quan trọng của hệ
+thống bảo vệ thực thể;
+      d) Kích hoạt và điều phối hoạt động của lực lượng bảo vệ và lực lượng ứng
+phó khi xảy ra sự cố mất an ninh hạt nhân.
+       3. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân Nhóm I phải thiết
+lập trạm báo động thứ cấp độc lập với trạm báo động trung tâm nhằm duy trì các
+chức năng tiếp nhận, xử lý báo động và điều phối lực lượng ứng phó khi trạm báo
+động trung tâm không thể hoạt động hoặc bị suy giảm khả năng hoạt động. Nhà
+máy điện hạt nhân, lò phản ứng hạt nhân nghiên cứu phải có trạm báo động thứ
+cấp hoạt động độc lập theo quy định tại điểm e khoản 3 Điều 11 Nghị định số
+316/2025/NĐ-CP.
+       4. Trạm báo động trung tâm và trạm báo động thứ cấp phải được bố trí,
+thiết kế, xây dựng và bảo vệ phù hợp với mối đe dọa về an ninh, kết quả đánh giá
+nguy cơ xâm nhập trái phép, phá hoại, tấn công khủng bố và các yêu cầu thiết kế
+được áp dụng, bảo đảm:
+      a) Hạn chế nguy cơ hai trạm cùng bị vô hiệu hóa bởi một mối đe dọa về an
+ninh hoặc sự kiện, bao gồm tấn công có vũ trang, cháy, nổ hoặc thiên tai;
+      b) Duy trì khả năng tiếp nhận, xử lý báo động, chỉ huy và điều phối lực
+lượng ứng phó khi cơ sở bị đe dọa hoặc tấn công;
+       c) Trạm báo động trung tâm được thiết kế, xây dựng và bảo vệ phù hợp để
+chống chịu các hành vi tấn công trực tiếp bằng vũ khí bộ binh, tấn công của các
+thiết bị bay không người lái, phương tiện bay siêu nhẹ, căn cứ vào mối đe dọa về
+an ninh, kết quả đánh giá nguy cơ xâm nhập trái phép, phá hoại, tấn công khủng
+bố và các yêu cầu thiết kế được áp dụng.
+      5. Trạm báo động trung tâm và trạm báo động thứ cấp phải được trang bị
+phương tiện thông tin liên lạc cần thiết để duy trì liên lạc với lực lượng bảo vệ,
+lực lượng ứng phó và các bộ phận, cơ quan có liên quan theo kế hoạch bảo đảm
+                                        24
+
+an ninh hạt nhân quy định tại Điều 26 Thông tư này.
+       6. Trạm báo động trung tâm và trạm báo động thứ cấp phải được bảo đảm
+nguồn điện chính và nguồn điện dự phòng phù hợp nhằm duy trì các chức năng
+theo thiết kế khi xảy ra sự cố mất an ninh hạt nhân.
+      7. Việc tiếp cận và vận hành các hệ thống tại trạm báo động trung tâm và
+trạm báo động thứ cấp phải được kiểm soát chặt chẽ; người được phân công nhiệm
+vụ và được cấp quyền phù hợp mới được phép tiếp cận, vận hành. Trạm báo động
+trung tâm phải có nhân sự trực liên tục để bảo đảm việc tiếp nhận, theo dõi tín
+hiệu báo động, cung cấp thông tin, dữ liệu phục vụ đánh giá báo động và duy trì
+khả năng điều phối hoạt động ứng phó theo kế hoạch bảo đảm an ninh hạt nhân.
+       8. Thông tin, dữ liệu và tín hiệu báo động được tiếp nhận, xử lý tại trạm
+báo động trung tâm và trạm báo động thứ cấp phải được bảo vệ nhằm ngăn ngừa
+việc truy cập, tiết lộ, can thiệp hoặc sử dụng trái phép.
+       9. Trạm báo động trung tâm và trạm báo động thứ cấp phải được kiểm tra,
+thử nghiệm và bảo dưỡng định kỳ phù hợp với yêu cầu kỹ thuật, hướng dẫn của
+nhà sản xuất và đặc tính của hệ thống nhằm bảo đảm duy trì khả năng hoạt động
+theo thiết kế.
+      10. Khi trạm báo động trung tâm hoặc trạm báo động thứ cấp không thể
+hoạt động hoặc hoạt động không đúng chức năng, tổ chức, cá nhân có trách nhiệm
+quản lý, vận hành phải kịp thời áp dụng các biện pháp thay thế hoặc bổ sung phù
+hợp nhằm duy trì khả năng tiếp nhận, đánh giá báo động và chỉ huy, điều phối lực
+lượng ứng phó.
+         Điều 21. Hệ thống thông tin liên lạc
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; tổ chức vận hành cơ
+sở hạt nhân phải thiết lập và duy trì hệ thống thông tin liên lạc phục vụ hoạt động
+bảo đảm an ninh hạt nhân.
+       2. Hệ thống thông tin liên lạc phải bảo đảm khả năng trao đổi thông tin kịp
+thời, chính xác và liên tục giữa:
+      a) Trạm báo động trung tâm, trạm báo động thứ cấp và các thành phần khác
+của hệ thống bảo vệ thực thể;
+         b) Lực lượng bảo vệ, lực lượng ứng phó và các bộ phận có liên quan trong
+cơ sở;
+      c) Cơ sở với các cơ quan, tổ chức và lực lượng bên ngoài có trách nhiệm
+tham gia ứng phó đối với sự cố mất an ninh hạt nhân.
+                                        25
+
+      3. Hệ thống thông tin liên lạc phải hỗ trợ:
+      a) Tiếp nhận, truyền tải thông tin liên quan đến tín hiệu báo động, kết quả
+đánh giá báo động và sự cố mất an ninh hạt nhân;
+      b) Điều phối hoạt động của lực lượng bảo vệ và lực lượng ứng phó;
+      c) Duy trì khả năng chỉ huy, điều hành trong quá trình xử lý sự cố mất an
+ninh hạt nhân.
+      4. Hệ thống thông tin liên lạc phải được thiết kế và bố trí phù hợp với quy
+mô, đặc điểm của cơ sở và yêu cầu bảo đảm an ninh hạt nhân nhằm giảm thiểu
+nguy cơ gián đoạn hoặc mất khả năng liên lạc khi xảy ra sự cố.
+      5. Tổ chức, cá nhân quy định tại khoản 1 Điều này phải áp dụng các biện
+pháp phù hợp nhằm bảo vệ tính bí mật, toàn vẹn và khả dụng của thông tin được
+truyền tải thông qua hệ thống thông tin liên lạc phục vụ bảo đảm an ninh hạt nhân;
+ngăn ngừa việc truy cập, tiết lộ, can thiệp hoặc sử dụng trái phép thông tin.
+      6. Hệ thống thông tin liên lạc phải được tích hợp phù hợp với hệ thống bảo
+vệ thực thể để hỗ trợ việc phát hiện, đánh giá báo động, chỉ huy và triển khai các
+hoạt động ứng phó đối với sự cố mất an ninh hạt nhân.
+       7. Tổ chức, cá nhân quy định tại khoản 1 Điều này phải xây dựng và duy
+trì phương án dự phòng nhằm bảo đảm khả năng thông tin liên lạc phục vụ công
+tác bảo đảm an ninh hạt nhân khi hệ thống thông tin liên lạc chính bị gián đoạn
+hoặc mất khả năng hoạt động. Phương án dự phòng phải xác định phương tiện,
+phương thức liên lạc thay thế và trách nhiệm của tổ chức, cá nhân có liên quan;
+được kiểm tra định kỳ, rà soát và cập nhật phù hợp với yêu cầu bảo đảm an ninh
+hạt nhân của cơ sở.
+      Điều 22. Nguồn điện cho hệ thống bảo vệ thực thể
+      1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; tổ chức vận hành cơ sở
+hạt nhân phải bảo đảm nguồn điện cho hệ thống bảo vệ thực thể nhằm duy trì liên
+tục các chức năng bảo đảm an ninh hạt nhân.
+      2. Nguồn điện phải bảo đảm duy trì hoạt động của các thành phần quan
+trọng của hệ thống bảo vệ thực thể, bao gồm:
+      a) Hệ thống phát hiện;
+      b) Hệ thống đánh giá báo động;
+      c) Trạm báo động trung tâm và trạm báo động thứ cấp;
+      d) Hệ thống thông tin liên lạc phục vụ bảo đảm an ninh hạt nhân;
+                                        26
+
+      đ) Hệ thống chiếu sáng an ninh;
+      e) Các thành phần khác của hệ thống bảo vệ thực thể có vai trò quan trọng
+đối với việc bảo đảm an ninh hạt nhân.
+      3. Hệ thống bảo vệ thực thể phải được trang bị nguồn điện dự phòng phù
+hợp nhằm duy trì hoạt động khi nguồn điện chính bị gián đoạn hoặc mất khả năng
+cung cấp điện. Việc chuyển đổi từ nguồn điện chính sang nguồn điện dự phòng
+phải được thực hiện kịp thời, phù hợp với thiết kế và bảo đảm duy trì các chức
+năng bảo đảm an ninh hạt nhân quan trọng.
+       4. Việc thiết kế, bố trí và vận hành nguồn điện chính, nguồn điện dự phòng
+và hệ thống phân phối điện phải bảo đảm hạn chế nguy cơ một sự cố đơn lẻ hoặc
+một hành vi phá hoại làm mất đồng thời khả năng cung cấp điện cho hệ thống bảo
+vệ thực thể. Nguồn điện dự phòng phải được kiểm tra, chạy thử định kỳ để xác
+nhận khả năng hoạt động và đáp ứng yêu cầu cấp điện cho các hệ thống, thiết bị
+bảo đảm an ninh hạt nhân có liên quan. Kết quả kiểm tra, chạy thử phải được ghi
+chép, lưu giữ theo quy định và phục vụ công tác kiểm tra, đánh giá khi cần thiết.
+       5. Tổ chức, cá nhân quy định tại khoản 1 Điều này phải thiết lập các biện
+pháp giám sát nhằm phát hiện kịp thời tình trạng mất điện, suy giảm chất lượng
+nguồn điện hoặc các sự cố có thể ảnh hưởng đến hoạt động của hệ thống bảo vệ
+thực thể.
+      6. Trường hợp nguồn điện của hệ thống bảo vệ thực thể bị gián đoạn hoặc
+suy giảm khả năng hoạt động, tổ chức, cá nhân quy định tại khoản 1 Điều này
+phải áp dụng kịp thời các biện pháp bảo vệ bổ sung phù hợp để duy trì hiệu quả
+bảo đảm an ninh hạt nhân cho đến khi khôi phục đầy đủ khả năng hoạt động của
+hệ thống.
+      Điều 23. Lực lượng bảo vệ
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân, vận hành cơ sở hạt
+nhân phải bố trí lực lượng bảo vệ phù hợp với mục tiêu bảo vệ, hậu quả phóng xạ
+có thể xảy ra và yêu cầu bảo đảm an ninh hạt nhân; bảo đảm số lượng, cơ cấu và
+thời gian bố trí lực lượng đáp ứng yêu cầu thực hiện nhiệm vụ bảo vệ liên tục.
+      2. Lực lượng bảo vệ có trách nhiệm:
+      a) Thực hiện kiểm soát tiếp cận đối với các khu vực bảo vệ thực thể;
+      b) Thực hiện tuần tra, giám sát các khu vực bảo vệ thực thể;
+      c) Tiếp nhận, xác minh ban đầu các tín hiệu báo động và thông tin liên quan
+đến an ninh hạt nhân;
+                                       27
+
+      d) Phát hiện, ngăn chặn và xử lý ban đầu đối với các hành vi xâm nhập trái
+phép hoặc các hành vi khác có nguy cơ dẫn đến mất an ninh hạt nhân;
+      đ) Báo cáo và chuyển giao thông tin cho lực lượng ứng phó hoặc cơ quan
+có thẩm quyền khi cần thiết.
+      3. Lực lượng bảo vệ phải được bố trí phù hợp với nhiệm vụ được giao và
+đáp ứng yêu cầu về độ tin cậy theo quy định của pháp luật, bao gồm các yêu cầu
+về đánh giá độ tin cậy của nhân viên làm việc tại các vị trí có liên quan đến an
+ninh hạt nhân theo quy định tại điểm c khoản 1 Điều 11 Nghị định số
+332/2025/NĐ-CP.
+       4. Lực lượng bảo vệ phải được đào tạo, bồi dưỡng phù hợp với nhiệm vụ
+được giao; được huấn luyện, tập huấn ban đầu, định kỳ ít nhất 01 lần trong 01
+năm và khi có thay đổi có ảnh hưởng đến việc thực hiện nhiệm vụ bảo đảm an
+ninh hạt nhân. Nội dung đào tạo, bồi dưỡng, huấn luyện phải phù hợp với chức
+trách, nhiệm vụ được phân công, bao gồm kiến thức, kỹ năng về:
+      a) Các quy định về bảo đảm an ninh hạt nhân và nhiệm vụ bảo vệ;
+      b) Kiểm soát tiếp cận, tuần tra, giám sát và xử lý tín hiệu báo động;
+      c) Phát hiện, ngăn chặn và xử lý ban đầu đối với các hành vi có nguy cơ
+dẫn đến mất an ninh hạt nhân;
+      d) Sử dụng các phương tiện, thiết bị được trang bị phục vụ nhiệm vụ bảo vệ;
+      đ) Thực hiện thông tin liên lạc, báo cáo và phối hợp với lực lượng ứng phó
+và cơ quan có thẩm quyền;
+      e) Các nội dung khác phù hợp với nhiệm vụ được giao và yêu cầu bảo đảm
+an ninh hạt nhân.
+       5. Lực lượng bảo vệ phải tham gia luyện tập, diễn tập phù hợp với nhiệm
+vụ được giao và các tình huống mất an ninh hạt nhân có thể xảy ra. Kết quả luyện
+tập, diễn tập phải được đánh giá, ghi nhận và sử dụng làm cơ sở để rà soát, điều
+chỉnh nội dung huấn luyện, phương án phối hợp và các biện pháp bảo đảm an ninh
+hạt nhân.
+      6. Tổ chức, cá nhân quy định tại khoản 1 Điều này có trách nhiệm:
+      a) Bảo đảm lực lượng bảo vệ được trang bị phương tiện, thiết bị và các điều
+kiện cần thiết phù hợp với nhiệm vụ được giao, mục tiêu bảo vệ, đặc điểm của cơ
+sở và yêu cầu bảo đảm an ninh hạt nhân;
+      b) Quy định rõ trách nhiệm, quyền hạn, việc tổ chức và phân công trực, cơ
+chế phối hợp của lực lượng bảo vệ trong hệ thống bảo vệ thực thể;
+                                        28
+
+      c) Thiết lập cơ chế chỉ huy, điều hành và thông tin liên lạc trong nội bộ lực
+lượng bảo vệ, bảo đảm việc tiếp nhận, truyền đạt mệnh lệnh và phối hợp thực hiện
+nhiệm vụ kịp thời khi xảy ra sự cố mất an ninh hạt nhân.
+      7. Lực lượng bảo vệ phải duy trì khả năng thực hiện nhiệm vụ liên tục trong
+toàn bộ thời gian cơ sở hoạt động hoặc lưu giữ vật liệu hạt nhân.
+      Điều 24. Lực lượng ứng phó
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân, tổ chức vận hành cơ
+sở hạt nhân có trách nhiệm:
+       a) Bố trí lực lượng ứng phó bảo đảm khả năng sẵn sàng và triển khai kịp
+thời các biện pháp ngăn chặn hành vi chiếm đoạt hoặc phá hoại vật liệu hạt nhân,
+cơ sở hạt nhân; bố trí nhân sự tham gia lực lượng ứng phó phù hợp với nhiệm vụ
+được giao và đáp ứng yêu cầu về độ tin cậy theo quy định của pháp luật, bao gồm
+các yêu cầu về đánh giá độ tin cậy của nhân viên làm việc tại các vị trí có liên
+quan đến an ninh hạt nhân theo quy định tại điểm c khoản 1 Điều 11 Nghị định số
+332/2025/NĐ-CP;
+      b) Bảo đảm lực lượng ứng phó được đào tạo, bồi dưỡng, huấn luyện và tập
+huấn phù hợp với nhiệm vụ ứng phó được giao, có khả năng thực hiện các biện
+pháp ứng phó theo kế hoạch bảo đảm an ninh hạt nhân. Nội dung đào tạo, bồi
+dưỡng, huấn luyện bao gồm: các quy định về bảo đảm an ninh hạt nhân và nhiệm
+vụ ứng phó; các tình huống mất an ninh hạt nhân có thể xảy ra và biện pháp ứng
+phó tương ứng; kỹ năng ngăn chặn, cô lập và kiểm soát tình huống mất an ninh hạt
+nhân; sử dụng phương tiện, thiết bị được trang bị; thông tin liên lạc, chỉ huy, điều
+phối và phối hợp với lực lượng bảo vệ, cơ quan công an, quân đội và lực lượng ứng
+phó bên ngoài; các nội dung khác phù hợp với nhiệm vụ ứng phó được giao;
+      c) Bảo đảm lực lượng ứng phó được trang bị phương tiện, thiết bị và các
+điều kiện cần thiết phù hợp với nhiệm vụ ứng phó được giao, mục tiêu bảo vệ, đặc
+điểm của cơ sở và yêu cầu bảo đảm an ninh hạt nhân;
+      d) Tổ chức luyện tập, diễn tập nhằm kiểm tra khả năng ứng phó với các tình
+huống mất an ninh hạt nhân và sự phối hợp giữa lực lượng ứng phó với lực lượng
+bảo vệ và các lực lượng, cơ quan có liên quan. Kết quả luyện tập, diễn tập phải
+được đánh giá, ghi nhận và sử dụng làm cơ sở để rà soát, điều chỉnh phương án
+ứng phó, nội dung huấn luyện và cơ chế phối hợp;
+      đ) Xây dựng cơ chế, quy trình phối hợp với cơ quan công an, quân đội và
+lực lượng ứng phó bên ngoài trong trường hợp xảy ra sự cố mất an ninh hạt nhân.
+Đối với nhà máy điện hạt nhân, lò phản ứng hạt nhân nghiên cứu, việc thỏa thuận
+                                        29
+
+hỗ trợ, thiết lập cơ chế thông tin liên lạc và tổ chức diễn tập chung với lực lượng
+ứng phó bên ngoài được thực hiện theo quy định tại điểm h khoản 3 Điều 11 Nghị
+định số 316/2025/NĐ-CP.
+      2. Lực lượng ứng phó có trách nhiệm:
+      a) Tham gia luyện tập, diễn tập theo quy định tại điểm d khoản 1 Điều này;
+      b) Tiếp nhận thông tin về sự cố mất an ninh hạt nhân, bao gồm kết quả đánh
+giá báo động và thông tin liên quan từ lực lượng bảo vệ, trạm báo động trung tâm
+hoặc bộ phận có trách nhiệm;
+      c) Triển khai các biện pháp ứng phó đối với hành vi xâm nhập trái phép,
+chiếm đoạt hoặc phá hoại vật liệu hạt nhân, cơ sở hạt nhân;
+      d) Ngăn chặn, cô lập và kiểm soát tình huống mất an ninh hạt nhân;
+      đ) Phối hợp với lực lượng bảo vệ, cơ quan công an, quân đội và các cơ quan
+có thẩm quyền trong quá trình xử lý sự cố;
+      e) Tham gia khắc phục hậu quả và khôi phục tình trạng bảo đảm an ninh
+sau sự cố.
+       3. Trách nhiệm, thẩm quyền và hoạt động của lực lượng ứng phó bên ngoài
+cơ sở được thực hiện theo quy định của pháp luật có liên quan. Tổ chức, cá nhân
+quy định tại khoản 1 Điều này có trách nhiệm phối hợp, cung cấp thông tin cần
+thiết và tạo điều kiện để lực lượng ứng phó bên ngoài thực hiện nhiệm vụ theo cơ
+chế phối hợp đã được thiết lập và quy định của pháp luật. Cơ chế phối hợp với cơ
+quan công an, quân đội phải bảo đảm phù hợp với phương án bảo vệ cơ sở của
+các cơ quan này.
+      Điều 25. Duy trì hiệu quả hệ thống bảo vệ thực thể
+      1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; tổ chức vận hành cơ
+sở hạt nhân phải duy trì hiệu quả hoạt động của hệ thống bảo vệ thực thể trong
+toàn bộ thời gian sử dụng, lưu giữ vật liệu hạt nhân hoặc vận hành cơ sở hạt nhân.
+      2. Tổ chức phải xây dựng và thực hiện quy định nội bộ về quản lý, sử dụng,
+kiểm tra, thử nghiệm, bảo trì, bảo dưỡng, sửa chữa, thay thế và kiểm soát thay đổi
+đối với các phương tiện, thiết bị và thành phần thuộc hệ thống bảo vệ thực thể,
+bảo đảm các thay đổi không làm suy giảm hiệu quả hoạt động của hệ thống bảo
+vệ thực thể.
+      3. Việc lựa chọn, trang bị, quản lý và sử dụng các phương tiện, thiết bị và
+thành phần thuộc hệ thống bảo vệ thực thể phải căn cứ vào mục tiêu bảo vệ, loại
+khu vực bảo vệ thực thể, kết quả đánh giá mối đe dọa về an ninh và nguy cơ xâm
+                                        30
+
+nhập trái phép, phá hoại, tấn công khủng bố, hậu quả phóng xạ có thể xảy ra, yêu
+cầu bảo đảm an ninh hạt nhân và đặc điểm của cơ sở.
+       4. Hệ thống bảo vệ thực thể phải được kiểm tra, thử nghiệm, bảo trì và bảo
+dưỡng định kỳ với tần suất phù hợp với yêu cầu kỹ thuật, hướng dẫn của nhà sản
+xuất và đặc điểm của hệ thống nhằm bảo đảm các chức năng phát hiện, đánh giá,
+trì hoãn, thông tin liên lạc và ứng phó hoạt động theo thiết kế. Việc kiểm tra, thử
+nghiệm phải được thực hiện sau khi lắp đặt mới, sửa chữa, thay thế hoặc thay đổi
+có ảnh hưởng đến chức năng của hệ thống bảo vệ thực thể trước khi đưa hệ thống
+hoặc thành phần liên quan trở lại hoạt động chính thức.
+      5. Tổ chức, cá nhân quy định tại khoản 1 Điều này phải đánh giá hiệu quả
+hoạt động của hệ thống bảo vệ thực thể định kỳ ít nhất 01 lần trong 01 năm và khi
+có thay đổi có ảnh hưởng đến an ninh hạt nhân, trên cơ sở:
+      a) Mục tiêu bảo vệ;
+     b) Mối đe dọa về an ninh và nguy cơ xâm nhập trái phép, phá hoại, tấn công
+khủng bố;
+      c) Hậu quả phóng xạ có thể xảy ra;
+      d) Kết quả vận hành, kiểm tra, thử nghiệm và diễn tập;
+      đ) Khả năng thực hiện và sự phối hợp giữa các chức năng của hệ thống bảo
+vệ thực thể.
+      6. Khi phát hiện thành phần của hệ thống bảo vệ thực thể bị hư hỏng, suy giảm
+hiệu quả hoặc không đáp ứng yêu cầu bảo đảm an ninh hạt nhân, tổ chức phải:
+      a) Thực hiện các biện pháp khắc phục cần thiết;
+      b) Áp dụng biện pháp bảo vệ bổ sung phù hợp để duy trì mức độ bảo vệ
+tương đương cho đến khi hoàn thành việc khắc phục.
+        7. Tổ chức phải lưu giữ hồ sơ về hoạt động kiểm tra, thử nghiệm, bảo trì,
+bảo dưỡng, đánh giá hiệu quả và các biện pháp khắc phục liên quan đến hệ thống
+bảo vệ thực thể theo quy định của pháp luật; thực hiện các biện pháp bảo vệ hồ
+sơ, tài liệu và thông tin có liên quan nhằm ngăn ngừa việc truy cập, khai thác, tiết
+lộ hoặc sử dụng trái phép.
+       8. Việc duy trì hiệu quả hệ thống bảo vệ thực thể phải được thực hiện theo
+phương pháp tiếp cận theo cấp độ, phù hợp với mục tiêu bảo vệ, hậu quả phóng
+xạ có thể xảy ra và yêu cầu bảo đảm an ninh hạt nhân.
+      9. Tổ chức, cá nhân quy định tại khoản 1 Điều này phải thực hiện các quy
+định của pháp luật về an ninh mạng và hướng dẫn tại Tiêu chuẩn quốc gia về An
+                                       31
+
+ninh mạng - Hệ thống thông tin - Yêu cầu cơ bản đối với các hệ thống máy tính,
+mạng thông tin và hệ thống số phục vụ bảo đảm an ninh hạt nhân hoặc có khả năng
+ảnh hưởng đến an toàn, an ninh hạt nhân; đồng thời thực hiện các biện pháp sau
+đây phù hợp với chức năng, mức độ quan trọng và nguy cơ đối với từng hệ thống:
+      a) Phân loại hệ thống thông tin theo cấp độ, mức độ quan trọng; xác định
+các hệ thống thông tin quan trọng có khả năng ảnh hưởng đến an toàn, an ninh hạt
+nhân và áp dụng biện pháp bảo vệ phù hợp;
+     b) Kiểm soát truy cập, phân vùng và cách ly mạng phù hợp với chức năng,
+mức độ quan trọng của hệ thống thông tin và yêu cầu bảo đảm an ninh hạt nhân;
+       c) Thiết lập và duy trì biện pháp giám sát, phát hiện sự cố an ninh mạng
+phù hợp với mức độ quan trọng và đặc điểm của hệ thống; kịp thời phát hiện, đánh
+giá và ứng phó với các cuộc tấn công mạng, khắc phục các điểm yếu, lỗ hổng và
+nguy cơ mất an ninh mạng;
+      d) Đào tạo định kỳ cho nhân sự về an ninh mạng, nâng cao nhận thức về
+nguy cơ tấn công mạng từ yếu tố con người và nguy cơ nội gián;
+       đ) Áp dụng các biện pháp kiểm soát an ninh đối với phần cứng, phần mềm
+và dịch vụ trong chuỗi cung ứng, bao gồm việc lựa chọn nhà cung cấp, tiếp nhận,
+cài đặt, cập nhật, bảo trì và thay thế; phòng ngừa, phát hiện và xử lý nguy cơ từ
+thiết bị, phần mềm hoặc dịch vụ bị xâm phạm;
+      e) Tích hợp các biện pháp an ninh mạng với hệ thống bảo vệ thực thể nhằm
+phát hiện, ngăn chặn và ứng phó với các cuộc tấn công kết hợp;
+       g) Định kỳ ít nhất 01 lần trong 01 năm và khi có thay đổi ảnh hưởng đến an
+ninh hạt nhân, tổ chức kiểm tra, đánh giá an ninh mạng, quản lý rủi ro an ninh
+mạng, thử nghiệm xâm nhập theo quy định phù hợp với đặc điểm, mức độ quan
+trọng của hệ thống và bảo đảm không ảnh hưởng đến các chức năng an toàn, an
+ninh hạt nhân. Kết quả kiểm tra, đánh giá, thử nghiệm là cơ sở đánh giá hiệu quả
+các biện pháp an ninh mạng, làm cơ sở để cải tiến các biện pháp bảo vệ, duy trì
+tính bảo mật, tính toàn vẹn và tính sẵn sàng của hệ thống.
+      Điều 26. Kế hoạch bảo đảm an ninh hạt nhân
+      1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân; chủ đầu tư, tổ chức
+vận hành cơ sở hạt nhân có trách nhiệm xây dựng và tổ chức thực hiện kế hoạch
+bảo đảm an ninh hạt nhân theo trách nhiệm quy định tại Thông tư này.
+      2. Nội dung kế hoạch bảo đảm an ninh hạt nhân được lập theo hướng dẫn
+tại Mẫu số 01/PLI Phụ lục I kèm theo Thông tư này.
+                                        32
+
+       3. Trong quá trình xây dựng, cập nhật kế hoạch bảo đảm an ninh hạt nhân,
+tổ chức, cá nhân quy định tại khoản 1 Điều này có trách nhiệm phối hợp với cơ
+quan công an có thẩm quyền, Ủy ban nhân dân các cấp nơi đặt cơ sở để thống
+nhất phương án phối hợp ứng phó, cơ chế thông tin liên lạc, chỉ huy, điều phối và
+diễn tập chung. Trường hợp địa điểm cơ sở thuộc trường hợp quy định tại khoản
+2 Điều 6 Thông tư này hoặc kế hoạch có nội dung huy động lực lượng quân đội,
+tổ chức, cá nhân phải phối hợp với cơ quan quân đội có thẩm quyền. Kết quả phối
+hợp phải được thể hiện trong kế hoạch.
+      4. Tổ chức, cá nhân quy định tại khoản 1 Điều này phải rà soát, cập nhật kế
+hoạch bảo đảm an ninh hạt nhân khi có thay đổi ảnh hưởng đến mục tiêu bảo vệ,
+hiệu quả của hệ thống bảo vệ thực thể hoặc việc thực hiện các biện pháp bảo đảm
+an ninh hạt nhân.
+      Điều 27. Thông báo, báo cáo và xử lý sự cố mất an ninh hạt nhân
+      1. Khi phát hiện sự cố hoặc nguy cơ xảy ra sự cố mất an ninh hạt nhân, tổ
+chức, cá nhân phải thực hiện ngay các biện pháp cần thiết nhằm:
+      a) Xác minh và đánh giá tình huống;
+      b) Bảo vệ con người, vật liệu hạt nhân, cơ sở hạt nhân và các mục tiêu bảo vệ;
+      c) Ngăn chặn, hạn chế hậu quả và nguy cơ tiếp tục xảy ra mất an ninh hạt nhân;
+      d) Triển khai các biện pháp ứng phó theo kế hoạch bảo đảm an ninh hạt
+nhân đã được thiết lập.
+       2. Tổ chức, cá nhân có trách nhiệm thông báo ngay cho một trong các cơ
+quan: Ủy ban nhân dân cấp xã nơi gần nhất, cơ quan chuyên môn giúp Ủy ban
+nhân dân cấp tỉnh quản lý nhà nước trong lĩnh vực năng lượng nguyên tử, Cục An
+toàn bức xạ và hạt nhân, cơ quan công an, cơ quan quản lý nhà nước về phòng,
+chống phổ biến vũ khí hủy diệt hàng loạt khi xảy ra hoặc có nguy cơ xảy ra sự cố
+mất an ninh hạt nhân. Trường hợp khẩn cấp, tổ chức, cá nhân phải thông báo sự
+cố qua Tổng đài 112 để được tiếp nhận, xử lý thông tin theo quy định của pháp
+luật, đồng thời thông báo cho cơ quan có thẩm quyền theo quy định tại khoản này.
+      3. Tổ chức, cá nhân phải bảo vệ hiện trường; lưu giữ, bảo vệ hồ sơ, dữ liệu
+và các thông tin liên quan phục vụ công tác đánh giá, điều tra và xử lý theo quy
+định của pháp luật. Việc bảo vệ hiện trường không được cản trở hoạt động cứu
+người và ứng phó sự cố.
+      4. Sau khi sự cố được kiểm soát, tổ chức, cá nhân phải:
+      a) Đánh giá nguyên nhân và hậu quả của sự cố;
+                                       33
+
+      b) Thực hiện các biện pháp khắc phục và phòng ngừa tái diễn;
+      c) Rà soát, cập nhật các biện pháp bảo đảm an ninh hạt nhân khi cần thiết.
+      5. Tổ chức, cá nhân phải thực hiện chế độ báo cáo, cập nhật và bổ sung
+thông tin về sự cố mất an ninh hạt nhân theo quy định của pháp luật về năng lượng
+nguyên tử và pháp luật có liên quan. Báo cáo sự cố phải có các nội dung sau đây:
+      a) Thời gian, địa điểm và diễn biến sự cố;
+      b) Nguyên nhân ban đầu hoặc nhận định sơ bộ về nguyên nhân sự cố;
+      c) Các biện pháp đã thực hiện để kiểm soát, xử lý sự cố và hạn chế hậu quả;
+      d) Thiệt hại về người, tài sản và các ảnh hưởng khác (nếu có);
+       đ) Kiến nghị, đề xuất biện pháp khắc phục và phòng ngừa sự cố tương tự
+tái diễn.
+                                     Mục 2
+      TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN KHI SỬ DỤNG
+              VÀ LƯU GIỮ VẬT LIỆU HẠT NHÂN
+      Điều 28. Trách nhiệm của tổ chức, cá nhân khi sử dụng và lưu giữ vật
+liệu hạt nhân Nhóm I
+      Tổ chức, cá nhân sử dụng và lưu giữ vật liệu hạt nhân Nhóm I phải thực
+hiện các quy định tại mục 1 Phần II Phụ lục IV kèm theo Nghị định số
+332/2025/NĐ-CP; các khoản 1, 2, 3, 4 Điều 12 và từ Điều 13 đến Điều 27 Thông
+tư này.
+      Điều 29. Trách nhiệm của tổ chức, cá nhân khi sử dụng và lưu giữ vật
+liệu hạt nhân Nhóm II
+       Tổ chức, cá nhân sử dụng và lưu giữ vật liệu hạt nhân Nhóm II phải thực
+hiện các yêu cầu quy định tại mục 2 Phần II Phụ lục IV kèm theo Nghị định số
+332/2025/NĐ-CP; các khoản 1, 2, 3, 4 Điều 12; từ Điều 13 đến Điều 19; các khoản
+1, 2, 5, 6, 7, 8, 9 và 10 Điều 20; từ Điều 21 đến Điều 27 Thông tư này.
+      Điều 30. Trách nhiệm của tổ chức, cá nhân khi sử dụng và lưu giữ vật
+liệu hạt nhân Nhóm III
+      1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân Nhóm III phải thực
+hiện các yêu cầu quy định tại mục 3 Phần II Phụ lục IV kèm theo Nghị định số
+332/2025/NĐ-CP; các khoản 1, 2, 3, 4 Điều 12; Điều 23, Điều 25, Điều 26 và
+Điều 27 Thông tư này.
+      2. Việc áp dụng Điều 25 Thông tư này phải phù hợp với các biện pháp bảo
+                                        34
+
+vệ thực thể đối với vật liệu hạt nhân Nhóm III. Các yêu cầu về duy trì, kiểm tra,
+thử nghiệm, bảo trì, bảo dưỡng và bảo vệ an ninh mạng được áp dụng tương ứng
+với các thiết bị, hệ thống được sử dụng để bảo đảm an ninh vật liệu hạt nhân.
+                                   Chương IV
+
+        BẢO ĐẢM AN NINH HẠT NHÂN TRONG VẬN CHUYỂN
+              VẬT LIỆU HẠT NHÂN, THIẾT BỊ HẠT NHÂN
+                                      Mục 1
+                              YÊU CẦU CHUNG
+
+      Điều 31. Trách nhiệm bảo đảm an ninh hạt nhân trong vận chuyển
+      1. Tổ chức, cá nhân tham gia vận chuyển vật liệu hạt nhân có trách nhiệm
+thực hiện các yêu cầu bảo đảm an ninh hạt nhân tương ứng với nhóm vật liệu hạt
+nhân theo quy định tại Điều 15 và Phụ lục IV kèm theo Nghị định số
+332/2025/NĐ-CP. Việc phối hợp bảo đảm an ninh trong vận chuyển thiết bị hạt
+nhân thực hiện theo khoản 1 Điều 33 Thông tư này.
+       2. Việc lập kế hoạch, tổ chức thực hiện, kiểm soát tiếp cận, bảo vệ, theo dõi
+hành trình, chuyển giao trách nhiệm, ứng phó sự cố và báo cáo sự cố mất an ninh hạt
+nhân trong vận chuyển vật liệu hạt nhân được thực hiện theo quy định tại Chương này.
+      Điều 32. Kế hoạch bảo đảm an ninh hạt nhân trong vận chuyển
+      1. Tổ chức, cá nhân gửi, vận chuyển và nhận vật liệu hạt nhân có trách
+nhiệm phối hợp xây dựng và tổ chức thực hiện kế hoạch bảo đảm an ninh hạt nhân
+trong vận chuyển vật liệu hạt nhân theo trách nhiệm được giao.
+      2. Nội dung kế hoạch bảo đảm an ninh hạt nhân trong vận chuyển vật liệu
+hạt nhân được lập theo hướng dẫn tại Mẫu số 02/PLI Phụ lục I kèm theo Thông
+tư này, bao gồm:
+       a) Thông tin về vật liệu hạt nhân được vận chuyển, phương thức vận chuyển
+và các thông tin cần thiết khác liên quan đến việc bảo đảm an ninh hạt nhân trong
+quá trình vận chuyển;
+      b) Mục tiêu bảo vệ và các nguy cơ, hành vi có thể dẫn đến mất an ninh hạt
+nhân trong quá trình vận chuyển;
+      c) Các biện pháp bảo đảm an ninh hạt nhân trong quá trình vận chuyển gồm
+việc bố trí lực lượng bảo vệ, phương tiện, thiết bị bảo đảm an ninh và các biện
+pháp cần thiết khác phù hợp với loại, nhóm vật liệu hạt nhân, phương thức vận
+chuyển và yêu cầu bảo đảm an ninh hạt nhân;
+                                         35
+
+      d) Cơ chế chỉ huy, điều hành, thông tin liên lạc và phối hợp giữa tổ chức,
+cá nhân được cấp giấy phép vận chuyển, lực lượng bảo vệ, lực lượng ứng phó và
+các cơ quan, lực lượng có liên quan;
+       đ) Các biện pháp xử lý ban đầu và cơ chế phối hợp trong việc tổ chức bảo
+đảm an ninh, ứng phó với các tình huống mất an ninh hạt nhân có thể xảy ra trong
+quá trình vận chuyển.
+      3. Trước khi thực hiện từng chuyến vận chuyển vật liệu hạt nhân, tổ chức,
+cá nhân được cấp giấy phép vận chuyển vật liệu hạt nhân phải lập kế hoạch vận
+chuyển phù hợp với loại, nhóm, số lượng và đặc tính của vật liệu hạt nhân; phương
+thức vận chuyển; đặc điểm tuyến đường và yêu cầu bảo đảm an ninh hạt nhân. Kế
+hoạch vận chuyển phải phù hợp với kế hoạch bảo đảm an ninh hạt nhân trong vận
+chuyển vật liệu hạt nhân quy định tại khoản 1 và khoản 2 Điều này. Kế hoạch vận
+chuyển có thể được lập thành tài liệu riêng hoặc là một phần của kế hoạch bảo
+đảm an ninh hạt nhân trong vận chuyển vật liệu hạt nhân. Kế hoạch vận chuyển
+phải được thống nhất với cơ quan công an có thẩm quyền trước khi thực hiện.
+      4. Kế hoạch vận chuyển phải xác định:
+      a) Tuyến đường vận chuyển chính và tuyến đường dự phòng trong trường
+hợp không thể tiếp tục thực hiện tuyến đường chính;
+     b) Thời gian vận chuyển dự kiến và các địa điểm dừng, nghỉ hoặc trung
+chuyển cần thiết trong quá trình vận chuyển;
+      c) Trách nhiệm của các tổ chức, cá nhân có liên quan trong quá trình vận chuyển.
+      5. Việc xác định và lựa chọn tuyến đường vận chuyển phải bảo đảm:
+      a) Ưu tiên phương án có thời gian vận chuyển ngắn nhất;
+       b) Giảm đến mức thấp nhất số lần chuyển tải, trung chuyển hoặc chuyển giao
+trách nhiệm;
+      c) Giảm thiểu nguy cơ mất an ninh hạt nhân trong quá trình vận chuyển.
+       6. Trường hợp có thay đổi ảnh hưởng đến việc thực hiện kế hoạch bảo đảm
+an ninh hạt nhân trong vận chuyển hoặc kế hoạch vận chuyển, hoặc làm thay đổi
+yêu cầu bảo đảm an ninh hạt nhân, tổ chức, cá nhân được cấp giấy phép vận
+chuyển vật liệu hạt nhân phải rà soát, cập nhật kế hoạch tương ứng trước khi tiếp
+tục thực hiện vận chuyển.
+                                        36
+
+                                      Mục 2
+               BIỆN PHÁP BẢO ĐẢM AN NINH HẠT NHÂN
+      Điều 33. Phân công và phối hợp bảo đảm an ninh trong vận chuyển
+       1. Tổ chức, cá nhân gửi, vận chuyển và nhận vật liệu hạt nhân, thiết bị hạt
+nhân có trách nhiệm phối hợp với cơ quan công an và các tổ chức, lực lượng có
+liên quan trong việc tổ chức thực hiện các biện pháp bảo đảm an ninh trong quá
+trình vận chuyển vật liệu hạt nhân, nhiên liệu hạt nhân, thiết bị hạt nhân theo quy
+định tại khoản 6 và khoản 8 Điều 15 Nghị định số 332/2025/NĐ-CP.
+       2. Đối với vận chuyển vật liệu hạt nhân, nội dung phối hợp quy định tại
+khoản 1 Điều này phải được thể hiện trong kế hoạch bảo đảm an ninh hạt nhân
+trong vận chuyển vật liệu hạt nhân quy định tại Điều 32 Thông tư này, bao gồm
+trách nhiệm của các bên, cơ chế trao đổi thông tin, phương thức phối hợp tổ chức
+bảo vệ và xử lý các tình huống có thể ảnh hưởng đến an ninh trong quá trình vận
+chuyển.
+      3. Trường hợp cơ quan công an có kế hoạch bảo đảm an ninh trong vận
+chuyển nhiên liệu hạt nhân được xây dựng theo quy định của pháp luật, tổ chức,
+cá nhân gửi, vận chuyển và nhận nhiên liệu hạt nhân có trách nhiệm phối hợp với
+cơ quan công an có thẩm quyền, cung cấp thông tin cần thiết và thực hiện kế hoạch
+bảo đảm an ninh hạt nhân trong vận chuyển, kế hoạch vận chuyển quy định tại
+Điều 32 Thông tư này phù hợp với kế hoạch của cơ quan công an. Việc điều chỉnh
+các kế hoạch quy định tại Điều 32 Thông tư này và tổ chức thực hiện được tiến
+hành theo nội dung phối hợp đã thống nhất với cơ quan công an có thẩm quyền.
+      Điều 34. Lực lượng bảo vệ trong vận chuyển
+       1. Tổ chức, cá nhân được cấp giấy phép vận chuyển vật liệu hạt nhân có
+trách nhiệm bố trí lực lượng bảo vệ và bảo đảm:
+      a) Lực lượng bảo vệ phù hợp với loại, nhóm vật liệu hạt nhân, phương thức
+vận chuyển và yêu cầu bảo đảm an ninh hạt nhân;
+       b) Quy định rõ trách nhiệm, quyền hạn, cơ chế phối hợp và phương thức
+liên lạc của lực lượng bảo vệ trong quá trình vận chuyển; bố trí nhân sự tham gia
+lực lượng bảo vệ phù hợp với nhiệm vụ được giao và đáp ứng yêu cầu về độ tin
+cậy theo quy định của pháp luật, bao gồm các yêu cầu về đánh giá độ tin cậy của
+nhân viên làm việc tại các vị trí có liên quan đến an ninh hạt nhân theo quy định
+tại điểm c khoản 1 Điều 11 Nghị định số 332/2025/NĐ-CP;
+      c) Lực lượng bảo vệ được đào tạo, bồi dưỡng, huấn luyện và tập huấn phù
+                                       37
+
+hợp với nhiệm vụ được giao, bao gồm các quy định về bảo đảm an ninh hạt nhân
+trong vận chuyển vật liệu hạt nhân; nhiệm vụ bảo vệ theo kế hoạch bảo đảm an
+ninh hạt nhân trong vận chuyển vật liệu hạt nhân; phát hiện, ngăn chặn và xử lý
+ban đầu đối với các hành vi có nguy cơ dẫn đến mất an ninh hạt nhân trong quá
+trình vận chuyển; sử dụng phương tiện, thiết bị được trang bị; duy trì thông tin
+liên lạc và phối hợp với các cá nhân, tổ chức, lực lượng và cơ quan có liên quan;
+thực hiện các biện pháp ứng phó ban đầu đối với sự cố mất an ninh hạt nhân trong
+vận chuyển;
+      d) Lực lượng bảo vệ được trang bị phương tiện, thiết bị và các điều kiện
+cần thiết phù hợp với nhiệm vụ được giao, loại và nhóm vật liệu hạt nhân được
+vận chuyển, phương thức vận chuyển và yêu cầu bảo đảm an ninh hạt nhân;
+      đ) Tổ chức luyện tập, diễn tập nhằm kiểm tra khả năng thực hiện nhiệm vụ
+bảo vệ và sự phối hợp giữa lực lượng bảo vệ với các lực lượng, cơ quan có liên
+quan trong việc ứng phó với các tình huống mất an ninh hạt nhân có thể xảy ra
+trong quá trình vận chuyển;
+       e) Duy trì khả năng bảo vệ liên tục đối với vật liệu hạt nhân trong toàn bộ
+quá trình vận chuyển gồm giai đoạn bốc xếp, trung chuyển, lưu giữ tạm thời và
+chuyển giao trách nhiệm.
+      2. Lực lượng bảo vệ có trách nhiệm:
+      a) Bảo vệ vật liệu hạt nhân trong toàn bộ quá trình vận chuyển;
+      b) Giám sát việc tiếp cận vật liệu hạt nhân, phương tiện vận chuyển và các
+khu vực có liên quan trong quá trình vận chuyển;
+      c) Phát hiện, ngăn chặn và xử lý ban đầu đối với các hành vi có nguy cơ
+dẫn đến mất an ninh hạt nhân;
+      d) Duy trì thông tin liên lạc với các cá nhân, tổ chức có liên quan theo kế
+hoạch bảo đảm an ninh hạt nhân trong vận chuyển vật liệu hạt nhân;
+      đ) Thực hiện các biện pháp ứng phó ban đầu theo quy trình đã được thiết
+lập khi xảy ra sự cố mất an ninh hạt nhân;
+      e) Tham gia luyện tập, diễn tập theo quy định tại điểm đ khoản 1 Điều này.
+      Điều 35. Kiểm soát tiếp cận vật liệu hạt nhân trong vận chuyển
+       1. Tổ chức, cá nhân được cấp giấy phép vận chuyển vật liệu hạt nhân phải
+áp dụng các biện pháp kiểm soát tiếp cận phù hợp nhằm ngăn ngừa việc tiếp cận
+trái phép đối với vật liệu hạt nhân, phương tiện vận chuyển, địa điểm lưu giữ tạm
+thời và các thông tin nhạy cảm liên quan đến vận chuyển.
+                                         38
+
+       2. Việc tiếp cận vật liệu hạt nhân, phương tiện vận chuyển hoặc thông tin
+liên quan đến chuyến vận chuyển được thực hiện bởi cá nhân có nhiệm vụ, quyền
+hạn phù hợp và được người có thẩm quyền theo quy định nội bộ của tổ chức cho
+phép.
+      3. Việc tiếp cận vật liệu hạt nhân trong quá trình đóng gói, bốc xếp, vận
+chuyển, lưu giữ tạm thời, trung chuyển và chuyển giao phải được kiểm soát và
+giám sát phù hợp với yêu cầu bảo đảm an ninh hạt nhân.
+      4. Tổ chức, cá nhân được cấp giấy phép vận chuyển vật liệu hạt nhân phải
+áp dụng các biện pháp phù hợp nhằm:
+      a) Ngăn ngừa việc tiếp cận trái phép đối với vật liệu hạt nhân;
+       b) Phát hiện hành vi tiếp cận trái phép hoặc can thiệp trái phép đối với vật
+liệu hạt nhân hoặc phương tiện vận chuyển;
+      c) Kiểm soát việc tiếp cận các thông tin liên quan đến kế hoạch vận chuyển,
+tuyến đường vận chuyển, thời gian vận chuyển và các thông tin bảo đảm an ninh
+hạt nhân khác.
+       5. Phạm vi tiếp cận vật liệu hạt nhân, phương tiện vận chuyển và thông tin
+liên quan đến chuyến vận chuyển phải phù hợp với nhiệm vụ, quyền hạn và ở mức
+độ cần thiết để thực hiện công việc được giao.
+       6. Tổ chức, cá nhân được cấp giấy phép vận chuyển vật liệu hạt nhân phải
+rà soát và cập nhật các biện pháp kiểm soát tiếp cận khi có thay đổi về tổ chức
+thực hiện vận chuyển, phương thức vận chuyển hoặc các yếu tố có thể ảnh hưởng
+đến an ninh của chuyến vận chuyển.
+      Điều 36. Theo dõi hành trình và bảo đảm thông tin liên lạc
+        1. Tổ chức, cá nhân được cấp giấy phép vận chuyển vật liệu hạt nhân phải
+thiết lập và duy trì khả năng theo dõi hành trình và thông tin liên lạc trong toàn bộ
+quá trình vận chuyển nhằm bảo đảm kịp thời phát hiện, đánh giá và xử lý các tình
+huống có thể ảnh hưởng đến an ninh hạt nhân.
+      2. Việc theo dõi hành trình phải bảo đảm:
+      a) Xác định được vị trí và tình trạng của chuyến vận chuyển;
+      b) Phát hiện kịp thời các trường hợp chậm trễ bất thường, thay đổi tuyến
+đường ngoài kế hoạch hoặc các dấu hiệu bất thường khác có thể ảnh hưởng đến
+an ninh hạt nhân;
+      c) Hỗ trợ việc triển khai các biện pháp ứng phó khi xảy ra sự cố mất an ninh
+hạt nhân.
+                                        39
+
+       3. Hệ thống thông tin liên lạc phải bảo đảm khả năng trao đổi thông tin kịp
+thời, chính xác và liên tục giữa:
+     a) Người vận chuyển, lực lượng bảo vệ và các cá nhân được giao trách
+nhiệm liên quan đến chuyến vận chuyển;
+      b) Bên gửi, bên nhận và các tổ chức, cá nhân có liên quan;
+      c) Các lực lượng, cơ quan có thẩm quyền tham gia ứng phó khi cần thiết.
+        4. Tổ chức, cá nhân được cấp giấy phép vận chuyển vật liệu hạt nhân phải
+thiết lập các biện pháp phù hợp nhằm:
+      a) Phát hiện việc mất liên lạc hoặc gián đoạn theo dõi hành trình;
+      b) Xác minh nguyên nhân và đánh giá ảnh hưởng đối với an ninh hạt nhân;
+      c) Kịp thời triển khai các biện pháp xử lý hoặc ứng phó cần thiết;
+      d) Duy trì thông tin liên lạc và theo dõi hành trình bằng các phương thức
+dự phòng phù hợp khi phương thức chính bị gián đoạn.
+       5. Trường hợp xảy ra mất liên lạc, mất khả năng theo dõi hành trình hoặc
+xuất hiện các dấu hiệu bất thường có thể ảnh hưởng đến an ninh hạt nhân, tổ chức,
+cá nhân được cấp giấy phép vận chuyển vật liệu hạt nhân phải thực hiện các biện
+pháp theo quy định trong kế hoạch bảo đảm an ninh hạt nhân trong vận chuyển
+vật liệu hạt nhân.
+      6. Các thông tin liên quan đến hành trình vận chuyển, vị trí, thời gian vận
+chuyển và thông tin liên lạc phục vụ bảo đảm an ninh hạt nhân phải được bảo vệ
+theo quy định tại Điều 5 Thông tư này.
+      Điều 37. Chuyển giao trách nhiệm và lưu giữ tạm thời trong vận chuyển
+       1. Việc chuyển giao trách nhiệm bảo đảm an ninh hạt nhân đối với vật liệu
+hạt nhân trong quá trình vận chuyển phải được thực hiện theo quy trình được xác
+định trong kế hoạch bảo đảm an ninh hạt nhân trong vận chuyển.
+       2. Việc chuyển giao trách nhiệm được thực hiện khi bên tiếp nhận đã sẵn
+sàng tiếp nhận trách nhiệm bảo vệ vật liệu hạt nhân và có khả năng thực hiện các
+biện pháp bảo đảm an ninh hạt nhân theo quy định.
+      3. Trong quá trình chuyển giao, tổ chức, cá nhân tham gia vận chuyển phải
+áp dụng các biện pháp phù hợp nhằm:
+      a) Duy trì kiểm soát liên tục đối với vật liệu hạt nhân;
+       b) Ngăn ngừa việc tiếp cận trái phép hoặc can thiệp trái phép đối với vật
+liệu hạt nhân;
+                                        40
+
+      c) Kiểm tra, xác nhận tình trạng của vật liệu hạt nhân; lập biên bản bàn giao,
+xác định rõ thời điểm chuyển giao trách nhiệm và các bên tham gia bàn giao.
+      4. Trường hợp vật liệu hạt nhân phải lưu giữ tạm thời trong quá trình vận
+chuyển, tổ chức, cá nhân chịu trách nhiệm đối với vật liệu hạt nhân phải áp dụng
+các biện pháp bảo đảm an ninh hạt nhân phù hợp với loại, nhóm vật liệu hạt nhân
+và thời gian lưu giữ.
+       5. Địa điểm lưu giữ tạm thời phải được lựa chọn và quản lý theo hướng hạn
+chế đến mức cao nhất nguy cơ mất an ninh hạt nhân và bảo đảm khả năng kiểm
+soát, giám sát liên tục đối với vật liệu hạt nhân.
+      6. Tổ chức, cá nhân tham gia vận chuyển phải hạn chế đến mức cao nhất số
+lần chuyển giao trách nhiệm, trung chuyển hoặc lưu giữ tạm thời trong quá trình
+vận chuyển.
+      7. Trường hợp bên nhận từ chối tiếp nhận vật liệu hạt nhân do phát hiện
+dấu hiệu bất thường, tổ chức, cá nhân chịu trách nhiệm đối với vật liệu hạt nhân
+phải duy trì việc kiểm soát, bảo vệ vật liệu hạt nhân; thông báo ngay cho bên gửi,
+Cục An toàn bức xạ và hạt nhân và cơ quan công an nơi gần nhất; kịp thời xác
+minh, đánh giá dấu hiệu bất thường và thực hiện các biện pháp xử lý phù hợp theo
+kế hoạch bảo đảm an ninh hạt nhân trong vận chuyển vật liệu hạt nhân. Việc tiếp
+tục vận chuyển được thực hiện sau khi dấu hiệu bất thường đã được đánh giá, các
+biện pháp xử lý cần thiết đã được áp dụng và việc bảo đảm an ninh hạt nhân đối
+với vật liệu hạt nhân được duy trì.
+      Điều 38. Ứng phó đối với sự cố mất an ninh hạt nhân trong vận chuyển
+      1. Tổ chức, cá nhân được cấp giấy phép vận chuyển vật liệu hạt nhân phải
+xây dựng và duy trì các biện pháp ứng phó đối với sự cố mất an ninh hạt nhân
+trong vận chuyển phù hợp với loại, nhóm vật liệu hạt nhân và mức độ hậu quả có
+thể xảy ra.
+     2. Khi xảy ra hoặc có dấu hiệu xảy ra sự cố mất an ninh hạt nhân trong vận
+chuyển, tổ chức, cá nhân có liên quan phải kịp thời:
+      a) Xác minh, đánh giá tình huống;
+      b) Thực hiện các biện pháp bảo vệ con người và vật liệu hạt nhân;
+      c) Triển khai các biện pháp ứng phó ban đầu theo kế hoạch bảo đảm an ninh
+hạt nhân trong vận chuyển vật liệu hạt nhân quy định tại Điều 32 Thông tư này;
+      d) Thông báo cho các cơ quan, tổ chức và lực lượng có liên quan theo quy định.
+      3. Các biện pháp ứng phó phải bảo đảm:
+                                        41
+
+      a) Ngăn chặn hoặc hạn chế hành vi chiếm đoạt, tiếp cận trái phép hoặc phá
+hoại vật liệu hạt nhân;
+      b) Duy trì khả năng kiểm soát đối với vật liệu hạt nhân;
+      c) Hạn chế hậu quả của sự cố mất an ninh hạt nhân;
+      d) Hỗ trợ việc khôi phục trạng thái bảo đảm an ninh hạt nhân sau sự cố.
+        4. Tổ chức, cá nhân được cấp giấy phép vận chuyển vật liệu hạt nhân phải
+thiết lập cơ chế phối hợp với các cơ quan, tổ chức và lực lượng có liên quan nhằm
+bảo đảm khả năng hỗ trợ và ứng phó khi xảy ra sự cố mất an ninh hạt nhân trong
+vận chuyển.
+      5. Các biện pháp ứng phó đối với sự cố mất an ninh hạt nhân trong vận chuyển
+phải được kiểm tra, rà soát và cập nhật khi có thay đổi về kế hoạch vận chuyển, đánh
+giá mối đe dọa về an ninh, xác định các nguy cơ xâm nhập trái phép, phá hoại, tấn
+công khủng bố hoặc các yếu tố có thể ảnh hưởng đến hiệu quả ứng phó.
+      6. Việc diễn tập, huấn luyện ứng phó đối với sự cố mất an ninh hạt nhân
+trong vận chuyển được thực hiện theo kế hoạch bảo đảm an ninh hạt nhân trong
+vận chuyển vật liệu hạt nhân.
+      Điều 39. Báo cáo sự cố mất an ninh hạt nhân trong vận chuyển
+      1. Khi xảy ra hoặc có nguy cơ xảy ra sự cố mất an ninh hạt nhân trong vận
+chuyển vật liệu hạt nhân, tổ chức, cá nhân được cấp giấy phép vận chuyển vật liệu
+hạt nhân có trách nhiệm thông báo theo quy định tại khoản 2 Điều 27 Thông tư này.
+       2. Tổ chức, cá nhân quy định tại khoản 1 Điều này phải bảo vệ hiện trường;
+lưu giữ, bảo vệ thông tin, hồ sơ, dữ liệu và các bằng chứng có liên quan theo quy
+định tại khoản 3 Điều 27 Thông tư này.
+     3. Sau khi sự cố được kiểm soát, tổ chức, cá nhân được cấp giấy phép vận
+chuyển vật liệu hạt nhân phải:
+      a) Đánh giá nguyên nhân và hậu quả của sự cố;
+      b) Xác định các điểm yếu hoặc thiếu sót trong quá trình tổ chức vận chuyển
+và bảo đảm an ninh hạt nhân;
+      c) Thực hiện các biện pháp khắc phục và phòng ngừa tái diễn;
+       d) Rà soát, cập nhật kế hoạch bảo đảm an ninh hạt nhân trong vận chuyển
+vật liệu hạt nhân khi cần thiết.
+       4. Tổ chức, cá nhân được cấp giấy phép vận chuyển vật liệu hạt nhân có
+trách nhiệm thực hiện việc báo cáo, cập nhật và bổ sung thông tin về sự cố theo
+                                       42
+
+quy định tại khoản 5 Điều 27 Thông tư này.
+                                    Phần II
+         THỰC HIỆN QUY ĐỊNH VỀ THANH SÁT HẠT NHÂN
+                                  Chương V
+    QUY ĐỊNH CHUNG VỀ THỰC HIỆN THANH SÁT HẠT NHÂN
+      Điều 40. Thông báo, thời gian thực hiện và bảo vệ thông tin khi thanh
+sát hạt nhân tại địa điểm
+       1. Khi nhận được thông báo từ Cơ quan Năng lượng nguyên tử quốc tế, Cục
+An toàn bức xạ và hạt nhân có trách nhiệm thông báo bằng văn bản cho tổ chức,
+cá nhân là đối tượng chịu thanh sát hạt nhân, cơ quan công an có thẩm quyền về
+an ninh quốc gia trong lĩnh vực năng lượng nguyên tử, khoa học và công nghệ về
+kế hoạch, thông tin thanh sát viên quốc tế, hình thức thanh sát, các biện pháp kỹ
+thuật sẽ thực hiện và thời gian thanh sát của Cơ quan Năng lượng nguyên tử quốc
+tế, bảo đảm phù hợp với các điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa
+Việt Nam là thành viên.
+      2. Tổ chức, cá nhân là đối tượng chịu thanh sát hạt nhân có trách nhiệm bảo
+đảm quyền tiếp cận địa điểm của thanh sát viên Cơ quan Năng lượng nguyên tử
+quốc tế theo phạm vi, mục đích và điều kiện quy định tại Hiệp định Thanh sát và
+Nghị định thư bổ sung; tạo điều kiện cho đại diện có thẩm quyền của Cục An toàn
+bức xạ và hạt nhân thực hiện nhiệm vụ xác minh thông tin theo quy định tại điểm
+b khoản 4 Điều 93 Nghị định số 332/2025/NĐ-CP.
+       3. Thời hạn thông báo trước của Cơ quan Năng lượng nguyên tử quốc tế
+đối với hoạt động thanh sát tại địa điểm và tiếp cận bổ sung thực hiện theo quy
+định tại Điều 83, Điều 84 Hiệp định Thanh sát và Điều 4 Nghị định thư bổ sung.
+Ngay sau khi nhận được thông báo của Cơ quan Năng lượng nguyên tử quốc tế,
+Cục An toàn bức xạ và hạt nhân thông báo cho tổ chức, cá nhân là đối tượng chịu
+thanh sát hạt nhân. Trường hợp thanh sát không báo trước hoặc không đủ thời
+gian gửi văn bản thông báo trước khi thực hiện tiếp cận bổ sung, Cục An toàn bức
+xạ và hạt nhân thông báo ngay cho tổ chức, cá nhân bằng điện thoại hoặc thư điện
+tử và gửi văn bản thông báo sau. Trường hợp thanh sát định kỳ không báo trước
+theo Điều 84 Hiệp định Thanh sát, tổ chức, cá nhân có trách nhiệm bảo đảm quyền
+tiếp cận theo quy định tại khoản 2 Điều này.
+       4. Trách nhiệm thông báo, cung cấp và bảo mật thông tin khi thanh sát tại
+địa điểm bao gồm:
+                                        43
+
+       a) Việc cung cấp thông tin cho thanh sát viên Cơ quan Năng lượng nguyên
+tử quốc tế phải phù hợp với phạm vi, mục đích thanh sát theo Hiệp định Thanh
+sát và Nghị định thư bổ sung. Đối với tiếp cận bổ sung, tổ chức, cá nhân có quyền
+đề nghị Cục An toàn bức xạ và hạt nhân xem xét, thống nhất với Cơ quan Năng
+lượng nguyên tử quốc tế để áp dụng các biện pháp tổ chức việc tiếp cận theo Điều
+7 Nghị định thư bổ sung nhằm bảo vệ bí mật nhà nước, thông tin nhạy cảm liên
+quan đến phổ biến vũ khí hạt nhân, thông tin thuộc quyền sở hữu riêng hoặc nhạy
+cảm về thương mại, hoặc đáp ứng yêu cầu về an toàn hoặc bảo vệ thực thể. Các
+biện pháp này không được cản trở việc Cơ quan Năng lượng nguyên tử quốc tế
+thực hiện các hoạt động xác minh cần thiết theo Nghị định thư bổ sung;
+       b) Tổ chức, cá nhân có trách nhiệm thực hiện các biện pháp bảo mật thông
+tin về hoạt động thanh sát tại địa điểm, hồ sơ thông tin và báo cáo, khai báo có
+liên quan theo quy định tại Điều 5 Thông tư này;
+       c) Tổ chức, cá nhân thông báo cho thanh sát viên quốc tế các quy định về
+an toàn bức xạ, an ninh hạt nhân và nội quy của cơ sở phải tuân thủ trong thời
+gian thanh sát tại địa điểm; Cục An toàn bức xạ và hạt nhân cử đại diện đi cùng
+thanh sát viên trong quá trình thanh sát, bảo đảm không làm chậm trễ hoặc cản trở
+việc thực hiện nhiệm vụ của thanh sát viên.
+      Điều 41. Thông tin trong hệ thống quốc gia về kế toán và kiểm soát vật
+liệu hạt nhân
+      Cục An toàn bức xạ và hạt nhân xây dựng, duy trì và cập nhật hệ thống
+quốc gia về kế toán và kiểm soát vật liệu hạt nhân trên cơ sở các thông tin sau:
+       1. Thông tin về các cơ sở chịu thanh sát hạt nhân và các địa điểm khác có
+vật liệu hạt nhân, vật liệu hạt nhân nguồn;
+      2. Thông tin về quy trình kế toán hạt nhân và các biện pháp giám sát áp
+dụng tại cơ sở và địa điểm;
+      3. Thông tin về vật liệu hạt nhân, vật liệu hạt nhân nguồn chịu thanh sát hạt
+nhân, số liệu về xuất khẩu, nhập khẩu vật liệu và thiết bị chịu thanh sát hạt nhân;
+      4. Kết luận thanh tra, kiểm tra của Cục An toàn bức xạ và hạt nhân về việc
+thực hiện thanh sát hạt nhân;
+      5. Báo cáo, kết luận của Cơ quan Năng lượng nguyên tử quốc tế về kết quả
+thực hiện thanh sát hạt nhân tại Việt Nam;
+      6. Báo cáo kế toán vật liệu hạt nhân, khai báo quốc gia về thanh sát hạt nhân
+của Việt Nam gửi cho Cơ quan Năng lượng nguyên tử quốc tế.
+                                       44
+
+       Điều 42. Yêu cầu về thiết kế tạo điều kiện cho hoạt động thanh sát hạt
+nhân
+      1. Chủ đầu tư có trách nhiệm bảo đảm thiết kế cơ sở hạt nhân xây dựng mới
+đáp ứng các yêu cầu sau đây để tạo điều kiện thực hiện hoạt động thanh sát hạt
+nhân:
+       a) Bố trí lối tiếp cận các khu vực có thể thực hiện việc đo lường lượng vật
+liệu hạt nhân, vật liệu hạt nhân nguồn;
+       b) Bảo đảm điều kiện lắp đặt, vận hành và nâng cấp, mở rộng thiết bị giám
+sát tại các khu vực kiểm soát vật liệu hạt nhân, vật liệu hạt nhân nguồn khi cần
+thiết;
+      c) Bảo đảm việc áp dụng các biện pháp thanh sát phù hợp với các yêu cầu
+về bảo vệ thực thể, an ninh mạng và an ninh hạt nhân; không làm suy giảm chức
+năng của hệ thống điều khiển, hệ thống an toàn hoặc gây cản trở không cần thiết
+đối với hoạt động vận hành bình thường của cơ sở;
+       d) Bảo đảm về mặt bằng, không gian và hạ tầng kỹ thuật tạo điều kiện cho
+thanh sát viên thực hiện các phép đo độc lập để xác minh lượng vật liệu hạt nhân,
+vật liệu hạt nhân nguồn tại các điểm đo then chốt trong vùng cân bằng vật liệu;
+kiểm tra hồ sơ vận hành và việc thực hiện quy trình kế toán hạt nhân tại cơ sở.
+       2. Thiết kế nhà máy điện hạt nhân, lò phản ứng hạt nhân nghiên cứu phải
+tạo điều kiện xác định dòng dịch chuyển và lượng tồn kho vật liệu hạt nhân, bảo
+đảm việc xác minh của Cơ quan Năng lượng nguyên tử quốc tế theo Hiệp định
+Thanh sát và hoạt động xác minh thông tin của Cục An toàn bức xạ và hạt nhân
+theo quy định tại điểm b khoản 4 Điều 93 Nghị định số 332/2025/NĐ-CP.
+
+                                  Chương VI
+       THỰC HIỆN CÁC YÊU CẦU VỀ KẾ TOÁN VÀ KIỂM SOÁT
+         VẬT LIỆU HẠT NHÂN, VẬT LIỆU HẠT NHÂN NGUỒN
+
+       Điều 43. Trách nhiệm thực hiện quy trình kế toán hạt nhân
+       1. Cục An toàn bức xạ và hạt nhân thực hiện xây dựng, duy trì và cập nhật
+quy trình kế toán hạt nhân của quốc gia trên cơ sở thông tin về vật liệu hạt nhân,
+vật liệu hạt nhân nguồn và cơ sở hạt nhân do tổ chức, cá nhân khai báo.
+      2. Tổ chức, cá nhân tiến hành các hoạt động sử dụng, lưu giữ, xuất khẩu,
+nhập khẩu vật liệu hạt nhân, vật liệu hạt nhân nguồn quy định tại Điều 94 và khoản
+1 Điều 95 Nghị định số 332/2025/NĐ-CP phải thực hiện các biện pháp kế toán
+hạt nhân, thiết lập và áp dụng quy trình kế toán hạt nhân của cơ sở.
+                                        45
+
+      3. Quy trình kế toán hạt nhân bao gồm các nội dung sau:
+       a) Thiết lập vùng cân bằng vật liệu và xác định các điểm đo then chốt để
+phục vụ cho việc kế toán và kiểm soát vật liệu hạt nhân, vật liệu hạt nhân nguồn
+tại cơ sở;
+       b) Xây dựng và áp dụng quy trình để xác định lượng vật liệu hạt nhân, vật
+liệu hạt nhân nguồn nhận về, sản xuất ra, chuyển đi, bị mất hoặc bị loại khỏi bản
+kiểm kê và lượng vật liệu hạt nhân, vật liệu hạt nhân nguồn kiểm kê trên thực tế
+tại cơ sở;
+      c) Xây dựng và áp dụng quy trình đánh giá độ chụm và độ chính xác của
+phép đo, đồng thời ước lượng độ không đảm bảo đo;
+       d) Xây dựng và áp dụng quy trình để đánh giá sự khác nhau giữa lượng vật
+liệu hạt nhân, vật liệu hạt nhân nguồn đo được ở nơi chuyển đi và nơi nhận về;
+      đ) Xây dựng và áp dụng quy trình để tiến hành kiểm kê trên thực tế;
+      e) Xây dựng và áp dụng quy trình đánh giá lượng vật liệu hạt nhân, vật liệu
+hạt nhân nguồn tồn tích lũy chưa được đo và lượng mất chưa được đo;
+      g) Xây dựng và áp dụng quy trình về lập, lưu giữ hồ sơ kế toán hạt nhân và
+nộp báo cáo kế toán hạt nhân;
+      h) Bố trí cán bộ chịu trách nhiệm về kế toán hạt nhân và kiểm soát vật liệu
+hạt nhân, vật liệu hạt nhân nguồn tại cơ sở;
+      i) Xây dựng và thực hiện các biện pháp kiểm tra để bảo đảm quy trình kế
+toán hạt nhân được thực hiện đúng.
+      Điều 44. Hồ sơ thông tin thiết kế của cơ sở chịu thanh sát hạt nhân
+       1. Tổ chức, cá nhân có cơ sở chịu thanh sát hạt nhân phải lập, cập nhật hồ
+sơ thông tin thiết kế của cơ sở chịu thanh sát hạt nhân (sau đây viết là hồ sơ thiết
+kế) theo hướng dẫn tại Phụ lục II kèm theo Thông tư này và nộp cho Cục An toàn
+bức xạ và hạt nhân theo các thời hạn sau đây:
+       a) Sau khi dự án đầu tư xây dựng cơ sở chịu thanh sát hạt nhân được cấp
+có thẩm quyền phê duyệt: nộp hồ sơ thiết kế sơ bộ với các thông tin hiện có về dự
+án trong thời hạn 15 ngày kể từ ngày có quyết định phê duyệt dự án;
+       b) Trước khi khởi công xây dựng cơ sở chịu thanh sát hạt nhân: cập nhật
+hồ sơ thiết kế chi tiết theo thông tin của thiết kế sơ bộ và nộp chậm nhất 240 ngày
+trước ngày khởi công xây dựng. Đối với nhà máy điện hạt nhân, lò phản ứng hạt
+nhân nghiên cứu, thời điểm khởi công xây dựng được xác định theo quy định tại
+khoản 1 Điều 24 Nghị định số 316/2025/NĐ-CP. Trường hợp thông tin thiết kế
+                                         46
+
+chi tiết chưa hoàn thành, tổ chức, cá nhân nộp thông tin thiết kế trên cơ sở thông
+tin thiết kế sơ bộ kèm theo kế hoạch bổ sung thông tin;
+      c) Trước khi tiếp nhận vật liệu hạt nhân, vật liệu hạt nhân nguồn vào cơ sở
+lần đầu tiên: cập nhật hồ sơ thiết kế theo thông tin của thiết kế chi tiết tại điểm b
+khoản này được phê duyệt và nộp chậm nhất 240 ngày trước ngày dự kiến tiếp
+nhận các vật liệu này.
+       2. Khi có thay đổi nội dung hồ sơ thiết kế quy định tại điểm c khoản 1 Điều
+này, tổ chức, cá nhân phải lập báo cáo thay đổi nội dung thiết kế, nêu rõ các nội
+dung dự kiến thay đổi và nộp cho Cục An toàn bức xạ và hạt nhân chậm nhất 90
+ngày trước ngày dự kiến thực hiện thay đổi.
+      3. Sau khi hoàn thành các thay đổi quy định tại khoản 2 Điều này, tổ chức,
+cá nhân phải cập nhật hồ sơ thiết kế, nêu rõ các nội dung thay đổi đã thực hiện và
+nộp cho Cục An toàn bức xạ và hạt nhân trong thời hạn 15 ngày kể từ ngày hoàn
+thành các thay đổi.
+      4. Hồ sơ thiết kế, báo cáo thay đổi nội dung thiết kế phải được bổ sung,
+hoàn thiện theo yêu cầu của Cục An toàn bức xạ và hạt nhân.
+      Điều 45. Báo cáo thông tin về vật liệu hạt nhân, vật liệu hạt nhân nguồn
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân, vật liệu hạt nhân
+nguồn quy định tại khoản 1 Điều 95 Nghị định số 332/2025/NĐ-CP phải lập báo
+cáo thông tin về vật liệu hạt nhân, vật liệu hạt nhân nguồn theo hướng dẫn tại Phụ
+lục III kèm theo Thông tư này và nộp cho Cục An toàn bức xạ và hạt nhân chậm
+nhất 240 ngày trước ngày dự kiến tiếp nhận lần đầu. Trường hợp tiếp nhận vật liệu
+hạt nhân, vật liệu hạt nhân nguồn làm mẫu chuẩn phục vụ phân tích, hiệu chuẩn
+thiết bị, thực hiện nộp báo cáo chậm nhất 30 ngày trước ngày dự kiến tiếp nhận lần
+đầu.
+      2. Khi có thay đổi nội dung báo cáo quy định tại khoản 1 Điều này, tổ chức,
+cá nhân phải cập nhật báo cáo, nêu rõ những nội dung đã thay đổi và nộp cho Cục
+An toàn bức xạ và hạt nhân trong thời hạn 15 ngày kể từ ngày có thay đổi.
+      3. Báo cáo thông tin về vật liệu hạt nhân, vật liệu hạt nhân nguồn phải được
+bổ sung, hoàn thiện khi có yêu cầu của Cục An toàn bức xạ và hạt nhân.
+      Điều 46. Hồ sơ kế toán hạt nhân
+       1. Tổ chức, cá nhân sử dụng, lưu giữ vật liệu hạt nhân, vật liệu hạt nhân
+nguồn quy định tại Điều 94 và khoản 1 Điều 95 Nghị định số 332/2025/NĐ-CP
+phải lập, lưu giữ hồ sơ kế toán hạt nhân và nộp báo cáo kế toán hạt nhân.
+                                         47
+
+      2. Hồ sơ kế toán hạt nhân gồm báo cáo kế toán hạt nhân, tài liệu về kế toán
+hạt nhân và hồ sơ vận hành.
+       3. Hồ sơ kế toán hạt nhân phải được lưu giữ trong toàn bộ thời gian có vật
+liệu hạt nhân, vật liệu hạt nhân nguồn tại cơ sở và ít nhất 05 năm kể từ ngày vật
+liệu hạt nhân, vật liệu hạt nhân nguồn được chuyển giao hợp pháp ra khỏi phạm
+vi quản lý hoặc kể từ khi được miễn trừ, hết trách nhiệm về thanh sát hạt nhân
+theo quy định tại Điều 52 Thông tư này.
+      Điều 47. Báo cáo kế toán hạt nhân
+       1. Báo cáo kế toán hạt nhân gồm báo cáo kiểm kê định kỳ, báo cáo cân đối
+vật liệu, báo cáo thay đổi kiểm kê và bản thông tin chú thích kèm theo báo cáo.
+       2. Báo cáo kiểm kê định kỳ là báo cáo về kết quả kiểm kê lượng vật liệu
+hạt nhân, vật liệu hạt nhân nguồn sau mỗi lần kiểm kê định kỳ theo tần suất và
+thời điểm do Cục An toàn bức xạ và hạt nhân thông báo bằng văn bản. Báo cáo
+kiểm kê định kỳ được lập theo Mẫu số 01/PLIV Phụ lục IV kèm theo Thông tư
+này và nộp cho Cục An toàn bức xạ và hạt nhân trong thời hạn 15 ngày kể từ ngày
+kết thúc kiểm kê định kỳ.
+       3. Báo cáo cân đối vật liệu là báo cáo thể hiện sự cân đối vật liệu dựa trên
+kết quả kiểm kê lượng vật liệu hạt nhân, vật liệu hạt nhân nguồn thực tế có tại cơ
+sở và số liệu kiểm kê trong kỳ kiểm kê lần trước. Báo cáo cân đối vật liệu được
+lập theo Mẫu số 02/PLIV Phụ lục IV kèm theo Thông tư này và nộp về Cục An
+toàn bức xạ và hạt nhân cùng với báo cáo kiểm kê định kỳ theo quy định tại khoản
+2 Điều này.
+      4. Báo cáo thay đổi kiểm kê:
+       a) Báo cáo thay đổi kiểm kê là báo cáo về sự thay đổi lượng vật liệu hạt nhân,
+vật liệu hạt nhân nguồn trong vùng cân bằng vật liệu. Báo cáo này được lập theo
+Mẫu số 03/PLIV Phụ lục IV kèm theo Thông tư này và nộp cho Cục An toàn bức
+xạ và hạt nhân trong thời hạn 15 ngày kể từ ngày xảy ra thay đổi kèm chú thích về
+thông tin thay đổi tại bản thông tin chú thích quy định tại khoản 5 Điều này;
+       b) Trường hợp do nguyên nhân khách quan từ hoạt động đo lường, lấy mẫu
+phân tích, tính toán vận hành, kiểm kê trên thực tế, văn bản xác định lại số liệu của
+cơ quan, tổ chức có liên quan sau thời hạn 15 ngày kể từ ngày phát sinh biến động
+mới xác định được thay đổi kiểm kê thì thời hạn nộp báo cáo thay đổi kiểm kê được
+tính từ ngày xác định được kết quả thay đổi. Tổ chức, cá nhân phải giải trình rõ lý
+do và cung cấp tài liệu, số liệu kỹ thuật chứng minh tính khách quan của thời điểm
+xác định thay đổi trong bản thông tin chú thích quy định tại khoản 5 Điều này.
+                                         48
+
+       5. Bản thông tin chú thích là tài liệu kèm theo các báo cáo nêu tại khoản 2,
+khoản 3 và khoản 4 Điều này nhằm giải thích những thay đổi trong kiểm kê hoặc
+các điểm cần lưu ý trong từng báo cáo. Bản thông tin chú thích được lập theo Mẫu
+số 04/PLIV Phụ lục IV kèm theo Thông tư này.
+      Điều 48. Tài liệu về kế toán hạt nhân
+      Tài liệu về kế toán hạt nhân bao gồm các tài liệu sau:
+      1. Tài liệu về thay đổi kiểm kê thể hiện các thay đổi về lượng vật liệu hạt
+nhân, vật liệu hạt nhân nguồn đối với từng lô vật liệu, kèm theo thông tin nhận
+dạng vật liệu, dữ liệu lô và dữ liệu nguồn.
+       2. Tài liệu về kết quả đo đạc thể hiện thời gian và kết quả đo được sử dụng
+để xác định lượng vật liệu hạt nhân, vật liệu hạt nhân nguồn được kiểm kê trên
+thực tế.
+       3. Tài liệu về các điều chỉnh, sửa đổi thể hiện tất cả các điều chỉnh, sửa đổi
+đã thực hiện đối với thay đổi kiểm kê, lượng vật liệu theo sổ sách và lượng vật
+liệu kiểm kê trên thực tế.
+      Điều 49. Hồ sơ vận hành
+      Hồ sơ vận hành bao gồm các nội dung sau:
+      1. Số liệu vận hành được sử dụng để xác định sự thay đổi về số lượng và
+thành phần vật liệu hạt nhân, vật liệu hạt nhân nguồn.
+      2. Số liệu thu được từ việc hiệu chuẩn thùng chứa, thiết bị và từ việc lấy
+mẫu, phân tích; quy trình kiểm soát chất lượng phép đo; các giá trị ước lượng sai
+số ngẫu nhiên và sai số hệ thống.
+     3. Bản mô tả các bước chuẩn bị, thực hiện kiểm kê trên thực tế nhằm bảo
+đảm việc kiểm kê này chính xác và đầy đủ.
+       4. Bản mô tả các bước thực hiện để xác minh nguyên nhân và mức độ mất
+vật liệu hạt nhân, vật liệu hạt nhân nguồn.
+       Điều 50. Báo cáo đối với việc xuất khẩu, nhập khẩu vật liệu hạt nhân,
+vật liệu hạt nhân nguồn
+       1. Tổ chức, cá nhân xuất khẩu vật liệu hạt nhân, vật liệu hạt nhân nguồn có
+trách nhiệm báo cáo Cục An toàn bức xạ và hạt nhân như sau:
+      a) Gửi báo cáo theo Mẫu số 01/PLV Phụ lục V kèm theo Thông tư này,
+kèm theo bản sao hợp đồng xuất khẩu đã ký, chậm nhất 30 ngày trước ngày dự
+                                       49
+
+kiến chuẩn bị vận chuyển lô hàng đầu tiên. Báo cáo nêu thông tin và lịch trình dự
+kiến của các lô hàng thuộc hợp đồng;
+      b) Trường hợp chưa xác định đầy đủ thông tin hoặc lịch trình của các lô
+hàng tiếp theo, tổ chức, cá nhân phải gửi báo cáo bổ sung đối với các lô hàng chưa
+được báo cáo đầy đủ, chậm nhất 30 ngày trước ngày dự kiến chuẩn bị vận chuyển
+của từng lô hàng.
+       2. Tổ chức, cá nhân nhập khẩu vật liệu hạt nhân, vật liệu hạt nhân nguồn có
+trách nhiệm báo cáo Cục An toàn bức xạ và hạt nhân như sau:
+       a) Gửi báo cáo theo Mẫu số 02/PLV Phụ lục V kèm theo Thông tư này,
+kèm theo bản sao hợp đồng nhập khẩu đã ký, chậm nhất 15 ngày trước ngày dự
+kiến lô hàng đầu tiên đến Việt Nam. Báo cáo nêu thông tin và lịch trình dự kiến
+của các lô hàng thuộc hợp đồng;
+      b) Trường hợp chưa xác định đầy đủ thông tin hoặc lịch trình của các lô
+hàng tiếp theo, tổ chức, cá nhân phải gửi báo cáo bổ sung đối với các lô hàng chưa
+được báo cáo đầy đủ, chậm nhất 15 ngày trước ngày dự kiến từng lô hàng đến
+Việt Nam.
+      3. Khi có sự thay đổi thông tin đã báo cáo, tổ chức, cá nhân xuất khẩu, nhập
+khẩu vật liệu hạt nhân, vật liệu hạt nhân nguồn phải thông báo ngay bằng văn bản
+cho Cục An toàn bức xạ và hạt nhân về các nội dung thay đổi theo thời hạn sau:
+       a) Chậm nhất 05 ngày làm việc trước ngày thực tế xuất khẩu lô hàng đối
+với trường hợp xuất khẩu;
+      b) Chậm nhất 03 ngày làm việc trước ngày lô hàng đến Việt Nam đối với
+trường hợp nhập khẩu;
+       c) Trường hợp phát sinh thay đổi đột xuất do nguyên nhân bất khả kháng
+hoặc do lịch trình vận chuyển thay đổi gấp không bảo đảm thời hạn quy định tại
+điểm a, điểm b khoản này, tổ chức, cá nhân phải thông báo ngay qua thư điện tử
+hoặc điện thoại cho Cục An toàn bức xạ và hạt nhân, đồng thời gửi văn bản cập
+nhật trong thời hạn 24 giờ kể từ thời điểm nhận được thông tin thay đổi.
+      4. Tổ chức, cá nhân xuất khẩu, nhập khẩu có trách nhiệm làm rõ hoặc bổ
+sung thông tin trong các báo cáo quy định tại khoản 1, khoản 2 và khoản 3 Điều
+này theo yêu cầu của Cục An toàn bức xạ và hạt nhân.
+      Điều 51. Báo cáo đặc biệt
+      1. Báo cáo đặc biệt là báo cáo về thanh sát hạt nhân do tổ chức, cá nhân sử
+                                        50
+
+dụng, lưu giữ, xuất khẩu, nhập khẩu, vận chuyển vật liệu hạt nhân, vật liệu hạt
+nhân nguồn lập và gửi Cục An toàn bức xạ và hạt nhân trong các trường hợp bất
+thường sau:
+      a) Phát hiện sự cố hoặc tình huống cho thấy vật liệu hạt nhân, vật liệu hạt
+nhân nguồn đã bị mất hoặc có thể đã bị mất;
+      b) Có sự thay đổi bất thường, hư hỏng hoặc mất tác dụng đối với các biện
+pháp niêm phong giám sát, ngăn chặn tiếp cận của Cơ quan Năng lượng nguyên
+tử quốc tế đối với vật liệu hạt nhân, vật liệu hạt nhân nguồn.
+      2. Nội dung của báo cáo đặc biệt bao gồm:
+       a) Tên cơ sở, thông tin vùng cân bằng vật liệu và điểm đo then chốt nơi xảy
+ra bất thường;
+     b) Mô tả chi tiết thời gian, diễn biến, nguyên nhân sơ bộ và mức độ ảnh
+hưởng của sự việc;
+       c) Ước tính số lượng, phân loại, hàm lượng và thành phần đồng vị của vật
+liệu hạt nhân, vật liệu hạt nhân nguồn bị mất hoặc có nguy cơ thất thoát;
+      d) Hiện trạng các biện pháp niêm phong, giám sát bị hỏng hóc, can thiệp;
+       đ) Các biện pháp khắc phục, bảo vệ hiện trường và kế hoạch kiểm kê vật
+liệu hạt nhân bổ sung đã hoặc đang triển khai;
+      e) Thông tin có liên quan khác.
+      3. Khi phát hiện trường hợp bất thường quy định tại khoản 1 Điều này, tổ
+chức, cá nhân phải:
+      a) Thông báo ngay cho Cục An toàn bức xạ và hạt nhân bằng điện thoại
+hoặc thư điện tử;
+      b) Gửi báo cáo bằng văn bản cho Cục An toàn bức xạ và hạt nhân ngay khi
+có thông tin ban đầu và trong thời hạn 05 ngày kể từ ngày phát hiện; tiếp tục bổ
+sung, cập nhật thông tin khi có kết quả xác minh hoặc theo yêu cầu của Cục An
+toàn bức xạ và hạt nhân.
+      4. Trường hợp bất thường quy định tại khoản 1 Điều này có dấu hiệu mất
+an ninh vật liệu hạt nhân, tổ chức, cá nhân đồng thời thực hiện chế độ thông báo,
+báo cáo theo quy định tại Điều 27 Thông tư này. Đối với sự cố trong vận chuyển
+thực hiện theo quy định tại Điều 39 Thông tư này.
+                                        51
+
+     Điều 52. Hết trách nhiệm thanh sát hạt nhân, miễn trừ thanh sát hạt
+nhân và tái áp dụng thanh sát hạt nhân
+      1. Tổ chức, cá nhân hết trách nhiệm thực hiện quy định về kế toán và kiểm
+soát đối với vật liệu hạt nhân, vật liệu hạt nhân nguồn kể từ ngày Cục An toàn bức
+xạ và hạt nhân thông báo bằng văn bản trên cơ sở kết quả xác định của Cơ quan
+Năng lượng nguyên tử quốc tế về việc các vật liệu này đã được tiêu dùng hết, đã
+được pha loãng đến mức không còn sử dụng được cho bất kỳ hoạt động hạt nhân
+nào có liên quan đến mục đích thanh sát hoặc trên thực tế không thể thu hồi được.
+       2. Vật liệu hạt nhân, vật liệu hạt nhân nguồn được miễn trừ thanh sát hạt
+nhân theo quy định tại Điều 36, Điều 37 Hiệp định Thanh sát. Cục An toàn bức
+xạ và hạt nhân thông báo bằng văn bản cho tổ chức, cá nhân về vật liệu được miễn
+trừ trên cơ sở kết quả miễn trừ của Cơ quan Năng lượng nguyên tử quốc tế. Tổ
+chức, cá nhân tiếp tục thực hiện khai báo đối với vật liệu đã được miễn trừ theo
+quy định tại khoản 3 Điều 56 Thông tư này.
+       3. Thanh sát hạt nhân được tái áp dụng theo quy định tại Điều 38 Hiệp định
+Thanh sát khi vật liệu đã được miễn trừ được xử lý hoặc lưu giữ cùng với vật liệu
+chịu thanh sát hạt nhân. Tổ chức, cá nhân phải thông báo cho Cục An toàn bức xạ
+và hạt nhân trước khi thực hiện việc xử lý hoặc lưu giữ này.
+
+                                  Chương VII
+  THỰC HIỆN CÁC YÊU CẦU VỀ KHAI BÁO THEO QUY ĐỊNH CỦA
+                          HIỆP ĐỊNH THANH SÁT
+
+       Điều 53. Danh mục vật liệu và thiết bị trong chu trình nhiên liệu hạt
+nhân
+       Danh mục vật liệu và thiết bị trong chu trình nhiên liệu hạt nhân được quy
+định tại Phụ lục VI kèm theo Thông tư này.
+      Điều 54. Danh mục hoạt động sản xuất, lắp ráp các thiết bị và vật liệu
+trong chu trình nhiên liệu hạt nhân
+      Danh mục hoạt động sản xuất, lắp ráp các thiết bị và vật liệu trong chu trình
+nhiên liệu hạt nhân được quy định tại Phụ lục VIII kèm theo Thông tư này.
+      Điều 55. Quy định về khai báo theo danh mục vật liệu và thiết bị, hoạt
+động sản xuất, lắp ráp trong chu trình nhiên liệu hạt nhân
+      1. Tổ chức, cá nhân lưu giữ, sử dụng vật liệu và thiết bị trong chu trình
+nhiên liệu hạt nhân thuộc danh mục quy định tại Điều 53 Thông tư này phải thực
+                                        52
+
+hiện các yêu cầu sau:
+      a) Trong thời hạn quy định tại điểm a khoản 3 Điều 95 Nghị định số
+332/2025/NĐ-CP, khai báo cho Cục An toàn bức xạ và hạt nhân theo Mẫu số
+01/PLVII hoặc Mẫu số 02/PLVII Phụ lục VII kèm theo Thông tư này;
+      b) Trường hợp dự kiến chấm dứt việc lưu giữ, sử dụng vật liệu, thiết bị đã
+khai báo, phải báo cáo cho Cục An toàn bức xạ và hạt nhân ít nhất 30 ngày trước
+ngày dự kiến chấm dứt, nêu rõ lý do và phương án xử lý vật liệu, thiết bị.
+      2. Tổ chức, cá nhân xuất khẩu, nhập khẩu vật liệu và thiết bị trong chu trình
+nhiên liệu hạt nhân thuộc danh mục quy định tại Điều 53 Thông tư này phải thực
+hiện các yêu cầu sau:
+      a) Khai báo cho Cục An toàn bức xạ và hạt nhân theo Mẫu số 03/PLVII
+hoặc Mẫu số 04/PLVII Phụ lục VII kèm theo Thông tư này ít nhất 15 ngày trước
+ngày dự kiến xuất khẩu hoặc nhập khẩu lô hàng;
+      b) Trong thời hạn 15 ngày kể từ ngày xuất khẩu, nhập khẩu, báo cáo tình
+hình thực hiện việc xuất khẩu, nhập khẩu đã khai báo tại điểm a khoản này, bao
+gồm số lượng, chủng loại vật liệu, thiết bị thực tế xuất khẩu, nhập khẩu và các
+thay đổi so với thông tin đã khai báo (nếu có);
+       c) Đối với thiết bị thuộc danh mục quy định tại Điều 53 Thông tư này đồng
+thời là thiết bị hạt nhân, tổ chức, cá nhân ngoài việc thực hiện quy định tại điểm
+a, điểm b khoản này phải thực hiện việc khai báo đề nghị cấp giấy phép tiến hành
+công việc bức xạ theo quy định tại Nghị định số 332/2025/NĐ-CP.
+      3. Tổ chức, cá nhân tiến hành hoạt động sản xuất, lắp ráp thuộc danh mục
+quy định tại Điều 54 Thông tư này thực hiện khai báo theo quy định tại điểm b
+khoản 1 Điều 56 và Điều 57 Thông tư này.
+      Điều 56. Nội dung khai báo về các hoạt động liên quan đến chu trình
+nhiên liệu hạt nhân, vật liệu hạt nhân và khu vực cơ sở
+      1. Tổ chức, cá nhân thực hiện các hoạt động quy định tại khoản này có trách
+nhiệm khai báo lần đầu, khai báo hằng năm và khai báo bổ sung theo quy định tại
+Điều 57 Thông tư này. Nội dung khai báo bao gồm:
+      a) Hoạt động nghiên cứu và triển khai liên quan đến chu trình nhiên liệu hạt
+nhân, bao gồm cả hoạt động không sử dụng vật liệu hạt nhân, thực hiện theo Mẫu
+số 01/PLIX Phụ lục IX kèm theo Thông tư này;
+      b) Hoạt động sản xuất, lắp ráp thuộc danh mục quy định tại Điều 54 Thông
+                                       53
+
+tư này thực hiện theo Mẫu số 03/PLIX Phụ lục IX kèm theo Thông tư này;
+     c) Hoạt động khai thác, chế biến quặng urani, thori thực hiện theo Mẫu số
+04/PLIX Phụ lục IX kèm theo Thông tư này;
+       d) Hoạt động xuất khẩu, nhập khẩu, sử dụng hoặc lưu giữ vật liệu hạt nhân
+nguồn chưa đạt tới thành phần và độ tinh khiết thích hợp cho việc chế tạo nhiên
+liệu hạt nhân hoặc làm giàu đồng vị, bao gồm cả xuất khẩu, nhập khẩu vật liệu hạt
+nhân nguồn cho mục đích phi hạt nhân thực hiện theo Mẫu số 05/PLIX Phụ lục
+IX kèm theo Thông tư này;
+      đ) Thông tin về địa điểm lưu giữ hoặc việc tiếp tục xử lý chất thải phóng
+xạ mức trung bình hoặc mức cao có chứa plutoni, urani có độ làm giàu cao hoặc
+urani-233 đã được chấm dứt áp dụng thanh sát theo Điều 11 Hiệp định Thanh sát,
+thực hiện theo Mẫu số 07/PLIX Phụ lục IX kèm theo Thông tư này. Việc tiếp tục
+xử lý không bao gồm đóng gói lại hoặc điều kiện hóa chất thải để lưu giữ, chôn
+cất nếu không tách các nguyên tố.
+       2. Tổ chức, cá nhân theo quy định tại khoản 1 Điều 94 và khoản 1 Điều 95
+Nghị định số 332/2025/NĐ-CP khai báo thông tin mô tả khu vực cơ sở và hoạt
+động có liên quan tại khu vực cơ sở thực hiện theo Mẫu số 02/PLIX Phụ lục IX
+kèm theo Thông tư này. Việc khai báo bao gồm cả cơ sở đã chấm dứt hoạt động
+và trường hợp vật liệu hạt nhân, vật liệu hạt nhân nguồn đã được dời đi; đối với
+địa điểm ngoài cơ sở đã chấm dứt hoạt động, chỉ áp dụng đối với địa điểm có
+buồng nóng hoặc đã thực hiện hoạt động chuyển hóa, làm giàu, chế tạo nhiên liệu
+hạt nhân hoặc tái chế nhiên liệu hạt nhân.
+      3. Tổ chức, cá nhân có vật liệu hạt nhân, vật liệu hạt nhân nguồn đã được
+miễn trừ thanh sát hạt nhân theo quy định tại khoản 2 Điều 52 Thông tư này phải
+khai báo theo Mẫu số 06/PLIX Phụ lục IX kèm theo Thông tư này trong các trường
+hợp sau đây:
+      a) Vật liệu được miễn trừ theo quy định tại Điều 37 Hiệp định Thanh sát;
+       b) Vật liệu được miễn trừ theo quy định tại điểm b Điều 36 Hiệp định Thanh
+sát, chưa ở dạng sử dụng cuối cùng cho mục đích phi hạt nhân và có lượng vượt
+các ngưỡng quy định tại Điều 37 Hiệp định Thanh sát.
+      Điều 57. Quy định về khai báo lần đầu, khai báo hằng năm và khai báo
+bổ sung theo yêu cầu của Cục An toàn bức xạ và hạt nhân
+      1. Khai báo lần đầu
+      a) Tổ chức, cá nhân thuộc đối tượng khai báo theo quy định tại Điều 56
+                                       54
+
+Thông tư này phải khai báo lần đầu cho Cục An toàn bức xạ và hạt nhân trong
+thời hạn 45 ngày kể từ ngày phát sinh nghĩa vụ khai báo, nếu nghĩa vụ này phát
+sinh từ ngày Thông tư này có hiệu lực;
+       b) Tổ chức, cá nhân có nghĩa vụ khai báo theo quy định tại Điều 56 Thông
+tư này từ trước ngày Thông tư này có hiệu lực nhưng chưa khai báo lần đầu phải
+gửi khai báo lần đầu cho Cục An toàn bức xạ và hạt nhân trong thời hạn 45 ngày
+kể từ ngày Thông tư này có hiệu lực.
+       2. Tổ chức, cá nhân dự kiến tiếp tục xử lý chất thải phóng xạ thuộc trường
+hợp quy định tại điểm đ khoản 1 Điều 56 Thông tư này phải gửi khai báo cho Cục
+An toàn bức xạ và hạt nhân chậm nhất 210 ngày trước ngày dự kiến thực hiện việc
+xử lý.
+      3. Khai báo hằng năm
+      Tổ chức, cá nhân thuộc đối tượng khai báo định kỳ theo quy định tại Điều
+56 Thông tư này phải gửi thông tin khai báo cập nhật của năm trước cho Cục An
+toàn bức xạ và hạt nhân trước ngày 31 tháng 01 hằng năm. Trường hợp thông tin
+không thay đổi so với lần khai báo trước, phải xác nhận bằng văn bản về việc
+không có thay đổi.
+      4. Khai báo bổ sung
+      Tổ chức, cá nhân thuộc đối tượng khai báo theo quy định tại Điều 55 và
+Điều 56 Thông tư này phải gửi khai báo bổ sung theo Mẫu số 09/PLIX Phụ lục
+IX kèm theo Thông tư này cho Cục An toàn bức xạ và hạt nhân trong thời hạn 15
+ngày kể từ ngày nhận được văn bản yêu cầu bổ sung của Cục An toàn bức xạ và
+hạt nhân.
+      5. Tổ chức, cá nhân có kế hoạch phát triển chu trình nhiên liệu hạt nhân,
+bao gồm kế hoạch nghiên cứu và triển khai liên quan đến chu trình nhiên liệu hạt
+nhân đã được cơ quan có thẩm quyền phê duyệt phải khai báo thông tin về kế
+hoạch trong mười năm tiếp theo thực hiện theo Mẫu số 08/PLIX Phụ lục IX kèm
+theo Thông tư này; gửi cùng khai báo lần đầu và cập nhật cùng khai báo hằng năm.
+
+                                 Chương VIII
+                         ĐIỀU KHOẢN THI HÀNH
+
+      Điều 58. Điều khoản chuyển tiếp
+      1. Đối với hoạt động bảo đảm an ninh hạt nhân tại cơ sở đang hoạt động
+trước ngày Thông tư này có hiệu lực:
+                                        55
+
+       a) Tổ chức, cá nhân có trách nhiệm rà soát, cập nhật kế hoạch bảo đảm an
+ninh hạt nhân, bổ sung, hoàn thiện các biện pháp bảo đảm an ninh hạt nhân trong
+thời hạn 12 tháng kể từ ngày Thông tư này có hiệu lực;
+       b) Trong quá trình rà soát, cập nhật, tổ chức, cá nhân tiếp tục thực hiện kế
+hoạch, duy trì các biện pháp bảo đảm an ninh hạt nhân hiện có và thực hiện các
+biện pháp bảo vệ bổ sung cần thiết, bảo đảm đáp ứng các yêu cầu về an ninh vật
+liệu hạt nhân, cơ sở hạt nhân theo pháp luật về năng lượng nguyên tử;
+       c) Trường hợp việc hoàn thiện biện pháp bảo đảm an ninh hạt nhân cần đầu
+tư, nâng cấp hệ thống kỹ thuật, trang thiết bị dẫn đến không thể hoàn thành trong
+thời hạn quy định tại điểm a khoản này, tổ chức, cá nhân phải báo cáo Cục An
+toàn bức xạ và hạt nhân lộ trình thực hiện cùng kế hoạch đã cập nhật và áp dụng
+biện pháp bảo vệ bổ sung trong thời gian thực hiện lộ trình.
+      2. Đối với hoạt động thanh sát hạt nhân:
+       a) Hồ sơ thông tin thiết kế, báo cáo kế toán hạt nhân, báo cáo, khai báo đã
+nộp; vùng cân bằng vật liệu, điểm đo then chốt, mã cơ sở đã được xác định; kết
+quả miễn trừ, hết trách nhiệm thanh sát hạt nhân đã được thông báo theo quy định
+tại các văn bản sau tiếp tục có giá trị sử dụng kể từ ngày Thông tư này có hiệu
+lực, bao gồm: Thông tư số 02/2011/TT-BKHCN ngày 16 tháng 3 năm 2011 của
+Bộ trưởng Bộ Khoa học và Công nghệ hướng dẫn thực hiện kiểm soát vật liệu hạt
+nhân, vật liệu hạt nhân nguồn; Thông tư số 25/2012/TT-BKHCN ngày 12 tháng
+12 năm 2012 của Bộ trưởng Bộ Khoa học và Công nghệ quy định danh mục và
+yêu cầu kiểm soát vật liệu và thiết bị trong chu trình nhiên liệu hạt nhân; Thông
+tư số 17/2013/TT-BKHCN ngày 30 tháng 7 năm 2013 của Bộ trưởng Bộ Khoa học
+và Công nghệ hướng dẫn thực hiện quy định về khai báo của Nghị định thư bổ
+sung của Hiệp định giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Cơ quan
+Năng lượng nguyên tử quốc tế về việc áp dụng thanh sát theo Hiệp ước Không
+phổ biến vũ khí hạt nhân;
+       b) Tổ chức, cá nhân không phải nộp lại hồ sơ, báo cáo, khai báo quy định
+tại điểm a khoản này. Kể từ ngày Thông tư này có hiệu lực, việc thực hiện chế độ
+báo cáo, khai báo cho các kỳ báo cáo, khai báo tiếp theo hoặc việc cập nhật, sửa
+đổi, bổ sung hồ sơ, thông tin quy định tại điểm a khoản này được thực hiện theo
+quy định của Thông tư này.
+      Điều 59. Điều khoản thi hành
+      1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 3 năm 2027.
+                                               56
+
+     2. Thông tư này thay thế các Thông tư sau của Bộ trưởng Bộ Khoa học và
+Công nghệ:
+      a) Thông tư số 02/2011/TT-BKHCN ngày 16 tháng 3 năm 2011 hướng dẫn
+thực hiện kiểm soát vật liệu hạt nhân, vật liệu hạt nhân nguồn;
+      b) Thông tư số 25/2012/TT-BKHCN ngày 12 tháng 12 năm 2012 quy định
+danh mục và yêu cầu kiểm soát vật liệu và thiết bị trong chu trình nhiên liệu hạt
+nhân;
+      c) Thông tư số 17/2013/TT-BKHCN ngày 30 tháng 7 năm 2013 hướng dẫn
+thực hiện quy định về khai báo của Nghị định thư bổ sung của Hiệp định giữa
+nước Cộng hòa xã hội chủ nghĩa Việt Nam và Cơ quan Năng lượng nguyên tử
+quốc tế về việc áp dụng thanh sát theo Hiệp ước Không phổ biến vũ khí hạt nhân.
+       3. Cục An toàn bức xạ và hạt nhân có trách nhiệm hướng dẫn, đôn đốc và
+kiểm tra việc thực hiện Thông tư này; trao đổi thông tin về thực hiện thanh sát hạt
+nhân với các cơ quan có thẩm quyền về phòng, chống phổ biến vũ khí hủy diệt
+hàng loạt, kiểm soát xuất khẩu, nhập khẩu và kiểm soát hàng hóa thương mại
+chiến lược.
+      4. Trường hợp văn bản quy phạm pháp luật được dẫn chiếu tại Thông tư
+này được sửa đổi, bổ sung hoặc thay thế thì áp dụng theo văn bản sửa đổi, bổ sung
+hoặc thay thế.
+      5. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, cơ quan, tổ
+chức, cá nhân phản ánh bằng văn bản về Bộ Khoa học và Công nghệ để được
+hướng dẫn hoặc xem xét, giải quyết./.
+
+  Nơi nhận:                                                     BỘ TRƯỞNG
+  - Thủ tướng, các Phó Thủ tướng Chính phủ;
+  - Văn phòng Trung ương và các Ban của Đảng;
+  - Văn phòng Tổng Bí thư;
+  - Văn phòng Quốc hội;
+  - Văn phòng Chủ tịch nước;
+  - Các Bộ, cơ quan ngang Bộ;
+  - Tòa án nhân dân tối cao;
+  - Viện kiểm sát nhân dân tối cao;
+  - Kiểm toán Nhà nước;
+  - Mặt trận Tổ quốc Việt Nam và cơ quan Trung ương của các
+                                                                Vũ Hải Quân
+  tổ chức chính trị - xã hội;
+  - UBND, Sở KH&CN các tỉnh, thành phố trực thuộc TW;
+  - Cơ quan Trung ương của các đoàn thể;
+  - Cục Kiểm tra văn bản và Tổ chức thi hành pháp luật (BTP);
+  - Công báo, Cổng Thông tin điện tử Chính phủ;
+  - Bộ Khoa học và Công nghệ: Bộ trưởng và các Thứ trưởng;
+  các cơ quan, đơn vị thuộc Bộ, Cổng Thông tin điện tử Bộ;
+  - Lưu: VT, ATBXHN (5b).
+57
+

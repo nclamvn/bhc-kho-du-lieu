@@ -1,0 +1,625 @@
+               Người ký: CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ
+               Email: [EMAIL]
+               Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+               Thời gian ký: 21.12.2026 16:24:36 +07:00
+
+
+
+
+BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG                                           CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+                                                                                Độc lập - Tự do - Hạnh phúc
+   Số: 79         /2026/TT-BNNMT                                              Hà Nội, ngày 01 tháng 12năm 2026
+
+                                    THÔNG TƯ
+            Quy định kiến trúc dữ liệu, khung quản trị, quản lý dữ liệu và
+                     từ điển dữ liệu lĩnh vực chăn nuôi và thú y
+
+         Căn cứ Luật Chăn nuôi số 32/2018/QH14 được sửa đổi, bổ sung bởi Luật
+   số 146/2025/QH15 và Luật số 21/2026/QH16;
+         Căn cứ Luật Thú y số 79/2015/QH13 được sửa đổi, bổ sung bởi Luật số
+   146/2025/QH15 và Luật số 21/2026/QH16;
+         Căn cứ Luật Giao dịch điện tử số 20/2023/QH15 được sửa đổi, bổ sung bởi
+   Luật số 60/2024/QH15, Luật số 116/2025/QH15 và Luật số 148/2025/QH15;
+         Căn cứ Luật Dữ liệu số 60/2024/QH15 được sửa đổi, bổ sung bởi Luật số
+   116/2025/QH15;
+         Căn cứ Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15;
+         Căn cứ Luật An ninh mạng số 116/2025/QH15;
+        Căn cứ Nghị định số 355/2026/NĐ-CP của Chính phủ quy định chức năng,
+   nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Môi trường;
+         Căn cứ Nghị định số 165/2025/NĐ-CP của Chính phủ quy định chi tiết một
+   số điều và biện pháp thi hành Luật Dữ liệu;
+          Căn cứ Nghị định số 194/2025/NĐ-CP của Chính phủ quy định chi tiết một
+   số điều của Luật Giao dịch điện tử về cơ sở dữ liệu quốc gia, kết nối và chia sẻ
+   dữ liệu, dữ liệu mở phục vụ giao dịch điện tử của cơ quan nhà nước;
+         Căn cứ Nghị định số 278/2025/NĐ-CP của Chính phủ quy định về kết nối,
+   chia sẻ dữ liệu bắt buộc giữa các cơ quan thuộc hệ thống chính trị;
+         Theo đề nghị của Cục trưởng Cục Chăn nuôi và Thú y;
+         Bộ trưởng Bộ Nông nghiệp và Môi trường ban hành Thông tư quy định kiến
+   trúc dữ liệu, khung quản trị, quản lý dữ liệu và từ điển dữ liệu lĩnh vực chăn nuôi
+   và thú y.
+                                                                   Chương I
+                                                   QUY ĐỊNH CHUNG
+         Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
+         1. Phạm vi điều chỉnh
+                                          2
+      Thông tư này quy định kiến trúc dữ liệu, khung quản trị, quản lý dữ liệu, từ
+điển dữ liệu và việc thu thập, tạo lập, cập nhật, lưu trữ, kết nối, chia sẻ, khai thác,
+sử dụng dữ liệu lĩnh vực chăn nuôi và thú y.
+      2. Đối tượng áp dụng
+      Thông tư này áp dụng đối với cơ quan quản lý nhà nước, tổ chức, cá nhân
+có hoạt động liên quan đến quy định tại khoản 1 Điều này.
+      Điều 2. Giải thích từ ngữ
+       1. Dữ liệu lĩnh vực chăn nuôi và thú y là tập hợp thông tin về các đối tượng,
+hoạt động và kết quả hoạt động, số liệu, hình ảnh, bản đồ, tài liệu và các dạng
+thông tin số khác được thu thập, tạo lập, cập nhật, lưu trữ, kết nối, chia sẻ, khai
+thác, sử dụng trong lĩnh vực chăn nuôi và thú y.
+      2. Cơ sở dữ liệu lĩnh vực chăn nuôi và thú y là tập hợp dữ liệu được tổ chức,
+sắp xếp, liên kết thống nhất để phục vụ quản lý nhà nước, chỉ đạo, điều hành, cung
+cấp dịch vụ công, kết nối, chia sẻ, khai thác và sử dụng dữ liệu trong lĩnh vực
+chăn nuôi và thú y.
+       3. Hệ thống thông tin lĩnh vực chăn nuôi và thú y là tập hợp phần cứng,
+phần mềm, cơ sở dữ liệu được thiết lập, vận hành để quản lý, tích hợp, phân tích,
+xử lý, cung cấp thông tin trong lĩnh vực chăn nuôi và thú y.
+       4. Từ điển dữ liệu lĩnh vực chăn nuôi và thú y là tập hợp có hệ thống mô tả
+chi tiết về tên dữ liệu, trường thông tin, kiểu dữ liệu, độ dài, mối quan hệ, mã từ
+vựng được sử dụng thống nhất trong quá trình tạo lập, cập nhật, lưu trữ, kết nối,
+chia sẻ, khai thác, sử dụng, đồng bộ dữ liệu lĩnh vực chăn nuôi và thú y.
+     5. Lớp dữ liệu là nhóm dữ liệu được phân chia theo vai trò, mức độ xử lý
+và mục đích sử dụng trong kiến trúc dữ liệu lĩnh vực chăn nuôi và thú y, gồm:
+      a) Lớp siêu dữ liệu (SDL) là lớp dữ liệu đặc tả, dùng để mô tả, quản trị các
+lớp dữ liệu khác;
+       b) Lớp dữ liệu gốc (DLG) là lớp dữ liệu được lưu giữ nguyên trạng như khi
+tạo lập, thu nhận, không chỉnh sửa trực tiếp;
+      c) Lớp dữ liệu danh mục dùng chung (DM) là lớp dữ liệu gồm các bảng mã,
+danh mục dùng chung do cơ quan nhà nước có thẩm quyền ban hành, dùng để
+chuẩn hóa giá trị dữ liệu và đối soát giữa các hệ thống;
+      d) Lớp dữ liệu chủ (DLC) là lớp dữ liệu mô tả đối tượng quản lý chủ yếu,
+có mã định danh duy nhất, làm cơ sở tham chiếu, liên kết và đồng bộ dữ liệu;
+      đ) Lớp dữ liệu giao dịch (GD) là lớp dữ liệu ghi nhận hồ sơ, thủ tục và biến
+động nghiệp vụ theo thời gian;
+       e) Lớp dữ liệu tổng hợp và phân tích (TH) là lớp dữ liệu được tổng hợp, xử
+lý từ các lớp dữ liệu khác, phục vụ báo cáo, thống kê và phân tích điều hành;
+                                        3
+      g) Lớp dữ liệu mở (MO) là lớp dữ liệu được công bố, cung cấp để cơ quan,
+tổ chức, cá nhân khai thác, sử dụng theo quy định của pháp luật.
+      6. Từ viết tắt, thuật ngữ kỹ thuật và thuật ngữ nghiệp vụ dữ liệu khác được
+quy định tại Phụ lục I ban hành kèm theo Thông tư này.
+      Điều 3. Nguyên tắc
+       1. Quản trị, quản lý dữ liệu lĩnh vực chăn nuôi và thú y bảo đảm thống nhất
+từ trung ương tới địa phương, tuân thủ khung kiến trúc dữ liệu quốc gia, khung
+quản trị, quản lý dữ liệu quốc gia, từ điển dữ liệu dùng chung.
+      2. Việc thu thập, tạo lập, cập nhật, lưu trữ, kết nối, chia sẻ, khai thác, sử
+dụng dữ liệu lĩnh vực chăn nuôi và thú y thực hiện theo quy định của pháp luật.
+      3. Dữ liệu lĩnh vực chăn nuôi và thú y được tạo lập một lần tại nguồn, cập
+nhật khi phát sinh thay đổi, không thu thập lại dữ liệu đã có trong cơ sở dữ liệu
+được kết nối, chia sẻ.
+      4. Hoạt động kết nối, chia sẻ, khai thác, sử dụng dữ liệu lĩnh vực chăn nuôi
+và thú y phải bảo đảm an ninh, an toàn và đúng phạm vi, mục đích, quyền được
+cấp.
+      5. Cơ quan, đơn vị, tổ chức, cá nhân được giao quản lý dữ liệu lĩnh vực
+chăn nuôi và thú y chịu trách nhiệm thu thập, cập nhật dữ liệu kịp thời, đầy đủ,
+đáp ứng yêu cầu về chất lượng dữ liệu thuộc phạm vi quản lý.
+       6. Yêu cầu bảo đảm an ninh mạng, an toàn thông tin và bảo vệ dữ liệu cá
+nhân được tích hợp ngay từ khâu thiết kế và xuyên suốt vòng đời hệ thống thông
+tin, cơ sở dữ liệu lĩnh vực chăn nuôi và thú y.
+                                   Chương II
+                            KIẾN TRÚC DỮ LIỆU
+      Điều 4. Sơ đồ kiến trúc dữ liệu
+       Sơ đồ kiến trúc tổng thể dữ liệu lĩnh vực chăn nuôi và thú y theo quy định
+tại Phụ lục II ban hành kèm theo Thông tư này.
+      Điều 5. Thành phần dữ liệu
+      1. Dữ liệu thuộc tính lĩnh vực chăn nuôi và thú y gồm:
+       a) Dữ liệu về giống vật nuôi, sản phẩm giống vật nuôi và nguồn gen giống
+vật nuôi: các danh mục giống vật nuôi theo quy định của pháp luật về chăn nuôi;
+tổ chức, cá nhân lưu giữ, sản xuất, mua bán, xuất khẩu, nhập khẩu, trao đổi quốc
+tế; tiêu chuẩn công bố áp dụng; bảo tồn, khai thác, phát triển nguồn gen; khảo
+nghiệm, kiểm định, công nhận dòng, giống vật nuôi mới; thụ tinh nhân tạo, cấy
+truyền phôi; kiểm tra, giám sát;
+      b) Dữ liệu về thức ăn chăn nuôi và thuốc thú y: sản phẩm, nguyên liệu và
+các danh mục được phép sử dụng, cấm sử dụng; thuốc, nguyên liệu làm thuốc có
+                                         4
+chứa chất ma túy, tiền chất theo quy định pháp luật; sản phẩm thức ăn chăn nuôi
+đã công bố; danh sách thuốc thú y được lưu hành tại Việt Nam; cơ sở sản xuất,
+buôn bán, nhập khẩu và giấy chứng nhận đủ điều kiện; khảo nghiệm, kiểm
+nghiệm, thu hồi, tiêu hủy; mức độ rủi ro sản phẩm; tổ chức thử nghiệm, chứng
+nhận, khảo nghiệm, kiểm nghiệm được chỉ định;
+      c) Dữ liệu về môi trường chăn nuôi: sản phẩm xử lý chất thải chăn nuôi và
+danh mục hóa chất, chế phẩm sinh học, vi sinh vật được phép sử dụng; quản lý,
+xử lý, sử dụng chất thải chăn nuôi; quan trắc, cảnh báo môi trường chăn nuôi;
+kiểm kê, giảm nhẹ phát thải khí nhà kính trong chăn nuôi;
+       d) Dữ liệu về phòng, chống dịch bệnh động vật: các danh mục bệnh động
+vật trên cạn và động vật thủy sản theo quy định của pháp luật về thú y; khai báo,
+chẩn đoán, xét nghiệm, điều tra dịch tễ; ổ dịch, vùng có dịch, vùng bị dịch uy hiếp,
+vùng đệm; công bố dịch, công bố hết dịch; phòng bệnh bằng vắc-xin, giám sát
+dịch bệnh; vùng, cơ sở an toàn dịch bệnh động vật; thiệt hại do dịch bệnh động
+vật và chính sách hỗ trợ; dự báo, cảnh báo, đánh giá nguy cơ dịch bệnh;
+       đ) Dữ liệu về kiểm dịch động vật, sản phẩm động vật: các danh mục kiểm
+dịch theo quy định của pháp luật về thú y; quốc gia, vùng lãnh thổ, cơ sở nước
+ngoài đã đăng ký xuất khẩu thực phẩm có nguồn gốc động vật, thủy sản vào Việt
+Nam; kiểm dịch vận chuyển ra khỏi địa bàn cấp tỉnh, xuất khẩu, nhập khẩu, quá
+cảnh và các hình thức khác theo quy định của pháp luật về thú y; trạm kiểm dịch
+động vật, kiểm dịch viên động vật; vận chuyển mẫu bệnh phẩm; tạm ngừng, cấm
+xuất khẩu, nhập khẩu;
+      e) Dữ liệu về chăn nuôi, truy xuất nguồn gốc sản phẩm chăn nuôi: cơ sở
+chăn nuôi, mã số định danh, kê khai hoạt động chăn nuôi, chăn nuôi trang trại,
+chăn nuôi nông hộ; danh mục động vật khác được phép chăn nuôi; cơ sở thu gom,
+giết mổ, sơ chế, chế biến, bảo quản, kinh doanh sản phẩm chăn nuôi; kiểm soát
+giết mổ, kiểm tra vệ sinh thú y; chứng nhận thực hành chăn nuôi tốt hoặc tương
+đương, chăn nuôi hữu cơ, an toàn sinh học; truy xuất nguồn gốc; kiểm tra, giám
+sát;
+       g) Dữ liệu xử phạt vi phạm hành chính về chăn nuôi và thú y, được kết nối,
+chia sẻ với Cơ sở dữ liệu quốc gia về xử lý vi phạm hành chính;
+       h) Dữ liệu khác phục vụ quản lý, điều hành lĩnh vực chăn nuôi và thú y
+chưa quy định từ điểm a đến điểm g khoản này: tiến bộ kỹ thuật, chuyển giao công
+nghệ; hành nghề thú y; đào tạo, tập huấn; hợp tác quốc tế; danh mục dùng chung
+của lĩnh vực; dữ liệu phát sinh khác;
+       i) Dữ liệu kết nối liên ngành: dữ liệu dùng chung quốc gia và dữ liệu kế
+thừa từ các lĩnh vực chuyên môn khác phục vụ quản lý nhà nước về chăn nuôi và
+thú y, được kết nối, chia sẻ từ cơ sở dữ liệu của các bộ, ngành có liên quan.
+                                        5
+       2. Dữ liệu không gian lĩnh vực chăn nuôi và thú y, gồm: bản đồ, vị trí địa
+lý lĩnh vực chăn nuôi và thú y. Dữ liệu không gian được xây dựng, cập nhật theo
+Hệ quy chiếu và hệ tọa độ quốc gia VN-2000 theo quy định của pháp luật.
+       3. Dữ liệu phi cấu trúc lĩnh vực chăn nuôi và thú y bao gồm: hình ảnh,
+video, âm thanh; dữ liệu trao đổi qua dịch vụ số, hồ sơ, tài liệu, văn bản điện tử
+về lĩnh vực chăn nuôi và thú y.
+      Điều 6. Danh mục dữ liệu
+       1. Danh mục dữ liệu lĩnh vực chăn nuôi và thú y được xác định theo các
+lớp dữ liệu cơ bản, gồm: dữ liệu gốc, dữ liệu danh mục dùng chung, dữ liệu chủ,
+dữ liệu mở thuộc các nhóm dữ liệu lĩnh vực chăn nuôi và thú y. Bốn lớp dữ liệu
+lập danh mục quy định tại khoản này không thay thế mô hình bảy lớp dữ liệu quy
+định tại Điều 17 Thông tư này.
+      2. Danh mục tập dữ liệu lĩnh vực chăn nuôi và thú y được quy định tại Phụ
+lục VIII ban hành kèm theo Thông tư này.
+      Điều 7. Mô hình dữ liệu
+      1. Mô hình dữ liệu tham chiếu
+        a) Mô hình dữ liệu tham chiếu (DRM) mô tả khái quát về mối quan hệ giữa
+các lớp và các nhóm dữ liệu, cách phân chia và tổ chức các lớp, nhóm dữ liệu,
+được sử dụng để xác định, xây dựng và tổ chức dữ liệu. Mô hình dữ liệu tham
+chiếu không phải là dữ liệu tham chiếu dùng để phân loại, đối chiếu, chuẩn hóa
+giá trị của dữ liệu khác;
+       b) Mã định danh là thành phần cốt lõi của mô hình dữ liệu. Mỗi thực thể dữ
+liệu phải có mã định danh, mối quan hệ và quy tắc hợp lệ theo quy định trong từ
+điển dữ liệu. Trường hợp đối tượng đã có mã định danh quốc gia, mã định danh
+dùng chung hoặc mã định danh do cơ quan có thẩm quyền quy định thì phải sử
+dụng mã đó để liên kết, đồng bộ, không cấp mã trùng lặp. Mã định danh phải bảo
+đảm ổn định trong vòng đời dữ liệu và khả năng truy xuất lịch sử; khi mã thay đổi
+hoặc hợp nhất phải lưu lịch sử đối chiếu giữa mã cũ và mã mới;
+       c) Sơ đồ mô hình dữ liệu tham chiếu lĩnh vực chăn nuôi và thú y được quy
+định tại Phụ lục III ban hành kèm theo Thông tư này.
+      2. Mô hình dữ liệu mức khái niệm
+       a) Mô hình dữ liệu mức khái niệm mô tả các kiểu thực thể dữ liệu chính và
+mối quan hệ giữa các kiểu thực thể theo các nhóm dữ liệu lĩnh vực chăn nuôi và
+thú y, làm cơ sở để xây dựng mô hình dữ liệu mức logic;
+       b) Mô hình dữ liệu mức khái niệm lĩnh vực chăn nuôi và thú y được quy
+định tại Phụ lục IV ban hành kèm theo Thông tư này.
+      3. Mô hình dữ liệu mức logic
+                                         6
+       a) Mô hình dữ liệu mức logic độc lập với hệ quản trị cơ sở dữ liệu, mô tả
+các bảng dữ liệu, trường thông tin, kiểu dữ liệu, khóa chính, khóa ngoại, khóa duy
+nhất và quan hệ giữa các thực thể theo các nhóm dữ liệu lĩnh vực chăn nuôi và
+thú y; là căn cứ chuẩn hóa cấu trúc dữ liệu phục vụ tạo lập, thu thập, cập nhật, lưu
+trữ, kết nối, tích hợp và khai thác, sử dụng dữ liệu;
+       b) Mô hình dữ liệu mức logic lĩnh vực chăn nuôi và thú y được quy định
+tại Phụ lục V ban hành kèm theo Thông tư này.
+      Điều 8. Mô hình nghiệp vụ và mô hình ứng dụng
+      1. Mô hình nghiệp vụ
+      a) Mô hình nghiệp vụ mô tả chức năng quản lý nhà nước, quy trình nghiệp
+vụ chủ yếu, đối tượng quản lý chính, hồ sơ, tài liệu, kết quả và báo cáo được tiếp
+nhận hoặc hình thành, luồng dữ liệu và liên kết với ứng dụng, chỉ số theo dõi
+nghiệp vụ theo các nhóm dữ liệu lĩnh vực chăn nuôi và thú y;
+      b) Mô hình nghiệp vụ lĩnh vực chăn nuôi và thú y được quy định tại Phụ
+lục VI ban hành kèm theo Thông tư này.
+      2. Mô hình ứng dụng
+       a) Mô hình ứng dụng mô tả cấu trúc, chức năng, mối quan hệ tương tác,
+tích hợp và danh mục hệ thống thông tin, phần mềm, nền tảng, dịch vụ số, thành
+phần tích hợp, thành phần phân tích và công cụ khai thác dữ liệu phục vụ quản lý
+nhà nước, chỉ đạo, điều hành, tác nghiệp chuyên ngành, cung cấp dịch vụ công và
+chia sẻ dữ liệu trong lĩnh vực chăn nuôi và thú y;
+      b) Mô hình ứng dụng lĩnh vực chăn nuôi và thú y được quy định tại Phụ lục
+VII ban hành kèm theo Thông tư này.
+     Điều 9. Mô hình triển khai kiến trúc dữ liệu và hạ tầng kỹ thuật dùng
+chung
+       1. Mô hình triển khai kiến trúc dữ liệu lĩnh vực chăn nuôi và thú y được
+thiết kế, vận hành theo quy định của Bộ Nông nghiệp và Môi trường về khung
+kiến trúc dữ liệu.
+       2. Hạ tầng kỹ thuật dùng chung lĩnh vực chăn nuôi và thú y được triển khai
+trên hạ tầng kỹ thuật của Bộ Nông nghiệp và Môi trường, Trung tâm dữ liệu quốc
+gia hoặc hạ tầng kỹ thuật khác đáp ứng yêu cầu quản lý dữ liệu.
+      3. Sơ đồ mô hình triển khai kiến trúc dữ liệu và hạ tầng dùng chung theo
+quy định tại Phụ lục IX ban hành kèm theo Thông tư này.
+                                         7
+                                   Chương III
+                 KHUNG QUẢN TRỊ, QUẢN LÝ DỮ LIỆU
+      Điều 10. Tổ chức quản trị, quản lý dữ liệu
+       1. Khung quản trị, quản lý dữ liệu bao gồm: nguyên tắc, quy chế, quy trình,
+tổ chức, thẩm quyền và trách nhiệm quản trị, quản lý dữ liệu; bảo đảm việc thu
+thập, cập nhật, lưu trữ, kết nối, chia sẻ, khai thác và sử dụng dữ liệu được thực
+hiện thống nhất, hiệu quả và an toàn.
+       2. Khung quản trị, quản lý dữ liệu lĩnh vực chăn nuôi và thú y được quy
+định tại Phụ lục X ban hành kèm theo Thông tư này.
+      3. Tổ chức quản trị, quản lý dữ liệu
+      a) Cục Chăn nuôi và Thú y là đơn vị được Bộ giao quản lý dữ liệu lĩnh vực
+chăn nuôi và thú y, chủ trì, phối hợp với Cục Chuyển đổi số và các cơ quan có
+thẩm quyền liên quan tổ chức tạo lập, thu thập, cập nhật, lưu trữ, kết nối, chia sẻ,
+khai thác, sử dụng, chuyển đổi, chuẩn hóa dữ liệu lĩnh vực chăn nuôi và thú y
+thuộc phạm vi quản lý; quản trị, quản lý dữ liệu và hướng dẫn kỹ thuật về các hoạt
+động này theo quy định tại Thông tư này;
+      b) Sở Nông nghiệp và Môi trường tổ chức quản trị, quản lý dữ liệu lĩnh vực
+chăn nuôi và thú y thuộc phạm vi quản lý tại địa phương; tổ chức tạo lập, thu thập,
+cập nhật, kết nối, đồng bộ và chia sẻ dữ liệu này với cơ sở dữ liệu lĩnh vực chăn
+nuôi và thú y ở trung ương;
+      c) Cơ quan quản lý chuyên ngành chăn nuôi và thú y cấp tỉnh hoặc cơ quan,
+đơn vị được giao thực hiện nhiệm vụ quản lý chuyên ngành, quản lý dữ liệu lĩnh
+vực chăn nuôi và thú y tại địa phương trực tiếp tạo lập, thu thập, cập nhật, khai
+thác dữ liệu và chịu trách nhiệm về chất lượng dữ liệu được giao quản lý;
+       d) Ủy ban nhân dân cấp xã tổ chức tạo lập, thu thập, cập nhật, cung cấp dữ
+liệu theo phạm vi quản lý;
+      đ) Trách nhiệm quản trị, quản lý dữ liệu theo từng cấp, từng đơn vị và tổ
+chức, cá nhân liên quan được quy định tại Phụ lục XI ban hành kèm theo Thông
+tư này.
+      Điều 11. Quản lý chất lượng và vòng đời dữ liệu
+      1. Việc quản lý chất lượng và vòng đời dữ liệu bảo đảm tính chính xác,
+đúng quy định, toàn vẹn, đầy đủ, cập nhật kịp thời, nhất quán và có khả năng truy
+xuất nguồn gốc.
+      2. Quy trình quản lý vòng đời dữ liệu được quy định tại Phụ lục XII ban
+hành kèm theo Thông tư này.
+                                        8
+      Điều 12. Đánh giá hiệu suất dữ liệu
+      1. Hiệu suất dữ liệu lĩnh vực chăn nuôi và thú y được đánh giá bằng bộ chỉ
+số đo lường chất lượng, mức độ đầy đủ, khả năng đáp ứng yêu cầu khai thác và
+mức độ tái sử dụng dữ liệu.
+       2. Cơ quan, đơn vị quản lý dữ liệu tổ chức đánh giá hiệu suất dữ liệu được
+giao quản lý; kết quả đánh giá là căn cứ để rà soát chất lượng dữ liệu, đề xuất lộ
+trình chuẩn hóa, kết nối, chia sẻ và công bố dữ liệu mở.
+       3. Bảng đánh giá chỉ số hiệu suất dữ liệu và lộ trình triển khai được quy
+định tại Phụ lục XIII ban hành kèm theo Thông tư này.
+      Điều 13. Quản lý an ninh, an toàn dữ liệu
+       1. Việc bảo đảm an ninh, an toàn dữ liệu lĩnh vực chăn nuôi và thú y thực
+hiện theo quy định của pháp luật về an toàn thông tin mạng, an ninh mạng, bảo vệ
+bí mật nhà nước và bảo vệ dữ liệu cá nhân:
+       a) Cơ quan, tổ chức quản lý, vận hành dữ liệu thực hiện phân loại dữ liệu
+và phân quyền khai thác theo yêu cầu nghiệp vụ đối với dữ liệu được giao quản
+lý; kịp thời thông báo và phối hợp với đơn vị có chức năng vận hành hạ tầng kỹ
+thuật, bảo đảm an toàn thông tin mạng, an ninh mạng khi phát hiện dấu hiệu, nguy
+cơ mất an toàn hoặc sự cố dữ liệu;
+       b) Cơ quan, đơn vị được giao chức năng vận hành hạ tầng kỹ thuật, bảo
+đảm an toàn thông tin mạng, an ninh mạng thực hiện kiểm soát truy cập hệ thống,
+mã hóa dữ liệu theo yêu cầu bảo vệ, ghi nhật ký, giám sát, cảnh báo rủi ro, sao
+lưu, khôi phục và bảo đảm hoạt động liên tục của hệ thống; khi phát hiện hoặc
+nhận được thông báo về nguy cơ mất an toàn, sự cố, kịp thời thông báo cho đầu
+mối các bên kết nối bị ảnh hưởng và chủ trì cô lập, tạm ngừng kết nối khi cần
+thiết, ứng cứu, khắc phục, khôi phục và ghi nhận sự cố theo quy định của pháp
+luật về an toàn thông tin mạng, an ninh mạng.
+       2. Dữ liệu lĩnh vực chăn nuôi và thú y thuộc danh mục bí mật nhà nước, dữ
+liệu cá nhân nhạy cảm, dữ liệu cốt lõi, dữ liệu quan trọng áp dụng biện pháp bảo
+vệ tương ứng trong toàn bộ vòng đời dữ liệu theo quy định của pháp luật. Việc xử
+lý dữ liệu cá nhân phải thực hiện bảo vệ dữ liệu cá nhân và lập, lưu giữ hồ sơ đánh
+giá tác động xử lý dữ liệu cá nhân theo quy định của pháp luật.
+      Điều 14. Chuyển đổi và chuẩn hóa dữ liệu từ hệ thống lịch sử
+      1. Nguyên tắc chuyển đổi
+       a) Bảo đảm tính kế thừa, liên tục của hoạt động nghiệp vụ trong suốt quá
+trình chuyển đổi;
+      b) Ưu tiên bảo toàn dữ liệu lịch sử có giá trị; bảo đảm tính toàn vẹn, chính
+xác, đầy đủ, cập nhật kịp thời, nhất quán và khả năng truy xuất sau chuyển đổi;
+      c) Tuân thủ các chuẩn dữ liệu, cấu trúc và từ điển dữ liệu đã được ban hành.
+                                         9
+       2. Các bước chuyển đổi và chuẩn hóa
+       a) Bước 1: Đánh giá, phân loại hệ thống lịch sử;
+       b) Bước 2: Phân tích dữ liệu lịch sử;
+       c) Bước 3: Thiết kế phương án chuyển đổi, chuẩn hóa;
+       d) Bước 4: Xây dựng và kiểm thử chuyển đổi, chuẩn hóa;
+       đ) Bước 5: Triển khai chuyển đổi, chuẩn hóa chính thức;
+       e) Bước 6: Vận hành song song và chuyển đổi hoàn tất.
+       3. Lộ trình chuyển đổi và chuẩn hóa
+       a) Giai đoạn 1: Hoàn thành đánh giá, phân loại hệ thống, phân tích dữ liệu
+lịch sử; lập kế hoạch chuyển đổi, chuẩn hóa;
+       b) Giai đoạn 2: Thực hiện chuyển đổi, chuẩn hóa dữ liệu;
+      c) Giai đoạn 3: Đánh giá chất lượng dữ liệu sau chuyển đổi, chuẩn hóa; tích
+hợp dữ liệu vào hệ thống mới; kết thúc vận hành song song, ngừng khai thác hệ
+thống cũ.
+       4. Trách nhiệm xây dựng và duyệt phương án chuyển đổi, chuẩn hóa dữ
+liệu
+       a) Cơ quan, đơn vị được giao nhiệm vụ tạo lập, vận hành hệ thống thông
+tin, cơ sở dữ liệu tổ chức đánh giá, phân tích hệ thống lịch sử, phân tích dữ liệu
+và xây dựng phương án chuyển đổi, chuẩn hóa;
+     b) Cơ quan chủ quản hệ thống thông tin, cơ sở dữ liệu có trách nhiệm duyệt
+phương án chuyển đổi, chuẩn hóa dữ liệu.
+       5. Xử lý đối với dữ liệu không thể chuyển đổi
+       a) Đối với dữ liệu có cấu trúc, định dạng không thể ánh xạ trực tiếp sang
+cấu trúc chuẩn, đơn vị quản lý dữ liệu đề xuất phương án xử lý để cơ quan chủ
+quản hệ thống thông tin, cơ sở dữ liệu xem xét, quyết định;
+       b) Đối với dữ liệu lịch sử thiếu thông tin cốt lõi hoặc có sai lệch không thể
+khắc phục, đơn vị quản lý dữ liệu lập danh mục, đánh giá mức độ ảnh hưởng và
+báo cáo cơ quan chủ quản hệ thống thông tin, cơ sở dữ liệu quyết định phương án
+xử lý; không tự ý sửa, xóa hoặc hủy dữ liệu.
+       6. Lưu trữ và bảo vệ dữ liệu lịch sử
+      a) Dữ liệu lịch sử được cơ quan quản lý dữ liệu lưu trữ đầy đủ, bảo đảm
+khả năng truy cập, phục vụ tra cứu, kiểm tra, đối soát dữ liệu;
+      b) Hệ thống cũ sau khi ngừng vận hành phải được bảo quản an toàn, sao
+lưu và có khả năng khôi phục trong thời hạn lưu trữ theo quy định của pháp luật
+nếu còn giá trị pháp lý hoặc phục vụ yêu cầu nghiệp vụ;
+                                        10
+       c) Việc xóa, hủy dữ liệu lịch sử phải tuân thủ quy trình quản lý vòng đời dữ
+liệu, pháp luật về lưu trữ và quy định pháp luật có liên quan.
+      7. Kiểm tra, đánh giá chất lượng dữ liệu sau chuyển đổi
+      a) Cơ quan quản lý dữ liệu kiểm tra, đánh giá chất lượng dữ liệu sau chuyển
+đổi về tính đầy đủ, chính xác, toàn vẹn, khả năng truy xuất nguồn gốc và giá trị
+sử dụng; giá trị pháp lý của dữ liệu sau chuyển đổi được xác định theo quy định
+của pháp luật;
+       b) Chỉ ngừng vận hành hệ thống cũ sau khi dữ liệu chuyển đổi được đánh
+giá, đồng bộ và có phương án bảo đảm hoạt động nghiệp vụ liên tục.
+       8. Đối với hệ thống thông tin, cơ sở dữ liệu lĩnh vực chăn nuôi và thú y đã
+được xây dựng, vận hành theo quy định kỹ thuật của Bộ Nông nghiệp và Môi
+trường ban hành trước ngày Thông tư này có hiệu lực thi hành, cơ quan, tổ chức
+quản lý, vận hành hệ thống, cơ sở dữ liệu thực hiện rà soát, đối chiếu để kế thừa
+các nội dung kỹ thuật, thành phần dữ liệu, danh mục, trường thông tin, siêu dữ
+liệu và phương thức kết nối còn phù hợp; tổ chức ánh xạ, bổ sung, chuẩn hóa các
+nội dung chưa thống nhất theo phương án và lộ trình quy định tại khoản 2, khoản
+3, khoản 4 Điều này, bảo đảm tính liên tục, khả năng liên thông, hiệu quả đầu tư
+và không xây dựng trùng lặp hệ thống.
+                                   Chương IV
+    TỪ ĐIỂN DỮ LIỆU VÀ MÔ HÌNH CẤU TRÚC CƠ SỞ DỮ LIỆU
+      Điều 15. Sơ đồ và cấu trúc từ điển dữ liệu lĩnh vực chăn nuôi và thú y
+       1. Sơ đồ tổng quát từ điển dữ liệu lĩnh vực chăn nuôi và thú y được quy
+định tại Phụ lục XIV ban hành kèm theo Thông tư này.
+       2. Cấu trúc từ điển dữ liệu lĩnh vực chăn nuôi và thú y bao gồm tối thiểu
+các thông tin: Mã từ vựng; mã thực thể cha; tên thực thể hoặc bảng dữ liệu; tên
+trường nghiệp vụ; tên trường vật lý; loại dữ liệu; kiểu dữ liệu kỹ thuật; độ dài tối
+đa; tính chất khóa; mối quan hệ; bảng danh mục tham chiếu đối với khóa ngoại;
+mô tả và quy tắc hợp lệ; mức độ chia sẻ; phiên bản và trạng thái.
+      Điều 16. Bảng từ điển dữ liệu lĩnh vực chăn nuôi và thú y
+      1. Bảng từ điển dữ liệu lĩnh vực chăn nuôi và thú y chuẩn hóa toàn bộ các
+trường thông tin theo quy định tại Phụ lục XV ban hành kèm theo Thông tư này.
+      2. Từ điển dữ liệu lĩnh vực chăn nuôi và thú y được đăng ký tích hợp vào
+Hệ thống từ điển dữ liệu dùng chung quốc gia theo quy định.
+      Điều 17. Mô hình và cấu trúc thông tin
+      1. Lớp siêu dữ liệu
+       a) Lớp siêu dữ liệu (SDL) được tổ chức theo hướng dẫn tại khung kiến trúc
+dữ liệu, khung quản trị, quản lý dữ liệu, từ điển dữ liệu ngành nông nghiệp và môi
+                                       11
+trường. Nhật ký hoạt động và biến động dữ liệu được hệ thống tự động ghi nhận
+vào lớp SDL; siêu dữ liệu nghiệp vụ được khai báo, xác nhận theo phân quyền;
+      b) Cấu trúc thông tin lớp SDL lĩnh vực chăn nuôi và thú y theo quy định tại
+Phụ lục XVI ban hành kèm theo Thông tư này.
+      2. Lớp dữ liệu gốc
+       a) Lớp dữ liệu gốc (DLG) gồm các thực thể và phần tử dữ liệu trong từ điển
+dữ liệu; các tập dữ liệu gốc được xác định tại Bảng 1 Phụ lục VIII ban hành kèm
+theo Thông tư này, bảo đảm lưu giữ nguyên trạng như khi tạo lập, thu nhận; không
+chỉnh sửa trực tiếp; mỗi bản ghi có mã định danh duy nhất;
+     b) Cấu trúc thông tin lớp DLG theo quy định tại Phụ lục XV (mã lớp DLG),
+Bảng 1 Phụ lục VIII và Phụ lục V ban hành kèm theo Thông tư này.
+      3. Lớp dữ liệu danh mục dùng chung
+       a) Lớp dữ liệu danh mục dùng chung (lớp DM) gồm các thực thể và phần
+tử dữ liệu, là các bảng mã, danh mục dùng chung do cơ quan nhà nước có thẩm
+quyền ban hành, dùng để chuẩn hóa giá trị dữ liệu và đối soát giữa các hệ thống,
+được xác định tại Bảng 2 Phụ lục VIII ban hành kèm theo Thông tư này;
+     b) Cấu trúc thông tin lớp DM theo quy định tại Phụ lục XV (mã lớp DM),
+Bảng 2 Phụ lục VIII và Phụ lục V ban hành kèm theo Thông tư này.
+      4. Lớp dữ liệu chủ
+       a) Lớp dữ liệu chủ (DLC) gồm các thực thể và phần tử dữ liệu mô tả đối
+tượng quản lý chủ yếu, có mã định danh duy nhất, được hình thành, cập nhật từ
+dữ liệu gốc, dữ liệu giao dịch sau khi chuẩn hóa theo dữ liệu danh mục, làm cơ sở
+tham chiếu, liên kết và đồng bộ; danh mục tập DLC được xác định tại Bảng 3 Phụ
+lục VIII ban hành kèm theo Thông tư này;
+     b) Cấu trúc thông tin lớp DLC theo quy định tại Phụ lục XV (mã lớp DLC),
+Bảng 3 Phụ lục VIII và Phụ lục V ban hành kèm theo Thông tư này.
+      5. Lớp dữ liệu giao dịch
+       a) Lớp dữ liệu giao dịch (GD) gồm các thực thể và phần tử dữ liệu, ghi nhận
+hồ sơ, thủ tục và biến động nghiệp vụ theo thời gian; quy trình quản lý được quy
+định tại Phụ lục XII ban hành kèm theo Thông tư này;
+     b) Cấu trúc thông tin lớp dữ liệu GD theo quy định tại Phụ lục XV (mã lớp
+GD) và Phụ lục V ban hành kèm theo Thông tư này.
+      6. Lớp dữ liệu tổng hợp và phân tích
+       a) Lớp dữ liệu tổng hợp và phân tích (TH) gồm các thực thể và phần tử dữ
+liệu, phục vụ báo cáo, thống kê và phân tích điều hành; chỉ số hiệu suất liên quan
+tại Phụ lục XIII ban hành kèm theo Thông tư này;
+                                        12
+      b) Cấu trúc thông tin lớp TH theo quy định tại Phụ lục XV (mã lớp TH) và
+Phụ lục V ban hành kèm theo Thông tư này.
+      7. Lớp dữ liệu mở
+     a) Dữ liệu mở được công bố theo danh mục dữ liệu mở, giấy phép dữ liệu
+mở và quy định tại khoản 2 Điều 20 Thông tư này;
+      b) Cấu trúc thông tin lớp dữ liệu mở (MO) theo quy định tại Phụ lục XV
+(mã lớp MO), Bảng 4 Phụ lục VIII và Phụ lục V ban hành kèm theo Thông tư này.
+                                    Chương V
+ THU THẬP, TẠO LẬP, CẬP NHẬT, KẾT NỐI, CHIA SẺ, KHAI THÁC
+                   VÀ SỬ DỤNG DỮ LIỆU
+      Điều 18. Thu thập, tạo lập, cập nhật dữ liệu
+       1. Thu thập, tạo lập dữ liệu lĩnh vực chăn nuôi và thú y thực hiện theo quy
+định của Luật Dữ liệu và quy định pháp luật có liên quan, bảo đảm dữ liệu được
+tạo lập một lần tại nguồn, cập nhật khi phát sinh thay đổi; không thu thập lại dữ
+liệu đã có trong cơ sở dữ liệu được kết nối, chia sẻ.
+      2. Dữ liệu lĩnh vực chăn nuôi và thú y được thu thập, tạo lập, cập nhật từ
+các nguồn sau đây:
+       a) Kết quả điều tra, khảo sát, thống kê, kê khai, quan trắc, giám sát, kiểm
+tra, khảo nghiệm, kiểm nghiệm, xét nghiệm và các hoạt động chuyên môn, nghiệp
+vụ trong lĩnh vực chăn nuôi và thú y;
+       b) Hồ sơ, sổ sách, biểu mẫu, chứng từ, kết quả giải quyết thủ tục hành chính,
+kết quả thực hiện hoạt động quản lý chuyên ngành trong lĩnh vực chăn nuôi và
+thú y;
+      c) Báo cáo của cơ quan, tổ chức, cá nhân có hoạt động liên quan đến lĩnh
+vực chăn nuôi và thú y theo quy định của pháp luật;
+      d) Dữ liệu từ các hệ thống thông tin, cơ sở dữ liệu phục vụ hoạt động chăn
+nuôi và thú y;
+       đ) Dữ liệu từ các hệ thống thông tin, cơ sở dữ liệu có liên quan được kết
+nối, chia sẻ;
+      e) Các nguồn khác theo quy định của pháp luật có liên quan.
+      3. Sử dụng nguồn dữ liệu chính thức và nguồn dữ liệu đối chiếu
+       a) Nguồn dữ liệu chính thức được thu nhận, cập nhật từ các hệ thống thông
+tin, cơ sở dữ liệu do cơ quan, tổ chức tạo lập, xác nhận và cập nhật theo quy định
+của pháp luật, cho phép được khai thác, sử dụng;
+      b) Nguồn dữ liệu đối chiếu là nguồn được sử dụng để kiểm tra, đối chiếu,
+phân tích, không thay thế nguồn dữ liệu chính thức được tạo lập, cập nhật.
+                                         13
+      4. Tần suất cập nhật dữ liệu
+      a) Tần suất cập nhật dữ liệu lĩnh vực chăn nuôi và thú y được quy định cụ
+thể đối với từng tập dữ liệu;
+      b) Tần suất cập nhật cho từng tập dữ liệu lĩnh vực chăn nuôi và thú y được
+quy định tại Phụ lục VIII ban hành kèm theo Thông tư này.
+      Điều 19. Kết nối, chia sẻ dữ liệu
+       1. Kết nối, chia sẻ dữ liệu thực hiện theo quy định của pháp luật về kết nối,
+chia sẻ dữ liệu giữa các cơ quan thuộc hệ thống chính trị và quy định pháp luật có
+liên quan.
+      2. Phương thức kết nối, chia sẻ và điều phối dữ liệu
+       a) Kết nối, tích hợp, chia sẻ dữ liệu được thực hiện thông qua giao diện,
+giao thức và định dạng dữ liệu, tuân thủ tiêu chuẩn, quy chuẩn kỹ thuật, khung
+kiến trúc dữ liệu do cơ quan có thẩm quyền ban hành; sử dụng nền tảng chia sẻ,
+điều phối dữ liệu phù hợp với phạm vi và đối tượng kết nối;
+       b) Cơ quan tiếp nhận dữ liệu và cơ quan, đơn vị được giao chức năng vận
+hành hạ tầng kỹ thuật, nền tảng kết nối, chia sẻ dữ liệu thực hiện kiểm tra an toàn
+dữ liệu, phát hiện mã độc và nguy cơ mất an toàn thông tin trước hoặc trong quá
+trình tiếp nhận, phù hợp với phương thức kết nối, chia sẻ. Khi phát hiện mã độc,
+cơ quan tiếp nhận dữ liệu thông báo cho cơ quan gửi; cơ quan tiếp nhận dữ liệu
+và cơ quan, đơn vị vận hành, theo nhiệm vụ được giao, kịp thời tạm dừng hoặc từ
+chối tiếp nhận, cách ly dữ liệu, ghi nhật ký sự cố, xử lý sự cố và khôi phục hoạt
+động kết nối, chia sẻ.
+       3. Sơ đồ luồng kết nối, chia sẻ và điều phối dữ liệu lĩnh vực chăn nuôi và
+thú y được quy định tại Phụ lục IX ban hành kèm theo Thông tư này.
+      Điều 20. Khai thác, sử dụng dữ liệu và công bố, cung cấp dữ liệu mở
+      1. Khai thác và sử dụng dữ liệu thực hiện theo quy định của Luật Dữ liệu
+và quy định pháp luật có liên quan:
+      a) Dữ liệu lĩnh vực chăn nuôi và thú y được khai thác, sử dụng phục vụ hoạt
+động quản lý nhà nước, chỉ đạo, điều hành, chuyên môn, nghiệp vụ, cung cấp dịch
+vụ công và các mục đích hợp pháp khác theo quy định của pháp luật;
+      b) Dữ liệu lĩnh vực chăn nuôi và thú y được khai thác thông qua tra cứu,
+tìm kiếm, truy vấn, tải dữ liệu; kết nối, chia sẻ, tích hợp, đồng bộ dữ liệu giữa các
+hệ thống thông tin, cơ sở dữ liệu, nền tảng số;
+       c) Việc khai thác và sử dụng dữ liệu lĩnh vực chăn nuôi và thú y phải bảo
+đảm đúng mục đích, phạm vi và quyền được khai thác, sử dụng; không được sửa
+đổi, làm sai lệch, xóa hoặc hủy dữ liệu.
+      2. Công bố, cung cấp dữ liệu mở thực hiện theo quy định của Luật Dữ liệu
+và quy định pháp luật có liên quan:
+                                       14
+      a) Dữ liệu lĩnh vực chăn nuôi và thú y được xác định là dữ liệu mở được
+công bố, cung cấp để cơ quan, tổ chức, cá nhân khai thác, sử dụng theo quy định
+của pháp luật;
+       b) Dữ liệu mở lĩnh vực chăn nuôi và thú y phải tuân thủ các quy định về dữ
+liệu mở và công bố dưới định dạng mở, máy có thể đọc được; đã loại trừ thông
+tin thuộc bí mật nhà nước, thông tin thuộc bí mật kinh doanh; đã loại bỏ hoặc ẩn
+danh dữ liệu cá nhân theo quy định của pháp luật; áp dụng giấy phép dữ liệu mở;
+được cung cấp dưới dạng tập dữ liệu, kèm theo siêu dữ liệu cần thiết;
+       c) Cơ quan, đơn vị quản lý dữ liệu lĩnh vực chăn nuôi và thú y có trách
+nhiệm rà soát định kỳ, đề xuất cập nhật danh mục dữ liệu mở thuộc phạm vi quản
+lý; cập nhật và bảo đảm chất lượng dữ liệu mở thuộc phạm vi quản lý để công bố,
+cung cấp theo thẩm quyền và quy định của pháp luật;
+      d) Danh mục dữ liệu mở lĩnh vực chăn nuôi và thú y theo quy định tại Bảng
+4 Phụ lục VIII ban hành kèm theo Thông tư này.
+                                  Chương VI
+                           TỔ CHỨC THỰC HIỆN
+      Điều 21. Trách nhiệm thi hành
+      1. Các đơn vị thuộc Bộ Nông nghiệp và Môi trường
+       a) Cục Chăn nuôi và Thú y thực hiện nhiệm vụ quy định tại điểm a khoản
+3 Điều 10 Thông tư này; chủ trì, phối hợp với Cục Chuyển đổi số và các đơn vị
+liên quan hướng dẫn chuyên môn, nghiệp vụ, kiểm tra việc thực hiện Thông tư
+này theo chức năng, nhiệm vụ được giao; tổ chức tập huấn nghiệp vụ quản trị,
+quản lý dữ liệu; cập nhật dữ liệu thuộc phạm vi quản lý của Cục; phối hợp với
+Cục Chuyển đổi số và các cơ quan, đơn vị liên quan thực hiện kết nối, liên thông,
+chia sẻ dữ liệu với cơ sở dữ liệu, nền tảng dùng chung của Bộ Nông nghiệp và
+Môi trường, các bộ, ngành và địa phương; khai thác, sử dụng dữ liệu lĩnh vực
+chăn nuôi và thú y phục vụ quản lý nhà nước, chỉ đạo, điều hành;
+      b) Cục Chuyển đổi số vận hành, bảo đảm hạ tầng số, nền tảng dùng chung,
+an toàn thông tin, an ninh mạng để triển khai, duy trì cơ sở dữ liệu lĩnh vực chăn
+nuôi và thú y; phối hợp thực hiện kết nối, tích hợp, chia sẻ, đồng bộ dữ liệu lĩnh
+vực chăn nuôi và thú y với cơ sở dữ liệu tổng hợp quốc gia và các cơ sở dữ liệu
+của ngành nông nghiệp và môi trường; khai thác, sử dụng dữ liệu lĩnh vực chăn
+nuôi và thú y được chia sẻ để tích hợp, phân tích, tổng hợp phục vụ chỉ đạo, điều
+hành của Bộ.
+      2. Ủy ban nhân dân các cấp và các đơn vị trực thuộc
+       a) Ủy ban nhân dân cấp tỉnh chỉ đạo tổ chức thực hiện Thông tư này trên
+địa bàn theo thẩm quyền; việc bố trí nguồn lực thực hiện theo quy định của pháp
+luật về ngân sách nhà nước, ưu tiên sử dụng hạ tầng, nền tảng dùng chung hiện
+                                       15
+có; chỉ đạo việc khai thác, sử dụng dữ liệu lĩnh vực chăn nuôi và thú y phục vụ
+quản lý nhà nước;
+       b) Sở Nông nghiệp và Môi trường thực hiện nhiệm vụ quy định tại điểm b
+khoản 3 Điều 10 Thông tư này; tham mưu Ủy ban nhân dân cấp tỉnh chỉ đạo việc
+kết nối, đồng bộ dữ liệu lĩnh vực chăn nuôi và thú y tại địa phương với cơ sở dữ
+liệu ở trung ương; khai thác, sử dụng dữ liệu lĩnh vực chăn nuôi và thú y phục vụ
+công tác tham mưu, quản lý nhà nước trên địa bàn tỉnh;
+      c) Cơ quan quản lý chuyên ngành chăn nuôi và thú y cấp tỉnh hoặc cơ quan,
+đơn vị được giao thực hiện nhiệm vụ quản lý chuyên ngành, quản lý dữ liệu lĩnh
+vực chăn nuôi và thú y tại địa phương thực hiện nhiệm vụ quy định tại điểm c
+khoản 3 Điều 10 Thông tư này; khai thác, sử dụng dữ liệu được cấp quyền phục
+vụ quản lý chuyên ngành trên địa bàn;
+      d) Ủy ban nhân dân cấp xã tổ chức thực hiện các nhiệm vụ tại điểm d khoản
+3 Điều 10 Thông tư này; khai thác, sử dụng dữ liệu được cấp quyền phục vụ quản
+lý nhà nước và nhiệm vụ chuyên môn trên địa bàn.
+     3. Chủ cơ sở chăn nuôi, doanh nghiệp, tổ chức, cá nhân liên quan có trách
+nhiệm:
+      a) Cung cấp, cập nhật thông tin, hồ sơ và dữ liệu thuộc phạm vi trách nhiệm
+theo quy định của pháp luật;
+      b) Chịu trách nhiệm về tính trung thực, chính xác của thông tin, dữ liệu do
+mình cung cấp hoặc tạo lập;
+       c) Phối hợp với cơ quan quản lý nhà nước trong việc kiểm tra, xác minh dữ
+liệu khi được yêu cầu theo quy định của pháp luật;
+       d) Khai thác, sử dụng dữ liệu được cung cấp hoặc được cấp quyền theo
+đúng thẩm quyền, mục đích và phạm vi sử dụng; tuân thủ quy định về bảo vệ dữ
+liệu, bí mật nhà nước, an toàn thông tin và các quy định pháp luật có liên quan.
+      Điều 22. Điều khoản thi hành
+      1. Thông tư này có hiệu lực thi hành kể từ ngày 15
+                                                      ... tháng ...
+                                                                12năm 2027
+                                                                      ....
+      2. Thông tư này bãi bỏ Thông tư số 20/2019/TT-BNNPTNT ngày 22 tháng
+11 năm 2019 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định
+việc cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về chăn nuôi.
+       3. Hệ thống thông tin, cơ sở dữ liệu lĩnh vực chăn nuôi và thú y đã xây
+dựng, vận hành trước ngày Thông tư này có hiệu lực được tiếp tục vận hành trong
+thời gian thực hiện phương án chuyển đổi và chuẩn hóa dữ liệu. Việc chuyển đổi,
+chuẩn hóa dữ liệu thực hiện theo quy định tại Điều 14 Thông tư này. Tài khoản,
+quyền khai thác và dữ liệu đã kê khai trên Cơ sở dữ liệu quốc gia về chăn nuôi
+theo Thông tư số 20/2019/TT-BNNPTNT được tiếp tục sử dụng cho đến khi hoàn
+thành chuyển đổi theo quy định tại Điều 14 Thông tư này.
+                                               16
+      4. Đối với hệ thống thông tin, cơ sở dữ liệu đang được xây dựng, nâng cấp
+trước ngày Thông tư này có hiệu lực thi hành, cơ quan, đơn vị chủ trì xây dựng,
+nâng cấp thực hiện rà soát, điều chỉnh các nội dung chưa phù hợp với quy định tại
+Thông tư này.
+      5. Trường hợp văn bản quy phạm pháp luật được viện dẫn tại Thông tư này
+được sửa đổi, bổ sung, thay thế thì áp dụng theo văn bản sửa đổi, bổ sung, thay
+thế đó.
+      6. Trong quá trình thực hiện nếu có vướng mắc, các cơ quan, đơn vị, tổ
+chức, cá nhân phản ánh về Cục Chăn nuôi và Thú y để tổng hợp, báo cáo Bộ
+trưởng Bộ Nông nghiệp và Môi trường xem xét, sửa đổi, bổ sung cho phù hợp./.
+Nơi nhận:                                                  KT. BỘ TRƯỞNG
+- Thủ tướng Chính phủ;                                      THỨ TRƯỞNG
+- Các Phó Thủ tướng Chính phủ;
+- Văn phòng Chính phủ;
+- Các Bộ, cơ quan ngang bộ;
+- Bộ trưởng, các Thứ trưởng Bộ Nông nghiệp và Môi
+trường;
+- Cục Kiểm tra văn bản và Tổ chức thi hành pháp luật (Bộ
+Tư pháp);                                                  Nguyễn Quốc Trị
+- Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung
+ương;
+- Sở Nông nghiệp và Môi trường các tỉnh, thành phố;
+- Công báo Chính phủ;
+- Cổng thông tin điện tử Chính phủ;
+- Cơ sở dữ liệu quốc gia về pháp luật;
+- Các cơ quan, đơn vị trực thuộc Bộ Nông nghiệp và Môi
+trường;
+- Cổng thông tin điện tử Bộ Nông nghiệp và Môi trường;
+- Lưu: VT, CNTY (05 bản).
+                                        17
+             DANH MỤC PHỤ LỤC KÈM THEO THÔNG TƯ
+      Các phụ lục ban hành kèm theo Thông tư này gồm:
+      Phụ lục I: Từ viết tắt, thuật ngữ kỹ thuật và thuật ngữ nghiệp vụ dữ liệu;
+      Phụ lục II: Sơ đồ kiến trúc tổng thể dữ liệu lĩnh vực chăn nuôi và thú y;
+      Phụ lục III: Sơ đồ mô hình dữ liệu tham chiếu lĩnh vực chăn nuôi và thú y;
+      Phụ lục IV: Mô hình dữ liệu mức khái niệm lĩnh vực chăn nuôi và thú y;
+      Phụ lục V: Mô hình dữ liệu mức logic lĩnh vực chăn nuôi và thú y;
+      Phụ lục VI: Mô hình nghiệp vụ lĩnh vực chăn nuôi và thú y;
+      Phụ lục VII: Mô hình ứng dụng lĩnh vực chăn nuôi và thú y;
+      Phụ lục VIII: Danh mục tập dữ liệu lĩnh vực chăn nuôi và thú y;
+    Phụ lục IX: Sơ đồ mô hình triển khai kiến trúc dữ liệu và hạ tầng dùng
+chung;
+      Phụ lục X: Khung quản trị, quản lý dữ liệu lĩnh vực chăn nuôi và thú y;
+      Phụ lục XI: Trách nhiệm quản trị, quản lý dữ liệu theo từng cấp, từng đơn
+vị;
+      Phụ lục XII: Quy trình quản lý vòng đời dữ liệu;
+      Phụ lục XIII: Bảng đánh giá chỉ số hiệu suất dữ liệu và lộ trình triển khai;
+      Phụ lục XIV: Sơ đồ tổng quát từ điển dữ liệu lĩnh vực chăn nuôi và thú y;
+      Phụ lục XV: Bảng từ điển dữ liệu lĩnh vực chăn nuôi và thú y;
+      Phụ lục XVI: Cấu trúc siêu dữ liệu lĩnh vực chăn nuôi và thú y.
+

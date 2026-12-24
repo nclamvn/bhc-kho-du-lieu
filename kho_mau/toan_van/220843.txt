@@ -1,0 +1,521 @@
+'TRUYÊN THÔNG CHÍNH PHỦ.
+
+THỜ Ký bởi: BỘ TÀI CHÍNH
+9:48:19 10:00 Thời gian ký: 23/12/2026 16:45:05
++07:00
+
+BỘ TÀI CHÍNH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+
+Sé: {93/2026/TT-BTC Hà Nội, ngày2 tháng ÄÈ năm 2026
+
+THÔNG TƯ
+Quy định yêu cầu kỹ thuật, cấu trúc, định dạng ‹ dữ liệu
+phục vụ kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia về giá
+
+Căn cứ Luật Giá SỐ 16/2023/QH15 được sửa đổi, bỏ sung bởi Luật số
+44/2024/QH15, Luật số 61/2024/QH15, Luật số 95/2025/QH15 và Luật số
+140/2025/QH15;
+
+Căn cứ Nghị định số 94/2025/NĐ-CP của Chính phú quy định chỉ tiết một
+số điều của Luật Giao dịch điện tử về cơ sở đữ liệu quốc gia, kết nói và chỉa sẻ dữ
+liệu, đữ liệu mở phục vụ giao dịch điện tử của cơ quan nhà nước;
+
+Căn cứ Nghị định số 85/2024/NĐ-CP của Chính phủ quy định chỉ tiết một
+số điều của Luật Giá được sửa đổi, bỏ sung bởi Nghị định sô 128/2026/NĐ-CP;
+
+Căn cứ Nghị định số 3 76/2026/NĐ-CP của Chính phủ quy định chức năng,
+nhiệm vụ, quyên hạn và cơ cấu tổ chức của Bộ Tài chính;
+
+Theo đè nghị của Cục trưởng Cục Công nghệ thông tin và Chuyển đổi số;
+
+Bộ trưởng Bộ Tài chính ban hành Thông tư quy định yêu cầu kỹ thuật, cấu
+trúc, định dạng dữ liệu phục vụ kết nói, chia sẻ đữ liệu với Cơ sở dữ liệu quốc gia về giá.
+
+Chương I
+QUY ĐỊNH CHUNG
+Điều 1. Phạm vi điều chỉnh
+
+Thông tư này quy định yêu cầu kỹ thuật, cấu trúc và định dạng dữ liệu phục
+vụ việc kết nói, chia sẻ dữ liệu giữa Cơ sở dữ liệu quốc gia về giá với các hệ thống
+thông tin, cơ sở dữ liệu về giá của các bộ, ngành, địa phương và các cơ quan, tô
+chức khác.
+
+Điều 2. Đối tượng áp dụng
+1. Thông tư này áp dụng đối với:
+
+a) Bộ Tài chính; các bộ, cơ quan ngang bộ và cơ quan, đơn vị trực thuộc
+được giao nhiệm vụ liên quan đến xây dựng, quản lý, cập nhật, kết nối, chia sẻ dữ
+liệu với Cơ sở dữ liệu quốc gia về giá;
+
+b) Ủy ban nhân dân cấp tỉnh và cơ quan, đơn vị được giao nhiệm vụ xây dựng,
+quản lý, cập nhật, kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia về giá;
+
+2
+
+c) Cơ quan, đơn vị khác có liên quan đến việc kết nói, chia sẻ dữ liệu với
+Cơ sở dữ liệu quốc gia về giá.
+
+2) Khuyến khích các cơ quan, tổ chức không thuộc đối tượng quy định tại
+khoản 1 Điều này áp dụng yêu cầu kỹ thuật, cấu trúc, định dạng dữ liệu quy định
+tại Thông tư này khi thực hiện kết nói, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia
+về giá.
+
+Điều 3. Giải thích từ ngữ
+
+Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
+
+1. “Nên tảng tích hợp, chia sẻ dữ liệu của Bộ Tài chính ” là hệ thông kết
+nối, chia sẻ dữ liệu giữa các hệ thống thông tin trong cơ quan Bộ Tài chính và kết
+nối các hệ thống thông tin của Bộ Tài chính với Nền tảng tích hợp, chia sẻ dữ liệu
+quốc gia (NDXP), Nền tảng chia sẻ, điều phối dữ liệu của Trung tâm dữ liệu quốc gia
+(@NDOP).
+
+2. “RESTful, HTTPS, JSON” là các tiêu chuẩn về kết nói, an toàn thông tin
+và tích hợp dữ liệu thuộc Danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ
+thông tin trong cơ quan nhà nước được Bộ Khoa học và Công nghệ ban hành và
+hướng dẫn tại các quy định hiện hành.
+
+Điều 4. Nguyên tắc kết nối, chia sẻ dữ liệu
+
+1. Tuân thủ quy định của Luật Giao dịch điện tử, Luật Dữ liệu, Luật
+Chuyển đổi số, Nghị định số 194/2025/NĐ-CP ngày 03 tháng 7 năm 2025 của
+Chính phủ quy định chỉ tiết một số điều của Luật Giao dịch điện tử về cơ sở dữ
+liệu quốc gia, kết nối và chia sẻ dữ liệu, dữ liệu mở phục vụ giao dịch điện tử của
+cơ quan nhà nước và các văn bản hướng dẫn thi hành.
+
+2. Tuân thủ Khung Kiến trúc tổng thể quốc gia só. Kết nói, chia sẻ dữ liệu
+giữa Bộ Tài chính với các Bộ, ngành, địa phương thông qua Nền tảng tích hợp,
+chia sẻ dữ liệu quốc gia; kết nối, chia sẻ dữ liệu giữa các hệ thống thông tin, cơ
+sở dữ liệu trong phạm vi Bộ Tài chính thông qua Nền tảng tích hợp, chia sẻ dữ liệu của
+Bộ Tài chính.
+
+3. Bảo đảm quyền được tiếp cận, khai thác, sử dụng dữ liệu hợp pháp theo
+quy định của pháp luật; bảo đảm việc tìm kiếm, khai thác thông tin được thuận
+tiện, không làm hạn chế quyền khai thác, sử dụng Cơ sở dữ liệu quốc gia của các
+cơ quan nhà nước, tổ chức, cá nhân do yếu tố kỹ thuật; bảo đảm tính tương thích,
+khả năng tích hợp, kết nói, chia sẻ thông tin giữa các Cơ sở dữ liệu vê giá.
+
+4. Bảo đảm an ninh mạng, an ninh dữ liệu trong quá trình kết nói, chia sẻ
+đữ liệu; thực hiện kiểm soát truy cập, xác thực, ghi nhận nhật ký và giám sát hoạt
+động khai thác dữ liệu; áp dụng các biện pháp bảo vệ dữ liệu và bảo đảm an toàn
+hệ thống thông tin theo quy định của pháp luật.
+
+8
+
+5. Bảo đảm tính liên tục, an toàn, không làm gián đoạn hoạt động của các
+hệ thống thông tin, cơ sở dữ liệu trong quá trình kết nối, chia sẻ dữ liệu với Cơ sở
+dữ liệu quốc gia về giá; có phương án dự phòng, xử lý sự cố và khôi phục hoạt
+động.
+
+6. Cơ sở dữ liệu về giá của các Bộ, ngành, địa phương và các tổ chức khác
+phải đảm bảo khả năng kết nói, tích hợp với Cơ sở dữ liệu quốc gia về giá do Bộ
+Tài chính quản lý, vận hành.
+
+7. Tuân thủ các quy định về bảo vệ bí mật nhà nước, tuân thủ các quy định
+của pháp luật về an ninh mạng, các quy định về bảo đảm an toàn hệ thống thông
+tin theo cấp độ đối với Cơ sở dữ liệu quốc gia và các hệ thống thông tin kết nối
+với Cơ sở dữ liệu quốc gia.
+
+Chương II
+QUY ĐỊNH CỤ THẺ
+
+Điều 5. Danh sách dữ liệu, thông điệp truyền nhận phục vụ kết nói,
+chia sẻ với Cơ sở dữ liệu quốc gia về giá
+
+1. Danh sách dữ liệu, thông điệp kết nối, chia sẻ được quy định tại Thông
+tư này nhằm mục tiêu xây dựng, hoàn thiện Cơ sở dữ liệu quốc gia về giá.
+
+2. Danh sách dữ liệu, thông điệp dữ liệu phục vụ kết nối, chia sẻ được quy
+định tại Phụ lục I, Phụ lục II ban hành kèm Thông tư này.
+
+Điều 6. Quy định về việc kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia
+về giá
+
+1. Phương thức kết nối và định dạng dữ liệu trao đổi
+
+Sử dụng dịch vụ web dạng REST; Cấu trúc, định dạng dữ liệu sử dụng JSON.
+
+2. Giao thức truy cập dịch vụ web: Sử dụng giao thức HTTPS
+
+3. Chuẩn ký tự: Sử dụng Bộ ký tự và mã hóa cho tiếng Việt: áp dụng TCVN
+6909:2001.
+
+4. Dữ liệu trong thông điệp dữ liệu của các Cơ sở dữ liệu về giá tại các bộ,
+ngành, địa phương gửi đến Cơ sở dữ liệu quốc gia về giá phải được ký số của cơ
+quan, tổ chức phát hành theo quy định của Luật Giao dịch điện tử, bảo đảm tính
+chống chối bỏ của chủ thê ký với thông điệp dữ liệu và bảo đảm tính toàn vẹn của
+thông điệp dữ liệu được ký.
+
+5. Trường hợp thông điệp dữ liệu, tài liệu điện tử đính kèm trong quá trình
+kết nối, chia sẻ dữ liệu có chứa dữ liệu cá nhân, cơ quan, tổ chức, cá nhân tham
+gia kết nối, chia sẻ dữ liệu có trách nhiệm tuân thủ quy định của pháp luật về bảo
+vệ dữ liệu cá nhân và quy định của pháp luật có liên quan.
+
+4
+
+6. Dữ liệu phải được đồng bộ đúng thời điểm cập nhật quy định tại khoản
+5 Điều 25 Nghị định số 85/2024/NĐ-CP và được sửa đổi, bổ sung (nếu có).
+
+7. Đối soát dữ liệu
+
+a) Cơ quan, tổ chức chủ quản dữ liệu chịu trách nhiệm về tính chính xác,
+đầy đủ, kịp thời của dữ liệu chia sẻ với Cơ sở dữ liệu quốc gia về giá; thực hiện
+kiểm tra, chuẩn hóa dữ liệu trước khi gửi và phối hợp xử lý, điều chỉnh dữ liệu
+khi phát hiện sai lệch thuộc phạm vi quản lý;
+
+b) Bộ Tài chính thực hiện tiếp nhận, kiểm tra kỹ thuật, phản hồi trạng thái
+tiếp nhận và cung cấp kết quả đối soát cho cơ quan, tổ chức cung cấp dữ liệu. Nội
+dung phản hồi phải xác định được mã bản ghi, trường dữ liệu phát sinh lỗi, mã lỗi
+nhóm, mã lỗi chỉ tiết, thông báo lỗi và hướng xử lý; bảo đảm dữ liệu được tiếp
+nhận, lưu trữ, xử lý và cung cấp theo đúng quy định; kịp thời kiểm tra, khắc phục
+các lỗi kỹ thuật phát sinh từ Cơ sở dữ liệu quốc gia về giá;
+
+c) Cơ quan, tổ chức cung cấp dữ liệu có trách nhiệm kiểm tra, xác minh và
+thực hiện điều chỉnh dữ liệu thuộc phạm vi quản lý khi nhận được thông báo về
+sai lệch hoặc lỗi dữ liệu từ Bộ Tài chính; phối hợp với Bộ Tài chính trong việc
+xác định nguyên nhân và xử lý các sai lệch, sự cố phát sinh trong quá trình kết
+nói, chia sẻ dữ liệu;
+
+d) Trường hợp kết nối bị gián đoạn, cơ quan, tổ chức cung cấp dữ liệu có
+trách nhiệm lưu giữ dữ liệu chưa được đồng bộ và thực hiện gửi lại sau khi kết
+nối được khôi phục. Bộ Tài chính có trách nhiệm bảo đảm khả năng tiếp nhận,
+kiểm tra và đồng bộ dữ liệu sau khi kết nối được khôi phục, không làm mắt hoặc
+trùng lặp dữ liệu. Việc xác định trách nhiệm đối với sai lệch, mất mát, trùng lặp
+dữ liệu được căn cứ vào nguyên nhân phát sinh và phạm vi quản lý của cơ quan,
+tổ chức có liên quan.
+
+8. Việc kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia về giá được thực
+hiện theo hướng liên thông, đồng bộ giữa Cơ sở dữ liệu quốc gia về giá và các hệ
+thống cơ sở dữ liệu chuyên ngành của các bộ, ngành, địa phương có dữ liệu thuộc
+danh mục quy định tại Thông tư này.
+
+Điều 7. Quy định về định dạng thành phần chứa dữ liệu trong một
+thông điệp dữ liệu
+
+Định dạng thành phần chứa dữ liệu trong một thông điệp dữ liệu được thể
+hiện tại Phụ lục III của Thông tư này.
+
+5
+
+Chương IH
+TÓ CHỨC THỰC HIỆN
+
+Điều 8. Trách nhiệm của các cơ quan, đơn vị
+
+1. Trách nhiệm của Bộ Tài chính
+
+a) Quản lý, vận hành Cơ sở dữ liệu quốc gia về giá; bảo đảm hạ tầng kỹ
+thuật phục vụ kết nối, chia sẻ, tiếp nhận, lưu trữ và khai thác dữ liệu theo quy định
+của pháp luật;
+
+b) Phổ biến, hướng dẫn nghiệp vụ và kỹ thuật kết nói, chia sẻ dữ liệu qua
+Nền tảng tích hợp, chia sẻ dữ liệu quốc gia;
+
+c) Tiếp nhận, xử lý các vấn đề phát sinh, vướng mắc kỹ thuật trong quá
+trình triển khai kết ni, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia về giá; hướng
+dẫn các cơ quan, tổ chức thực hiện các biện pháp, giải pháp nhằm bảo đảm an
+toàn thông tin;
+
+d)_ Đôn đốc, theo dõi, tổng hợp tình hình kết nói, chia sẻ giữa các hệ thống
+thông tin, cơ sở dữ liệu với Cơ sở dữ liệu quốc gia về giá;
+
+đ) Kết nối, chia sẻ dữ liệu từ các hệ thống thông tin, cơ sở dữ liệu thuộc
+phạm vi quản lý của Bộ Tài chính với Cơ sở dữ liệu quốc gia về giá theo quy định
+tại Thông tư này.
+
+2. Trách nhiệm của các bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh và
+cơ quan, đơn vị khác quy định tại khoản 1 Điều 2 Thông tư này
+
+a) Trường hợp thực hiện kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia
+về giá, tuân thủ các yêu cầu kỹ thuật, cấu trúc, định dạng dữ liệu và các quy định
+về kết nối, chia sẻ dữ liệu tại Thông tư này; chịu trách nhiệm về tính hợp pháp,
+chính xác, đầy đủ và kịp thời của dữ liệu thuộc phạm vi quản lý được cung cấp,
+chia sẻ với Cơ sở dữ liệu quốc gia về giá; thực hiện kiểm tra, chuẩn hóa dữ liệu
+trước khi cung cấp, chia sẻ; bảo đảm điều kiện kỹ thuật và duy trì khả năng kết
+nối, chia sẻ dữ liệu theo quy định; thông báo, phản ánh kịp thời với Bộ Tài chính
+các vướng mắc kỹ thuật phát sinh; phối hợp với Bộ Tài chính đối soát dữ liệu, xử
+lý sai lệch dữ liệu và thực hiện cập nhật, điều chỉnh dữ liệu chia sẻ khi có thay đồi
+từ nguồn dữ liệu, bảo đảm đồng bộ dữ liệu; lưu giữ dữ liệu chưa được đồng bộ
+trong trường hợp kết nói bị gián đoạn và thực hiện đồng bộ với Cơ sở dữ liệu quốc
+gia về giá sau khi kết nối được khôi phục, bảo đảm đầy đủ, chính xác, không làm
+mất hoặc trùng lặp dữ liệu;
+
+b) Trường hợp chưa sẵn sàng kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc
+gia về giá, thực hiện cập nhật dữ liệu lên hệ thống Cơ sở dữ liệu quốc gia về giá
+theo quy định.
+
+6
+
+Điều 9. Điều khoản chuyển tiếp
+1. Hệ thống thông tin, Cơ sở dữ liệu về giá đã kết nói, chia sẻ dữ liệu với
+Cơ sở dữ liệu quốc gia về giá theo cấu trúc, định dạng dữ liệu quy định tại Thông
+tư số 93/2021/TT-BTC trước ngày Thông tư này có hiệu lực thi hành, thực hiện
+rà soát, cập nhật, chỉnh sửa dịch vụ chia sẻ dữ liệu theo yêu cầu kỹ thuật, cấu trúc,
+
+định dạng dữ liệu quy định tại Thông tư này để tiếp tục kết nối, chia sẻ dữ liệu với
+Cơ sở dữ liệu quốc gia về giá.
+
+2.. Hệ thống thông tin, Cơ sở dữ liệu về giá đã xây dựng trước ; ngày Thông
+tư này có hiệu lực thi hành nhưng chưa kết nối với Cơ SỞ dữ liệu quốc gia về giá,
+khi thực hiện kết nối, chia sẻ dữ liệu phải áp dụng yêu cầu kỹ thuật, cấu trúc, định
+dạng dữ liệu quy định tại Thông tư này.
+
+Điều 10. Hiệu lực thi hành
+1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 02 năm 2027.
+
+2. Thông tư này thay thế Thông tư số 93/2021/TT-BTC ngày 01 tháng 11
+năm 2021 của Bộ trưởng Bộ Tài chính quy định cấu trúc, định dạng dữ liệu phục
+vụ kết nối, chia sẻ đữ liệu với Cơ sở dữ liệu quốc gia về giá.
+
+3. Trong quá trình thực hiện, nếu có vấn đề vướng mắc, các cơ quan, đơn
+vị, tổ chức phản ánh kịp thời về Bộ Tài chính (Cục Công nghệ thông tin và Chuyển
+đổi số) để được hướng dẫn, giải quyết./. h4
+
+Nơi nhe.
+- Thủ tướng Chính phủ;
+- Các Phó Thủ tướng Chính phủ;
+- Văn phòng TW | Đảng;
+- Văn phòng Tổng Bí thư;
+- Văn phòng Chủ tịch nước;
+- Văn phòng Quốc hội;
+- Văn phòng Chính phủ;
+- Viện Kiểm sát nhân dân tối cao;
+: Tòa á án nhân dân tối cao;
+- Kiểm toán Nhà nước;
+- Các Bộ, cơ quan ngang Bộ;
+- Ủy ban nhân dân các tỉnh, thành phố trực thuộc
+Trung ương;
+- Sở Tài chính các tỉnh, thành phố trực thuộc
+Trung ương;
+- Công báo;
+- Cơ sở dữ liệu quốc gia về pháp luật;
+- Cục Kiểm tra văn bản và Tổ chức thi hành pháp
+luật (Bộ Tư pháp);
+- Cục Thông tin và Truyền thông Chính phủ -
+Văn phòng Chính phủ (đẻ đăng tải);
+- Cổng Thông tin điện tử Bộ Tài chính (để đăng
+tải);
+- Các đơn vị thuộc Bộ Tài chíah;
+- Lưu: VT, CNTT (Ø6 bản).
+
+
+Phụ lục I
+
+DANH SÁCH DỮ LIỆU KÉT NÓI, CHIA SẺ VỚI
+
+CƠ SỞ DỮ LIỆU QUÓC GIA VÈ GIÁ
+(Ban hành kèm theo Thông tư số 183/2026/TT-BTC ngày 23 tháng 12 năm 2026
+của Bộ trưởng Bộ Tài chính)
+
+STT
+
+Dữ liệu kết nối, chia sẻ
+
+Nguồn chủ
+quản dữ liệu
+
+Tên Thông điệp
+dữ liệu gửi đến
+CSDLQG về giá
+
+Tên Thông điệp Ì
+dữ liệu CSDLQG
+về giá chia sẻ
+
+Giá hàng hóa, dịch vụ do
+Nhà nước định giá (Phụ
+lục số 02 Luật Giá số
+16/2023/QH15, Văn bản
+hợp nhất Luật Giá số
+25/VBHN-VPQH ngày
+26/02/2026; Nghị định số
+85/2024/NĐ-CP)
+
+Điện (bán lẻ, bán buôn);
+các dịch vụ về điện theo
+quy định của Luật Điện lực
+bao gồm: dịch vụ phát
+điện, dịch vụ truyền tải
+điện, dịch vụ phụ trợ hệ
+
+vận hành hệ thống điện,
+địch vụ điêu hành giao dịch
+thị trường điện lực, dịch vụ
+phân phối điện
+
+thống điện, dịch vụ điêu đội
+
+Bộ Công
+Thương; Thủ
+tướng Chính
+phủ;
+
+vị điện lực
+theo quy định
+của pháp luật
+về điện lực
+
+Chính:
+phủ; các đơn:
+
+ị
+
+Chia sẻ dữ liệu giá
+hàng hóa, dịch vụ
+do Nhà nước định
+giá
+
+Dịch vụ vận chuyển khí
+thiên nhiên bằng đường
+ống và dịch vụ tồn trữ, tái
+hóa, vận chuyển và phân
+phối khí thiên nhiên hóa
+lỏng cho sản xuất điện
+
+Ủy ban nhân;
+
+dân cấp tỉnh
+định giá cụ thê
+cho đến ngày
+28/02/2027
+
+trừ trường hợp
+có văn bản
+kéo dài thời
+gian quy định
+trách nhiệm
+của Ủy ban
+nhân dân cấp
+
+tỉnh hoặc có!
+văn bản mới:
+
+thay thế.
+Kể từ ngày
+
+Nhận dữ liệu giá
+hàng hóa, dịch vụ
+do Nhà nước định
+giá
+
+h
+
+Chia sẻ dữ liệu giá
+hàng hóa, dịch vụ
+do Nhà nước định
+giá
+
+
+STT
+
+Dữ liệu kết nối, chia sẻ
+
+Nguồn chủ
+quản dữ liệu
+
+Tên Thông điệp
+dữ liệu gửi đên
+CSDLQG về giá
+
+Tên Thông điệp
+dữ liệu CSDLQG
+về giá chia sẻ
+
+01/3/2027, |
+trường hợp
+không có văn
+bản kéo dài
+hoặc văn bản
+thay thế, Bộ
+Công Thương
+định giá cụ thể
+theo quy định
+tại Luật Giá
+
+Dịch vụ điều hành giao
+thông vận tải đường sắt
+trên kết cầu hạ tầng đường
+sắt do Nhà nước đầu tư,
+quản lý
+
+Dịch vụ điều hành giao:
+thông vận tải đường sắt)
+¡ trên kết cấu hạ tầng dường!
+sắt -quốc gia do Nhà nước
+đầu tư, quản lý
+
+¡Bộ Xây dựng
+!định giá tôi đa
+
+Chia sẻ dữ liệu giá!
+
+hàng hóa, dịch vụ
+đo Nhà nước định
+giá
+
+Dịch vụ điều hành giao
+thông vận tải đường sắt
+trên kết cầu hạ tầng đường]|
+sắt địa phương do mình!
+đầu tư ị
+
+Ídịnh g giá tối đa
+
+Ủy ban nhân
+dân cấp tỉnh
+
+Nhận dữ liệu giá
+hàng hóa, dịch vụ
+do Nhà nước định
+giá
+
+Chia sẻ dữ liệu giá
+hàng hóa, dịch vụ
+do Nhà nước định
+giá
+
+Dịch vụ vận chuyển hành
+khách nội địa trên đường
+sắt quốc gia
+
+Bộ Xây dựng
+định giá tối đa
+
+Chia sẻ dữ liệu giá
+hàng hóa, dịch vụ
+do Nhà nước định
+giá
+
+Dịch vụ sử dụng đường bộ
+của các dự án đầu tư xây
+dựng đường bộ (trừ dịch vụ
+sử dụng đường bộ cao tốc)|
+để kinh doanh, do trung
+ương quản lý
+
+Bộ Xây dựng
+định giá tôi đa
+
+Chia sẻ dữ liệu giá
+hàng hóa, dịch vụ
+do Nhà nước định
+giá
+
+Dịch vụ sử dụng đường bộ
+của các dự án đâu tư xây
+dựng đường bộ (trừ dịch vụ
+
+Ủy ban nhân
+dân câp tỉnh
+định giá tôi đa
+
+Nhận dữ liệu giá
+hàng hóa, dịch vụ
+do Nhà nước định
+
+Chia sẻ dữ liệu giá
+hàng hóa, dịch vụ
+do Nhà nước định
+
+
