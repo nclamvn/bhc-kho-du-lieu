@@ -2330,5 +2330,67 @@
     "vbqppl.van_ban:07"
    ]
   }
+ ],
+ "vbhc.hieu_luc_van_ban": [
+  {
+   "gia_tri": "NĐ 30/2020/NĐ-CP ký ngày 05/3/2020",
+   "claim": [
+    "vbhc.hieu_luc_van_ban:01"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 30/2020/NĐ-CP có hiệu lực thi hành kể từ ngày ký (05/3/2020)",
+   "claim": [
+    "vbhc.hieu_luc_van_ban:02"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 110/2004/NĐ-CP về công tác văn thư hết hiệu lực từ ngày NĐ 30/2020 có hiệu lực",
+   "claim": [
+    "vbhc.hieu_luc_van_ban:03"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 09/2010/NĐ-CP (sửa NĐ 110/2004) hết hiệu lực từ ngày NĐ 30/2020 có hiệu lực",
+   "claim": [
+    "vbhc.hieu_luc_van_ban:04"
+   ]
+  },
+  {
+   "gia_tri": "Bộ trưởng Bộ Nội vụ triển khai thực hiện và kiểm tra việc thi hành NĐ 30/2020",
+   "claim": [
+    "vbhc.hieu_luc_van_ban:05"
+   ]
+  },
+  {
+   "gia_tri": "QĐ 54/2026/QĐ-TTg (QPPL, Thủ tướng ký 27/11/2026) dẫn NĐ 30/2020 làm căn cứ ban hành",
+   "claim": [
+    "vbhc.hieu_luc_van_ban:06"
+   ]
+  },
+  {
+   "gia_tri": "QĐ 54/2026/QĐ-TTg có hiệu lực thi hành từ 27/11/2026",
+   "claim": [
+    "vbhc.hieu_luc_van_ban:07"
+   ]
+  },
+  {
+   "gia_tri": "NĐ 30/2020/NĐ-CP còn hiệu lực ngày 27/11/2026",
+   "claim": [
+    "vbhc.hieu_luc_van_ban:08"
+   ]
+  },
+  {
+   "gia_tri": "văn bản điện tử bí mật nhà nước (QĐ 54/2026) theo thể thức, kỹ thuật trình bày của pháp luật về công tác văn thư",
+   "claim": [
+    "vbhc.hieu_luc_van_ban:09"
+   ]
+  },
+  {
+   "gia_tri": "đến 28/12/2026 chưa thấy nghị định thay thế NĐ 30/2020: tìm \"công tác văn thư\" trên vanban.chinhphu.vn, văn bản mới nhất là 30/2020/NĐ-CP",
+   "claim": [
+    "vbhc.hieu_luc_van_ban:10"
+   ]
+  }
  ]
 }
