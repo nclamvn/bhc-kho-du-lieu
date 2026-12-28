@@ -1,0 +1,1850 @@
+          Người ký: CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ
+          Email: [EMAIL]
+          Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+          Thời gian ký: 28.12.2026 09:06:16 +07:00
+
+
+
+
+BỘ KHOA HỌC VÀ CÔNG NGHỆ                                      CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+                                                                    Độc lập - Tự do - Hạnh phúc
+
+  Số: 78 /2026/TT-BKHCN                                         Hà Nội, ngày 24 tháng 12 năm 2026
+
+
+                                                        THÔNG TƯ
+Quy định bảo đảm an toàn bức xạ, an toàn hạt nhân đối với nhà máy điện
+hạt nhân sử dụng công nghệ lò phản ứng hạt nhân mô-đun nhỏ và trình tự,
+    thủ tục, biểu mẫu trong hoạt động cấp phép nhà máy điện hạt nhân
+
+      Căn cứ Luật Năng lượng nguyên tử số 94/2025/QH15;
+     Căn cứ Nghị định số 316/2025/NĐ-CP ngày 10 tháng 12 năm 2025 của
+Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Năng lượng
+nguyên tử về nhà máy điện hạt nhân, lò phản ứng hạt nhân nghiên cứu;
+     Căn cứ Nghị định số 225/2026/NĐ-CP ngày 24 tháng 6 năm 2026 của
+Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ
+Khoa học và Công nghệ;
+     Theo đề nghị của Cục trưởng Cục An toàn bức xạ và hạt nhân và Vụ trưởng
+Vụ Pháp chế;
+      Bộ trưởng Bộ Khoa học và Công nghệ ban hành Thông tư quy định bảo
+đảm an toàn bức xạ, an toàn hạt nhân đối với nhà máy điện hạt nhân sử dụng
+công nghệ lò phản ứng hạt nhân mô-đun nhỏ và trình tự, thủ tục, biểu mẫu trong
+hoạt động cấp phép nhà máy điện hạt nhân.
+
+
+
+                                                              Chương I
+                                               QUY ĐỊNH CHUNG
+      Điều 1. Phạm vi điều chỉnh
+       Thông tư này quy định chi tiết một số điều của Nghị định số 316/2025/NĐ-CP
+ngày 10 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp
+thi hành Luật Năng lượng nguyên tử về nhà máy điện hạt nhân, lò phản ứng hạt
+nhân nghiên cứu, bao gồm:
+      1. Quy định bảo đảm an toàn bức xạ, an toàn hạt nhân đối với nhà máy điện
+hạt nhân sử dụng công nghệ lò phản ứng hạt nhân mô-đun nhỏ:
+                                        2
+
+      a) Yêu cầu an toàn đối với khảo sát, đánh giá địa điểm đối với nhà máy điện
+hạt nhân sử dụng công nghệ lò phản ứng hạt nhân mô-đun nhỏ quy định tại khoản
+4 Điều 49;
+      b) Yêu cầu an toàn đối với thiết kế nhà máy điện hạt nhân sử dụng công
+nghệ lò phản ứng hạt nhân mô-đun nhỏ quy định tại khoản 2 Điều 50;
+       c) Yêu cầu an toàn bức xạ và an toàn hạt nhân đối với việc xây dựng nhà
+máy điện hạt nhân sử dụng công nghệ lò phản ứng hạt nhân mô-đun nhỏ quy định
+tại khoản 6 Điều 52;
+      d) Yêu cầu an toàn đối với vận hành thử; nội dung chương trình vận hành
+thử; báo cáo kết quả vận hành thử nhà máy điện hạt nhân sử dụng công nghệ lò
+phản ứng hạt nhân mô-đun nhỏ; yêu cầu an toàn đối với vận hành nhà máy điện
+hạt nhân sử dụng công nghệ lò phản ứng hạt nhân mô-đun nhỏ quy định tại khoản
+3 Điều 53;
+       đ) Yêu cầu an toàn đối với chấm dứt hoạt động nhà máy điện hạt nhân sử
+dụng công nghệ lò phản ứng hạt nhân mô-đun nhỏ; nội dung kế hoạch chấm dứt
+hoạt động; nội dung báo cáo đánh giá an toàn giai đoạn chấm dứt hoạt động nhà
+máy điện hạt nhân sử dụng công nghệ lò phản ứng hạt nhân mô-đun nhỏ quy định
+tại khoản 4 Điều 54.
+        2. Quy định trình tự, thủ tục trong phê duyệt, cấp phép nhà máy điện hạt
+nhân:
+      a) Trình tự, thủ tục điều chỉnh chương trình vận hành thử quy định tại khoản
+8 Điều 31;
+      b) Trình tự, thủ tục sửa đổi, gia hạn giấy phép vận hành thử tổ máy điện hạt
+nhân quy định tại điểm b khoản 9 Điều 32;
+      c) Trình tự, thủ tục cho phép tiếp tục vận hành thử tổ máy điện hạt nhân
+quy định tại khoản 6 Điều 33;
+      d) Trình tự, thủ tục sửa đổi, gia hạn giấy phép vận hành nhà máy điện hạt
+nhân quy định tại điểm c khoản 7 Điều 36;
+      đ) Trình tự, thủ tục chấp thuận nâng cấp, cải tạo quan trọng về an toàn đối
+với nhà máy điện hạt nhân quy định tại khoản 4 Điều 42;
+      e) Trình tự, thủ tục sửa đổi giấy phép chấm dứt hoạt động nhà máy điện hạt
+nhân quy định tại khoản 9 Điều 44;
+       g) Trình tự, thủ tục cho phép tiếp tục tháo dỡ nhà máy điện hạt nhân quy
+định tại khoản 4 Điều 46;
+                                         3
+
+      h) Trình tự, thủ tục công nhận nhà máy điện hạt nhân chấm dứt hoạt động
+quy định tại khoản 3 Điều 47.
+      3. Các biểu mẫu sử dụng trong công tác phê duyệt địa điểm, cấp giấy phép
+xây dựng, vận hành thử, vận hành và chấm dứt hoạt động nhà máy điện hạt nhân
+quy định tại khoản 5 Điều 64.
+      Điều 2. Đối tượng áp dụng
+      Thông tư này áp dụng đối với:
+       1. Tổ chức, cá nhân trong nước, người Việt Nam định cư ở nước ngoài, tổ
+chức, cá nhân nước ngoài, tổ chức quốc tế tiến hành các hoạt động liên quan đến
+nhà máy điện hạt nhân sử dụng công nghệ lò phản ứng hạt nhân mô-đun nhỏ được
+đặt cố định trên lãnh thổ Việt Nam.
+      2. Cơ quan quản lý nhà nước, tổ chức, cá nhân khác có liên quan đến việc
+thực hiện trình tự, thủ tục hành chính trong hoạt động phê duyệt địa điểm, cấp
+giấy phép xây dựng, vận hành thử, vận hành và chấm dứt hoạt động nhà máy điện
+hạt nhân trên lãnh thổ Việt Nam.
+      Điều 3. Giải thích từ ngữ
+      Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
+       1. An toàn thụ động là đặc tính thực hiện chức năng an toàn của cấu trúc, hệ
+thống, bộ phận (sau đây gọi chung là hạng mục) chủ yếu dựa vào các quy luật và
+hiện tượng tự nhiên, tính chất của vật liệu hoặc năng lượng được tích trữ bên trong.
+        2. Kinh nghiệm vận hành là tập hợp các thông tin, kiến thức và bài học thu
+được từ các sự kiện, tình huống vận hành bất thường và hoạt động vận hành thực
+tế tại các nhà máy hạt nhân.
+      3. Lân cận địa điểm là khu vực địa lý có bán kính không nhỏ hơn 2 km tính
+từ ranh giới của địa điểm dự kiến đặt lò phản ứng hạt nhân mô-đun nhỏ.
+      4. Mô-đun lò phản ứng (sau đây gọi chung là mô-đun) là một khối hoàn
+chỉnh bao gồm thùng lò, vùng hoạt và các hệ thống được chế tạo, tích hợp sẵn,
+vận chuyển nguyên khối đến địa điểm, vận hành độc lập hoặc kết hợp nhiều mô-
+đun trong cùng một nhà máy.
+      5. Nhà máy nhiều mô-đun là nhà máy điện hạt nhân sử dụng công nghệ lò
+phản ứng hạt nhân mô-đun nhỏ (sau đây gọi là SMR) gồm hai mô-đun trở lên tại
+cùng một địa điểm.
+       6. Quản lý cấu hình là việc kiểm soát kỹ thuật và hành chính nhằm nhận
+diện, ghi nhận các đặc tính kỹ thuật của hạng mục; kiểm soát mọi sự thay đổi và
+                                         4
+
+bảo đảm duy trì liên tục sự nhất quán giữa yêu cầu thiết kế, cấu hình vật lý thực
+tế và tài liệu cấu hình trong suốt vòng đời SMR.
+       7. Thời gian duy trì thụ động là khoảng thời gian mà một chức năng an toàn
+được bảo đảm duy trì khi xảy ra sự kiện mà không cần đến bất kỳ hành động can
+thiệp nào của nhân viên vận hành.
+      8. Tiểu vùng là khu vực địa lý có bán kính không nhỏ hơn 10 km tính từ
+ranh giới của địa điểm dự kiến đặt SMR.
+       9. Vùng là khu vực địa lý có bán kính không nhỏ hơn 100 km tính từ ranh
+giới của địa điểm dự kiến đặt SMR.
+      Điều 4. Hệ thống quản lý chất lượng
+       1. Yêu cầu về hệ thống quản lý chất lượng đối với tổ chức tham gia hoạt
+động khảo sát, đánh giá địa điểm, thiết kế, xây dựng, vận hành thử, vận hành và
+chấm dứt hoạt động SMR thực hiện theo quy định tại Chương VI Thông tư số
+07/2026/TT-BKHCN và quy định tại các khoản 2, 3, 4, 5 và 6 Điều này, đồng thời
+phải bảo đảm kiểm soát toàn bộ vòng đời của mô-đun, hạng mục quan trọng về
+an toàn, phù hợp với đặc điểm chế tạo, lắp ráp tại nhà máy sản xuất, lắp đặt tại địa
+điểm và mô hình nhà máy nhiều mô-đun.
+       2. Đối với nhà máy nhiều mô-đun, hệ thống quản lý chất lượng phải bảo
+đảm kiểm soát sự tương tác giữa các mô-đun và hệ thống dùng chung; phân định
+trách nhiệm, phối hợp và kiểm soát các hoạt động được thực hiện đồng thời tại
+các mô-đun ở các trạng thái khác nhau, bảo đảm không ảnh hưởng bất lợi đến an
+toàn của các mô-đun.
+      3. Yêu cầu đối với giai đoạn thiết kế và chế tạo mô-đun:
+      a) Đối với nhà máy nhiều mô-đun, phải thiết lập và duy trì việc quản lý cấu
+hình, quản lý thay đổi thiết kế, kiểm soát sai khác giữa các mô-đun và bảo đảm
+tính nhất quán của các giải pháp thiết kế có liên quan đến an toàn;
+      b) Phải thiết lập và thực hiện cơ chế quản lý chuỗi cung ứng phù hợp với
+mô hình chế tạo theo mô-đun, bảo đảm kiểm soát chất lượng, khả năng truy xuất
+nguồn gốc và duy trì năng lực giám sát, đánh giá của chủ đầu tư đối với các tổ
+chức tham gia thiết kế, chế tạo, lắp ráp, vận chuyển, lưu giữ và lắp đặt mô-đun.
+Việc quản lý chuỗi cung ứng phải bao gồm phân loại nhà cung ứng theo mức độ
+quan trọng về an toàn và giám sát chặt chẽ các nhà cung ứng cung cấp hạng mục
+và thiết bị quan trọng về an toàn; lưu trữ hồ sơ kết thúc chế tạo và dữ liệu liên
+quan; thực hiện đánh giá lại khi có thay đổi nhà cung ứng;
+                                        5
+
+       c) Chủ đầu tư phải bảo đảm việc kiểm soát chất lượng đối với các hạng mục
+quan trọng về an toàn được lắp ráp ngoài địa điểm (nếu có); thực hiện giám sát,
+kiểm tra và xác nhận phù hợp đối với cơ sở chế tạo và các hoạt động thử nghiệm
+liên quan;
+      d) Đơn vị thiết kế phải kiểm soát các thay đổi trong thiết kế và chế tạo mô-
+đun, bao gồm cả các thay đổi phát sinh trong quá trình lắp ráp ngoài địa điểm, bảo
+đảm đánh giá đầy đủ ảnh hưởng đến an toàn, duy trì tính nhất quán của thiết kế,
+cấu hình và quy trình chế tạo giữa các mô-đun cùng thiết kế.
+      4. Yêu cầu đối với giai đoạn xây dựng, lắp đặt và tích hợp mô-đun:
+       a) Hệ thống quản lý chất lượng phải bảo đảm kiểm soát việc vận chuyển,
+lưu kho, bảo quản, lắp đặt và tích hợp các mô-đun tại địa điểm, bao gồm việc duy
+trì chất lượng của các hạng mục quan trọng về an toàn trong suốt quá trình này;
+      b) Phải thiết lập và duy trì quản lý cấu hình; bảo đảm khả năng truy xuất
+nguồn gốc của các hạng mục quan trọng về an toàn trong toàn bộ quá trình thực
+hiện dự án;
+      c) Đối với các hạng mục quan trọng về an toàn được vận chuyển từ cơ sở
+chế tạo đến địa điểm, chủ đầu tư phải tổ chức kiểm soát các điều kiện vận chuyển,
+bảo vệ hạng mục quan trọng về an toàn khỏi tác động bất lợi và xác minh tình
+trạng bảo đảm an toàn trước khi lắp đặt.
+      5. Yêu cầu đối với giai đoạn vận hành thử và vận hành:
+      a) Phải xem xét và đánh giá ảnh hưởng của việc đưa thêm mô-đun vào vận
+hành thử, vận hành đối với các mô-đun và hệ thống đã được lắp đặt, đặc biệt là
+các hệ thống dùng chung và các hạng mục quan trọng về an toàn;
+      b) Kinh nghiệm từ vận hành thử, vận hành phải được báo cáo, phân tích và
+được cập nhật vào chương trình đào tạo, chương trình vận hành thử, quy trình vận
+hành, tài liệu mô phỏng, kiểm soát cấu hình; xem xét nhu cầu điều chỉnh thiết kế
+và các tài liệu liên quan (nếu có); đối với nhà máy nhiều mô-đun, các bài học kinh
+nghiệm phải được đánh giá và áp dụng cho các mô-đun tiếp theo.
+      6. Yêu cầu đối với giai đoạn chấm dứt hoạt động:
+      a) Phải xác định và thực hiện phương án chấm dứt hoạt động phù hợp với
+đặc điểm thiết kế mô-đun, bao gồm tháo dỡ tại địa điểm hoặc tháo dỡ sau khi di
+chuyển mô-đun ra khỏi địa điểm;
+       b) Trường hợp mô-đun được di chuyển ra khỏi địa điểm để tháo dỡ, phải
+thiết lập và thực hiện các biện pháp kiểm soát nhằm bảo đảm an toàn trong quá
+trình tháo dỡ, vận chuyển, lưu giữ tạm thời và xử lý tiếp theo;
+                                         6
+
+      c) Phải thiết lập và thực hiện cơ chế quản lý, phân loại và xử lý nhiên liệu
+hạt nhân đã qua sử dụng, chất thải phát sinh từ hoạt động chấm dứt hoạt động, bao
+gồm cả chất thải phát sinh từ tháo dỡ mô-đun tại địa điểm và ngoài địa điểm.
+
+
+                                   Chương II
+   YÊU CẦU AN TOÀN ĐỐI VỚI KHẢO SÁT, ĐÁNH GIÁ ĐỊA ĐIỂM
+      Điều 5. Yêu cầu đối với khảo sát, đánh giá địa điểm
+      1. Yêu cầu đối với việc khảo sát, đánh giá địa điểm SMR thực hiện theo
+quy định tại Chương II Thông tư số 07/2026/TT-BKHCN, trừ quy định tại khoản
+4 Điều 5 và khoản 4 Điều 6 Thông tư số 07/2026/TT-BKHCN.
+       2. Khảo sát, đánh giá và lập bản đồ tại địa điểm, lân cận địa điểm, tiểu vùng
+và vùng với độ phân giải phù hợp, tương ứng tỷ lệ 1:200.000 hoặc lớn hơn trong
+phạm vi vùng, tỷ lệ 1:25.000 hoặc lớn hơn trong phạm vi tiểu vùng, tỷ lệ 1:5.000
+hoặc lớn hơn trong phạm vi lân cận địa điểm, tỷ lệ 1:500 hoặc lớn hơn trong phạm
+vi địa điểm.
+       3. Xác định phạm vi vùng được nghiên cứu đối với từng nguy hại bên ngoài
+do tự nhiên và con người gây ra. Xem xét cả cấp độ của nguy hại và khoảng cách
+từ nguồn nguy hại đến địa điểm. Phạm vi vùng được nghiên cứu bảo đảm đủ rộng
+và bao quát để đánh giá các nguy hại như sóng thần, núi lửa, địa chấn, đứt gãy
+hoạt động và các nguy hại tiềm ẩn khác.
+      4. Phạm vi và mức độ chi tiết đối với việc khảo sát, đánh giá địa điểm SMR
+phải được xác định phù hợp với phương pháp tiếp cận theo cấp độ, quy mô công
+suất và thiết kế, hậu quả bức xạ tiềm ẩn trong trường hợp xảy ra sự cố.
+       5. Trường hợp SMR có các đặc điểm đặc thù như bố trí ngầm, bán ngầm,
+nổi, gần bờ hoặc các cấu hình đặc biệt khác, phải đánh giá các nguy hại bên ngoài
+và điều kiện địa điểm có liên quan đến các đặc điểm đặc thù này.
+
+
+                                   Chương III
+                 YÊU CẦU AN TOÀN ĐỐI VỚI THIẾT KẾ
+      Điều 6. Yêu cầu chung về thiết kế
+       1. Yêu cầu an toàn đối với thiết kế SMR thực hiện theo quy định tại Chương
+III Thông tư số 07/2026/TT-BKHCN, các quy định tại khoản 2 Điều 6, các Điều
+7, 8, 9, 10, 11, 12 và 13 Chương này, đồng thời đáp ứng các nguyên tắc chung
+sau:
+                                         7
+
+      a) Tận dụng tối đa các đặc tính an toàn nội tại của công nghệ nhằm ngăn
+ngừa sự cố và giảm thiểu hậu quả bức xạ trong trường hợp xảy ra sự cố;
+       b) Thiết kế phải kết hợp các đặc tính an toàn nội tại, hệ thống an toàn thụ
+động, hệ thống an toàn chủ động phù hợp để thực hiện các chức năng an toàn với
+độ tin cậy, tính độc lập, khả năng kiểm tra và bảo trì tương xứng với mức độ rủi ro;
+       c) Bảo đảm khả năng thực hiện các chức năng an toàn cơ bản trong tất cả
+trạng thái vận hành và điều kiện sự cố;
+       d) Chứng minh an toàn thông qua phân tích, thử nghiệm và đánh giá độc
+lập có kiểm chứng khi áp dụng công nghệ mới, tính năng an toàn mới hoặc cấu
+hình chưa được xác nhận bởi kinh nghiệm vận hành tương đương; đánh giá đầy
+đủ các yếu tố bất định liên quan đến các giả thiết thiết kế, mô hình phân tích và
+các luận chứng an toàn đối với thiết kế lần đầu được triển khai.
+       2. Trường hợp một yêu cầu kỹ thuật cụ thể quy định tại khoản 1 Điều này
+không thể áp dụng trực tiếp hoặc việc áp dụng trực tiếp không phù hợp do đặc thù
+thiết kế SMR, có thể áp dụng giải pháp kỹ thuật thay thế với điều kiện:
+       a) Giải pháp thay thế phải bảo đảm mức độ an toàn tương đương hoặc cao
+hơn trên cơ sở phân tích an toàn và các bằng chứng kỹ thuật phù hợp. Giải pháp
+thay thế không được làm suy giảm mức độ bảo vệ theo chiều sâu, an toàn bức xạ,
+an toàn hạt nhân và an ninh hạt nhân theo quy định của pháp luật;
+       b) Giải pháp thay thế, điều kiện áp dụng và các ràng buộc kèm theo phải
+được thể hiện đầy đủ trong Báo cáo phân tích an toàn và tài liệu có liên quan thuộc
+hồ sơ đề nghị cấp phép tại từng giai đoạn, làm cơ sở để xem xét, đánh giá trong
+quá trình thẩm định hồ sơ cấp phép theo quy định.
+      Điều 7. Bảo vệ theo chiều sâu
+      1. Thiết kế SMR phải bảo đảm đầy đủ các cấp độ bảo vệ theo chiều sâu
+theo quy định tại Điều 34 Thông tư số 07/2026/TT-BKHCN.
+      2. Đối với nhà máy nhiều mô-đun, thiết kế phải xác định rõ phạm vi áp
+dụng từng cấp độ bảo vệ theo chiều sâu ở cấp mô-đun và cấp nhà máy, bảo đảm
+không có khoảng trống và không có sự chồng chéo bất hợp lý giữa các cấp độ,
+đồng thời phải xác định ngưỡng sự cố tại một mô-đun dẫn tới yêu cầu khởi động
+hành động bảo vệ bổ sung ở các mô-đun liền kề, ngăn ngừa lan truyền sự cố giữa
+các mô-đun.
+      3. Thiết kế phải xem xét ảnh hưởng của các hệ thống dùng chung, các nguy
+hại bên trong, nguy hại bên ngoài và các sự kiện có khả năng ảnh hưởng đồng thời
+đến nhiều mô-đun nhằm không làm suy giảm việc thực hiện các chức năng an toàn
+                                       8
+
+và hiệu quả của các cấp độ bảo vệ theo chiều sâu trong tất cả các trạng thái vận
+hành và điều kiện sự cố.
+      Điều 8. An toàn thụ động, đặc tính an toàn nội tại và thiết kế mô-đun hóa
+      1. Đối với hệ thống an toàn thụ động được bố trí thay thế hoặc bổ sung cho
+hệ thống an toàn chủ động, phải đáp ứng thêm các yêu cầu quy định tại khoản 2
+và khoản 3 Điều này. Việc áp dụng các đặc tính an toàn nội tại, hệ thống an toàn
+thụ động hoặc các giải pháp thiết kế tiên tiến không được làm suy giảm yêu cầu
+thực hiện đầy đủ các cấp độ bảo vệ theo chiều sâu và phải chứng minh tính độc
+lập hợp lý giữa các cấp độ này.
+      2. Phải xác định thời gian cần thiết để hệ thống an toàn thụ động thực hiện
+chức năng an toàn, thời gian duy trì thụ động và chứng minh khả năng đáp ứng
+của hệ thống trong suốt thời gian đó trên cơ sở phân tích an toàn và kết quả thử
+nghiệm phù hợp; các giả thiết và điều kiện áp dụng của thời gian này phải được
+xác định rõ trong cơ sở thiết kế và báo cáo phân tích an toàn.
+      3. Hiệu quả thực hiện chức năng an toàn của hệ thống an toàn thụ động phải
+được chứng minh trên cơ sở:
+       a) Thử nghiệm có tính đại diện đối với các hiện tượng chi phối việc thực
+hiện chức năng của hệ thống, kết hợp với chương trình tính toán đã được kiểm
+chứng nhằm xác nhận cơ chế khởi động, vận hành và duy trì chức năng của hệ
+thống trong toàn bộ dải điều kiện vận hành và điều kiện sự cố được xem xét trong
+cơ sở thiết kế;
+      b) Phân tích định lượng độ bất định để đánh giá ảnh hưởng của các tham
+số đầu vào đến hiệu quả của hệ thống;
+       c) Đánh giá sự suy giảm hiệu quả của hệ thống theo thời gian, ảnh hưởng
+của lão hóa và các điều kiện môi trường vận hành; xây dựng chương trình kiểm
+tra, bảo trì và giám sát phù hợp;
+      d) Chứng minh các đặc tính an toàn nội tại và hệ thống an toàn thụ động
+được sử dụng bảo đảm thực hiện các chức năng an toàn theo thiết kế và không
+làm suy giảm việc thực hiện nguyên tắc bảo vệ theo chiều sâu;
+       đ) Xác định rõ tiêu chí sai hỏng của hệ thống an toàn thụ động và các biện
+pháp duy trì hoặc phục hồi chức năng an toàn khi hệ thống bị sai hỏng. Xác định
+các biện pháp cần thiết để tiếp tục bảo đảm chức năng an toàn sau khi kết thúc
+thời gian thực hiện chức năng của hệ thống và các hành động can thiệp cần thiết
+của nhân viên vận hành sau khi kết thúc thời gian duy trì thụ động.
+       4. Trường hợp thiết kế kết hợp hệ thống an toàn chủ động và hệ thống an
+toàn thụ động, phải quy định rõ thứ tự ưu tiên và điều kiện chuyển đổi, bảo đảm
+                                       9
+
+tính độc lập chức năng và vật lý giữa hai loại hệ thống để tránh sai hỏng cùng
+nguyên nhân.
+      5. Trường hợp các hạng mục quan trọng về an toàn được tổ hợp thành mô-
+đun tại nhà máy chế tạo để vận chuyển đến địa điểm xây dựng, thiết kế phải bảo
+đảm việc chế tạo, lưu kho, vận chuyển, lắp đặt và tích hợp mô-đun không làm suy
+giảm chất lượng và khả năng thực hiện chức năng của các hạng mục quan trọng
+về an toàn; thiết kế phải xem xét và đánh giá các tác động cơ học, nhiệt, môi
+trường và các điều kiện bất lợi khác có thể phát sinh trong các hoạt động này.
+      Điều 9. Nhà máy nhiều mô-đun và hệ thống dùng chung
+       1. Đối với nhà máy nhiều mô-đun, thiết kế phải bảo đảm hoạt động bảo trì,
+vận hành thử, thay đổi trạng thái hoặc sự cố tại một mô-đun không gây tác động
+tiêu cực đến mức độ an toàn của các mô-đun còn lại.
+      2. Nguyên tắc dùng chung hệ thống giữa các mô-đun:
+      a) Được phép dùng chung hệ thống không quan trọng về an toàn;
+        b) Được phép dùng chung hệ thống quan trọng về an toàn trừ trường hợp
+quy định tại điểm c khoản 2 Điều này nếu chứng minh được rằng hoạt động bảo
+trì tại một mô-đun không làm suy giảm chức năng của hệ thống đối với các mô-
+đun còn lại;
+       c) Không được dùng chung các hệ thống an toàn và tính năng an toàn cho
+điều kiện mở rộng thiết kế, trừ trường hợp chứng minh được rằng cấu hình dùng
+chung bảo đảm độc lập chức năng và phân cách vật lý giữa các mô-đun, không
+làm suy giảm nguyên tắc bảo vệ theo chiều sâu và khả năng duy trì chức năng an
+toàn trong trường hợp bảo trì hoặc sự cố đồng thời tại các mô-đun; hồ sơ thiết kế
+phải xác định rõ biện pháp bảo vệ chống lan truyền hỏa hoạn, ngập lụt, hư hỏng
+cơ học và sai hỏng cùng nguyên nhân đối với hệ thống an toàn dùng chung.
+       3. Phân tích sai hỏng cùng nguyên nhân phải được thực hiện cho tất cả các
+hệ thống dùng chung và chứng minh rằng không có nguy cơ mất đồng thời khả
+năng thực hiện chức năng an toàn của nhiều mô-đun. Phân tích an toàn phải xem
+xét các sự kiện, nguy hại bên trong và bên ngoài có khả năng ảnh hưởng đồng thời
+đến nhiều mô-đun hoặc hệ thống dùng chung, có xét đến trường hợp các mô-đun
+ở trạng thái vận hành khác nhau.
+      4. Bố trí mặt bằng nhiều mô-đun phải bảo đảm tách biệt vật lý giữa các mô-
+đun để ngăn ngừa lan truyền hỏa hoạn, ngập lụt nội bộ và hư hỏng cơ học.
+      5. Đối với nhà máy nhiều mô-đun, phòng điều khiển có thể được dùng
+chung, với điều kiện:
+                                       10
+
+      a) Giao diện người-máy bảo đảm nhân viên vận hành có thể theo dõi và
+kiểm soát từng mô-đun một cách độc lập;
+      b) Phân tích yếu tố con người chứng minh không có nguy cơ nhầm lẫn tác
+động giữa các mô-đun trong tất cả các trạng thái vận hành và điều kiện sự cố.
+      6. Trường hợp thiết kế cho phép mở rộng số lượng mô-đun so với cấu hình
+ban đầu, phải xác định rõ giới hạn tối đa về số lượng mô-đun và cấu hình mặt
+bằng tương ứng, trên cơ sở đánh giá năng lực dự phòng của các hệ thống dùng
+chung, cơ sở hạ tầng hỗ trợ, khả năng ứng phó sự cố tại địa điểm.
+      Điều 10. Hệ thống giam giữ vật liệu phóng xạ
+       1. Chức năng giam giữ vật liệu phóng xạ phải được bảo đảm trong tất cả
+các trạng thái vận hành và điều kiện sự cố, thông qua một hệ thống gồm nhiều rào
+cản vật lý độc lập phù hợp với đặc tính công nghệ của lò phản ứng.
+      2. Vai trò, chức năng và mức độ đóng góp của từng hạng mục thực hiện
+chức năng giam giữ vật liệu phóng xạ phải được xác định và chứng minh.
+       3. Trường hợp nhiên liệu tồn tại ở dạng lỏng hoặc áp dụng công nghệ không
+sử dụng các rào cản truyền thống của lò nước nhẹ, các tiêu chí chấp nhận thay thế
+phù hợp phải được xác định và chứng minh dựa trên đặc tính công nghệ, đặc tính
+hóa học nội tại của nhiên liệu, cơ chế lưu giữ sản phẩm phân hạch và kiểm soát
+phát thải phóng xạ; các tiêu chí này phải được chứng minh bằng phân tích an toàn
+và dữ liệu hỗ trợ phù hợp.
+      4. Cấu trúc hoặc hệ thống thực hiện chức năng giam giữ vật liệu phóng xạ
+phải được thiết kế để bảo vệ các hạng mục quan trọng về an toàn trước nguy hại
+bên trong và bên ngoài, đồng thời bảo đảm chức năng che chắn bức xạ trong tất
+cả các trạng thái vận hành.
+      5. Đối với các thiết kế áp dụng giải pháp giam giữ vật liệu phóng xạ khác
+với cấu trúc giam giữ truyền thống, việc loại trừ trên thực tế khả năng xảy ra các
+điều kiện dẫn đến phát thải sớm hoặc phát thải lượng lớn vật liệu phóng xạ phải
+được chứng minh thông qua phân tích an toàn, bao gồm phân tích nguồn phát thải
+phóng xạ phù hợp với công nghệ được lựa chọn.
+      Điều 11. Kiểm soát phản ứng hạt nhân, dừng lò an toàn và tải nhiệt dư
+       1. Đối với lò phản ứng làm mát bằng nước, thực hiện theo các quy định
+tương ứng tại Chương III Thông tư số 07/2026/TT-BKHCN và điểm a khoản 4
+Điều này. Đối với lò phản ứng không làm mát bằng nước, thực hiện theo các quy
+định tương ứng tại Chương III Thông tư số 07/2026/TT-BKHCN và các yêu cầu
+tại các khoản 2, 3 và 4 Điều này; trường hợp không thể áp dụng trực tiếp hoặc
+                                       11
+
+việc áp dụng trực tiếp không phù hợp do đặc thù thiết kế, việc áp dụng giải pháp
+kỹ thuật thay thế thực hiện theo khoản 2 Điều 6 Thông tư này.
+       2. Trường hợp thiết kế sử dụng cơ chế dừng lò hoặc trạng thái an toàn khác
+với lò phản ứng làm mát bằng nước, phải thực hiện các yêu cầu sau:
+       a) Định nghĩa rõ trạng thái an toàn đối với thiết kế đó và chứng minh trạng
+thái đó đáp ứng mục tiêu an toàn;
+        b) Chứng minh rằng ít nhất hai hệ thống độc lập và đa dạng để đạt và duy
+trì trạng thái an toàn đã được tích hợp trong thiết kế;
+       c) Chứng minh khả năng duy trì trạng thái an toàn trong khoảng thời gian
+cần thiết mà không phụ thuộc vào một cơ chế, một hệ thống hoặc một nguồn năng
+lượng đơn lẻ.
+       3. Đối với lò phản ứng sử dụng nhiên liệu lỏng hoặc muối nóng chảy đồng
+thời làm nhiên liệu và chất tải nhiệt, phải phân tích và chứng minh việc kiểm soát
+phản ứng hạt nhân dây chuyền trong điều kiện lưu thông nhiên liệu và điều kiện
+thay đổi thành phần hóa học của nhiên liệu và các trạng thái vận hành hoặc điều
+kiện sự cố có thể ảnh hưởng đến phân bố nhiên liệu.
+      4. Đối với hệ thống tải nhiệt dư khỏi vùng hoạt lò phản ứng, thiết kế phải:
+       a) Bảo đảm hệ thống tải nhiệt dư thụ động hoạt động tin cậy trong điều kiện
+mất điện lưới và mất tất cả nguồn điện dự phòng; đánh giá các bất định và điều
+kiện biên bất lợi có thể ảnh hưởng đến khả năng thực hiện chức năng tải nhiệt dư;
+       b) Trường hợp thiết kế viện dẫn quán tính nhiệt, công suất riêng nhỏ hoặc
+đặc tính vật lý khác để tăng độ dự trữ an toàn, phải chứng minh bằng phân tích và
+dữ liệu thực nghiệm phù hợp;
+       c) Trường hợp SMR sử dụng chất tải nhiệt có đặc tính vật lý-hóa học đặc
+thù (bao gồm kim loại lỏng, muối nóng chảy hoặc khí), phải chứng minh hệ thống
+tải nhiệt dư phù hợp với đặc tính đó, bao gồm nguy cơ đông đặc, ăn mòn, cháy
+hoặc phản ứng hóa học với không khí hay hơi nước.
+      5. Đối với nhà máy nhiều mô-đun, phải xem xét khả năng xảy ra đồng thời
+nhu cầu tải nhiệt dư tại nhiều mô-đun và chứng minh rằng các hệ thống liên quan
+vẫn có khả năng thực hiện đầy đủ chức năng an toàn trong các trường hợp này.
+      Điều 12. Sự kiện khởi phát giả định, sự cố trong cơ sở thiết kế và điều
+kiện mở rộng thiết kế
+      1. Thiết kế phải được xây dựng trên cơ sở các yêu cầu sau đây:
+      a) Danh mục sự kiện khởi phát giả định đặc thù cho loại công nghệ SMR
+phải được xác định bằng phương pháp tiếp cận có hệ thống, bao gồm cả các sự
+                                        12
+
+kiện khởi phát giả định ảnh hưởng đồng thời đến nhiều hoặc tất cả các mô-đun và
+các sự kiện phát sinh từ hệ thống dùng chung;
+       b) Thiết kế có thể loại trừ một số sự kiện khởi phát giả định nếu cấu hình
+thiết kế vật lý loại trừ được sự kiện đó; việc loại trừ chỉ được chấp nhận khi có
+luận chứng kỹ thuật đầy đủ trên cơ sở phân tích an toàn tất định, phân tích an toàn
+xác suất, dữ liệu thực nghiệm và kinh nghiệm vận hành;
+      c) Đối với nhà máy nhiều mô-đun, phải xác định rõ nguyên tắc phân tích
+an toàn đối với trường hợp sự cố trong cơ sở thiết kế xảy ra tại một mô-đun có
+khả năng ảnh hưởng đến khả năng vận hành an toàn của các mô-đun còn lại;
+      d) Đối với nhà máy nhiều mô-đun, phải xem xét các kịch bản điều kiện mở
+rộng thiết kế xảy ra đồng thời tại nhiều mô-đun do sai hỏng cùng nguyên nhân;
+phải bảo đảm có các biện pháp, tiêu chí và phương tiện hỗ trợ cho việc xây dựng
+hướng dẫn quản lý sự cố nghiêm trọng ở cấp độ toàn nhà máy;
+      đ) Việc lựa chọn các điều kiện mở rộng thiết kế phải được luận chứng trên
+cơ sở kết hợp phân tích an toàn tất định, phân tích an toàn xác suất và bảo đảm
+phù hợp với đặc tính công nghệ.
+       2. Thiết kế SMR phải được chứng minh an toàn trên cơ sở phân tích an toàn
+tất định và phân tích an toàn xác suất, trong đó bao quát đầy đủ các đặc trưng thiết
+kế đặc thù của SMR, nhà máy nhiều mô-đun và các hiện tượng đặc thù của công
+nghệ áp dụng; đối với thiết kế lần đầu được triển khai, phải đánh giá đầy đủ các
+bất định liên quan đến các giả thiết thiết kế.
+       3. Khả năng xảy ra phát thải sớm hoặc phát thải lượng lớn vật liệu phóng
+xạ ra môi trường phải được chứng minh là đã được loại trừ trên thực tế, phù hợp
+với mục tiêu an toàn áp dụng cho SMR trên cơ sở phân tích an toàn tất định và
+phân tích an toàn xác suất, gắn với các đặc tính vật lý cụ thể của thiết kế đó. Việc
+chứng minh phải xem xét cơ chế phát thải phóng xạ đặc thù và các nguồn phát
+thải phóng xạ phù hợp với công nghệ được áp dụng.
+      Điều 13. Yêu cầu bổ sung đối với SMR loại đầu tiên triển khai
+      Đối với SMR thuộc loại lần đầu triển khai hoặc chưa có kinh nghiệm vận
+hành thương mại trên thế giới, phải thực hiện các yêu cầu sau đây:
+       1. Xác định vấn đề thiết kế, giả thiết thiết kế hoặc dữ liệu chưa được chứng
+minh, kiểm chứng đầy đủ tại thời điểm nộp hồ sơ đề nghị cấp giấy phép xây dựng
+nhà máy điện hạt nhân; lập kế hoạch giải quyết, kèm thời hạn hoàn thành và trình
+bày trong hồ sơ đề nghị cấp giấy phép xây dựng.
+      2. Xác định, đánh giá và quản lý các bất định liên quan đến thiết kế, dữ liệu
+đầu vào, mô hình tính toán, các hiện tượng vật lý quan trọng về an toàn và các
+                                       13
+
+tính năng an toàn của thiết kế; áp dụng các phương pháp tiếp cận bảo thủ phù hợp
+trong thiết kế và phân tích an toàn để bù đắp cho các bất định này, với mức độ bảo
+thủ và phạm vi quản lý tương xứng với ý nghĩa an toàn của từng yếu tố bất định
+và hậu quả bức xạ tiềm tàng của loại công nghệ SMR.
+       3. Xác định các vị trí đo và các phương tiện cần thiết để thu thập dữ liệu
+vận hành từ mô-đun SMR đầu tiên nhằm xác nhận các giả thiết thiết kế, đánh giá
+các tính năng an toàn, cải tiến thiết kế và hỗ trợ đánh giá, thẩm định an toàn cho
+các mô-đun tiếp theo.
+       4. Xây dựng chương trình theo dõi, đánh giá và phản hồi kinh nghiệm từ
+quá trình chế tạo, xây dựng, vận hành thử và vận hành mô-đun đầu tiên nhằm xác
+nhận cơ sở thiết kế và cập nhật các kết quả phân tích an toàn khi cần thiết.
+
+
+                                  Chương IV
+                YÊU CẦU AN TOÀN ĐỐI VỚI XÂY DỰNG
+      Điều 14. Nguyên tắc chung và đặc thù áp dụng đối với nhà máy điện
+hạt nhân sử dụng công nghệ SMR
+      1. Hoạt động xây dựng SMR thực hiện theo quy định của pháp luật về xây
+dựng, các quy định tại Mục 4 Chương VI Thông tư số 07/2026/TT-BKHCN và
+các yêu cầu đặc thù về an toàn bức xạ, an toàn hạt nhân cho SMR được quy định
+tại Chương IV Thông tư này.
+       2. Hoạt động xây dựng SMR phải bảo đảm các hạng mục được chế tạo, lắp
+ráp, lắp đặt và bàn giao đúng thiết kế và phân loại an toàn đã được phê duyệt.
+      3. Mức độ nghiêm ngặt của các biện pháp kiểm soát chất lượng, kiểm tra,
+thử nghiệm và giám sát được xác định tương xứng với xác suất xảy ra, mức độ rủi
+ro và mức độ hậu quả của từng hạng mục; trong đó có tính đến phân loại an toàn
+của hạng mục, đặc thù loại công nghệ SMR, lắp ráp ngoài địa điểm và rủi ro phát
+sinh do xây dựng đồng thời nhiều mô-đun trên cùng địa điểm.
+      4. Đối với nhà máy nhiều mô-đun, chủ đầu tư phải đánh giá tương tác an
+toàn giữa các mô-đun đang được xây dựng với các mô-đun đang vận hành thử
+hoặc đang vận hành; phải thiết lập các biện pháp kiểm soát hoạt động đồng thời
+giữa xây dựng, lắp đặt, vận hành thử và vận hành nhằm bảo đảm không gây ảnh
+hưởng bất lợi đến an toàn của các mô-đun.
+      5. Đối với các hạng mục được chế tạo trước khi cấp phép xây dựng, chủ
+đầu tư phải lập danh mục và thuyết minh việc áp dụng hệ thống quản lý chất lượng
+phù hợp phương pháp tiếp cận theo cấp độ.
+                                       14
+
+      6. Khi phát hiện khuyết tật, sai khác hoặc không phù hợp có tính hệ thống
+tại một mô-đun, chủ đầu tư, nhà chế tạo phải đánh giá tác động và kiểm tra tương
+ứng đối với tất cả mô-đun cùng lô đang chế tạo, lắp đặt hoặc vận hành và thực
+hiện các biện pháp khắc phục phù hợp.
+      Điều 15. Kiểm soát việc thực hiện đồng thời thiết kế và xây dựng
+       1. Việc thiết kế và xây dựng chỉ được thực hiện đồng thời đối với các hạng
+mục không thuộc hạng mục quan trọng về an toàn và tuân thủ quy định của pháp
+luật về xây dựng.
+      2. Kết quả đánh giá rủi ro của việc thực hiện đồng thời thiết kế và xây dựng
+phải được cập nhật định kỳ và khi có thay đổi. Kết quả đánh giá này sử dụng làm
+cơ sở cho:
+       a) Xác định cấp độ kiểm soát, điểm dừng kỹ thuật, điểm chứng kiến,
+phương pháp, tiêu chí chấp nhận và trách nhiệm của các bên trong hoạt động kiểm
+tra, thử nghiệm hạng mục ở từng giai đoạn;
+      b) Xác định kế hoạch ứng phó;
+      c) Cập nhật công tác quản lý cấu hình và quản lý thay đổi.
+      Điều 16. Chế tạo mô-đun
+      1. Chủ đầu tư phải bảo đảm nhà máy chế tạo mô-đun, kể cả ở nước ngoài,
+áp dụng hệ thống quản lý chất lượng phù hợp với quy định tại khoản 3 Điều 4
+Thông tư này và quy định pháp luật về xây dựng.
+       2. Hồ sơ kết thúc chế tạo gồm bản vẽ chế tạo, hồ sơ vật liệu, kết quả kiểm
+tra không phá hủy, kết quả thử nghiệm tại cơ sở chế tạo, hồ sơ không phù hợp và
+hành động khắc phục. Hồ sơ này phải được lập khi kết thúc chế tạo mỗi mô-đun
+và bảo đảm khả năng truy xuất nguồn gốc đối với từng hạng mục quan trọng về
+an toàn và được lưu giữ trong toàn bộ vòng đời nhà máy.
+      Điều 17. Bảo quản, vận chuyển, tiếp nhận và lắp đặt mô-đun
+      1. Mô-đun phải được bảo quản, phòng ngừa ăn mòn, áp dụng các biện pháp
+hành chính và kỹ thuật để ngăn ngừa vật chất lạ rơi vào hoặc bị bỏ quên trong các
+hạng mục trong quá trình chế tạo, vận chuyển, lưu kho và lắp đặt mô-đun.
+        2. Khi tiếp nhận mô-đun tại địa điểm, chủ đầu tư phải kiểm tra tình trạng
+vật lý, đối chiếu hồ sơ vận chuyển, đánh giá tính toàn vẹn của mô-đun và xác nhận
+rằng các điều kiện vận chuyển không làm ảnh hưởng đến các chức năng an toàn
+đã được chứng minh trong thiết kế.
+                                        15
+
+       3. Khi áp dụng giải pháp lắp đặt, tích hợp mô-đun, chủ đầu tư phải thực
+hiện xác minh và xác thực để chứng minh giải pháp lắp đặt, tích hợp mô-đun đáp
+ứng yêu cầu về an toàn, độ tin cậy và khả năng thực hiện chức năng của các hạng
+mục có liên quan; không làm suy giảm mức độ an toàn đã được thiết lập trong cơ
+sở thiết kế.
+
+
+                                   Chương V
+             YÊU CẦU AN TOÀN ĐỐI VỚI VẬN HÀNH THỬ
+      Điều 18. Phạm vi và yêu cầu chung đối với vận hành thử
+      1. Phạm vi vận hành thử:
+      a) Hoạt động vận hành thử có nhiên liệu chỉ được thực hiện tại địa điểm
+nhà máy điện hạt nhân; không được nạp nhiên liệu vào lò phản ứng hoặc thực
+hiện vận hành thử có nhiên liệu ngoài địa điểm nhà máy điện hạt nhân;
+       b) Hoạt động vận hành thử không có nhiên liệu phải được thực hiện tại địa
+điểm nhà máy điện hạt nhân, kể cả trường hợp đã thực hiện thử nghiệm ngoài địa
+điểm. Riêng kết quả thử nghiệm riêng lẻ đối với các bộ phận được thực hiện ngoài
+địa điểm nhà máy điện hạt nhân có thể được xem xét chấp nhận một phần hoặc
+toàn bộ mà không phải thử nghiệm lại nếu chứng minh được điều kiện thử nghiệm
+phù hợp và kết quả vẫn có giá trị sau quá trình vận chuyển, lắp đặt và tích hợp tại
+địa điểm.
+      2. Việc vận hành thử SMR phải tuân thủ quy định tại Điều 30 Nghị định số
+316/2025/NĐ-CP và các yêu cầu sau đây:
+       a) Trước khi chuyển giai đoạn, phải rà soát, đánh giá kết quả thử nghiệm
+của giai đoạn trước, mức độ đáp ứng các điều kiện chuyển giai đoạn và ảnh hưởng
+đến an toàn của các thử nghiệm chưa thực hiện hoặc chưa hoàn thành. Chỉ được
+chuyển giai đoạn khi đáp ứng các điều kiện theo chương trình vận hành thử đã
+được phê duyệt và đã khắc phục các tồn tại ảnh hưởng đến an toàn của giai đoạn
+tiếp theo; các tồn tại còn lại phải được đánh giá, có biện pháp kiểm soát phù hợp
+và thời hạn khắc phục;
+      b) Đối với nhà máy nhiều mô-đun, chương trình vận hành thử phải:
+      Xác định điều kiện và trình tự vận hành thử từng mô-đun, vận hành thử
+đồng thời nhiều mô-đun và thử nghiệm các hệ thống dùng chung;
+      Bao gồm cơ chế quản lý giao diện, kiểm soát cấu hình, nội dung thử nghiệm
+tương tác an toàn giữa các mô-đun, các hệ thống dùng chung, có tính đến các
+                                        16
+
+trạng thái vận hành khác nhau của các mô-đun trong quá trình vận hành thử, bao
+gồm cả trường hợp một hoặc nhiều mô-đun đang được xây dựng, vận hành thử,
+vận hành hoặc bảo trì; đánh giá ảnh hưởng của việc đưa thêm mô-đun vào vận hành
+thử đối với các mô-đun đang vận hành và các hệ thống dùng chung; đánh giá ảnh
+hưởng của các hệ thống dùng chung đối với khả năng duy trì chức năng an toàn
+của từng mô-đun trong các chế độ vận hành bình thường và điều kiện sự cố.
+      Điều 19. Tổ chức và quản lý hoạt động vận hành thử
+       1. Cục An toàn bức xạ và hạt nhân thực hiện giám sát an toàn bức xạ, an
+toàn hạt nhân trong vận hành thử; kiểm tra, đánh giá kết quả tại các điểm dừng kỹ
+thuật, điểm chứng kiến theo chương trình vận hành thử đã được phê duyệt và
+chương trình giám sát.
+      2. Chủ đầu tư, tổ chức vận hành thử phải thực hiện đầy đủ trách nhiệm quy
+định tại Điều 34 Nghị định số 316/2025/NĐ-CP và các trách nhiệm sau:
+       a) Thiết lập cơ cấu tổ chức, xác định rõ quyền hạn, trách nhiệm của các tổ
+chức, cá nhân tham gia vận hành thử; điều phối hoạt động giữa các nhóm xây
+dựng, vận hành thử, vận hành, đơn vị thiết kế, chế tạo, hỗ trợ kỹ thuật và các bên
+liên quan khác (nếu có);
+      b) Lập kế hoạch và bố trí đầy đủ nguồn lực cho vận hành thử, bao gồm nhân
+sự, cơ sở hạ tầng, môi trường làm việc, thông tin, vật tư và tài chính; kiểm soát
+năng lực và hoạt động của các nhà thầu tham gia vận hành thử;
+       c) Bảo đảm nhân sự tham gia vận hành thử có trình độ, kinh nghiệm và
+năng lực phù hợp với nhiệm vụ được giao và mức độ quan trọng về an toàn của
+công việc; được đào tạo, cấp chứng chỉ theo quy định; đánh giá năng lực nhân sự
+trong quá trình vận hành thử và bố trí nhân sự dự kiến vận hành nhà máy tham gia
+từ giai đoạn sớm;
+       d) Bảo đảm hoạt động vận hành thử phù hợp với thiết kế được phê duyệt, các
+yêu cầu an toàn, giới hạn và điều kiện vận hành áp dụng; kiểm soát cấu hình thiết
+kế, các thay đổi, sai lệch, khiếm khuyết và sự kiện bất thường; đánh giá ảnh hưởng
+đến an toàn, thực hiện các biện pháp khắc phục và thử nghiệm lại khi cần thiết;
+      đ) Duy trì hoạt động giám sát, bảo trì, kiểm tra và thử nghiệm cần thiết để
+bảo đảm tình trạng kỹ thuật của các cấu trúc, hệ thống và bộ phận trong quá trình
+vận hành thử; lập, lưu giữ hồ sơ vận hành, bảo trì từ khi thiết bị được đưa vào vận
+hành thử lần đầu và chuyển giao cho tổ chức vận hành;
+                                       17
+
+       e) Bảo đảm thực hiện các yêu cầu về bảo vệ bức xạ, quản lý chất thải phóng
+xạ, an toàn cháy, nổ, bảo vệ thực thể, bảo vệ môi trường và quản lý hồ sơ phù hợp
+với từng giai đoạn vận hành thử;
+       g) Thiết lập và duy trì các biện pháp chuẩn bị, ứng phó sự cố phù hợp với
+từng giai đoạn vận hành thử; bảo đảm các biện pháp ứng phó sự cố cần thiết được
+thiết lập trước khi nhiên liệu hạt nhân được đưa đến địa điểm và được kiểm tra,
+diễn tập trước khi bắt đầu nạp nhiên liệu; có tính đến nguy cơ từ hoạt động xây
+dựng và sự tồn tại đồng thời của các mô-đun, tổ máy ở các trạng thái khác nhau
+trên cùng địa điểm;
+       h) Bảo đảm các thỏa thuận với nhà cung cấp công nghệ, nhà chế tạo và
+các bên liên quan bao gồm các nội dung cần thiết để bảo đảm sự tham gia giám
+sát, chứng kiến của Cục An toàn bức xạ và hạt nhân đối với các thử nghiệm liên
+quan đến an toàn bức xạ và hạt nhân, phù hợp với điều ước quốc tế mà nước
+Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và pháp luật của quốc gia nơi
+đặt cơ sở chế tạo.
+      3. Chủ đầu tư, tổ chức vận hành thử phải thiết lập và thực hiện quy trình
+phối hợp, bàn giao trong vận hành thử, bảo đảm:
+       a) Kiểm soát công việc và trao đổi thông tin giữa các nhóm tham gia; kiểm
+soát sự tương tác giữa các hoạt động thử nghiệm, các hệ thống, mô-đun, tổ máy
+trên cùng địa điểm, bao gồm cả các hệ thống dùng chung; bảo đảm nhân sự phòng
+điều khiển được cung cấp đầy đủ thông tin về các công việc đang thực hiện, trạng
+thái hệ thống và các thay đổi có ảnh hưởng đến an toàn;
+      b) Xác định rõ trách nhiệm quản lý, kiểm soát đối với các khu vực xây dựng,
+vận hành thử, các hệ thống đã bàn giao và thiết bị tạm thời; thực hiện các biện
+pháp kiểm soát, cô lập cần thiết nhằm ngăn ngừa ảnh hưởng bất lợi giữa các hoạt
+động xây dựng, vận hành thử và vận hành;
+       c) Thực hiện bàn giao hệ thống và chuyển giao trách nhiệm quản lý, kiểm
+soát theo từng bước giữa các nhóm xây dựng, vận hành thử và vận hành trên cơ
+sở kết quả kiểm tra, thử nghiệm đáp ứng yêu cầu; xác định rõ điều kiện, phạm vi,
+trách nhiệm và các tồn tại cần giải quyết khi bàn giao;
+      d) Bảo đảm hồ sơ, tài liệu, dữ liệu kỹ thuật và kết quả thử nghiệm phục vụ
+bàn giao đầy đủ, chính xác, được kiểm soát theo hệ thống quản lý chất lượng; tổ
+chức rà soát hồ sơ, kiểm tra thực tế tình trạng hệ thống trước khi bàn giao và
+chuyển giao các dữ liệu cần thiết phục vụ vận hành, bảo trì và đánh giá an toàn.
+                                       18
+
+     Điều 20. Nội dung chương trình vận hành thử và các giai đoạn, điểm
+dừng kỹ thuật trong vận hành thử
+      Chương trình vận hành thử phải tuân thủ phạm vi, các yêu cầu đối với hoạt
+động vận hành thử quy định tại Điều 18 Thông tư này và bao gồm các nội dung chính
+sau đây:
+       1. Mô tả các hoạt động cần thiết để xác nhận các giả thiết thiết kế, các mô
+hình phân tích và các tính năng an toàn quan trọng được sử dụng; bao quát toàn bộ
+trạng thái và điều kiện vận hành của nhà máy trong phạm vi khả thi theo thiết kế
+được phê duyệt và báo cáo phân tích an toàn; bảo đảm các thử nghiệm không đưa
+nhà máy vào trạng thái chưa được phân tích an toàn.
+       2. Xác định phạm vi, địa điểm thực hiện các thử nghiệm, trách nhiệm về an
+toàn tại các mốc quan trọng, đặc biệt đối với việc vận chuyển, lưu giữ, nạp nhiên
+liệu và điều kiện chuyển sang các giai đoạn tiếp theo.
+      3. Được phân chia thành các giai đoạn, xác định các điểm dừng kỹ thuật,
+điểm chứng kiến theo quy định, mốc tiến độ phù hợp và điều kiện chuyển giai đoạn;
+xác định mục tiêu, phạm vi, phương pháp và tiêu chí chấp nhận đối với từng thử
+nghiệm. Tiêu chí chấp nhận phải phù hợp với yêu cầu an toàn, mục tiêu thiết kế, có
+xem xét sai số đo lường và mức độ quan trọng về an toàn.
+      4. Bao gồm các giai đoạn thử nghiệm chính sau đây:
+      a) Giai đoạn thử nghiệm trước khi vận hành có nhiên liệu, gồm:
+      Thử nghiệm “lạnh”: khởi động ban đầu các hệ thống chất lưu và hệ thống
+hỗ trợ để thu thập dữ liệu, kiểm tra tương thích giao diện và xác minh tính năng,
+chức năng; bao gồm thử nghiệm áp suất, độ kín và các thử nghiệm chức năng khác
+phù hợp với đặc điểm công nghệ và thiết kế của nhà máy;
+      Thử nghiệm “nóng”: xác minh khả năng đáp ứng của hệ thống trong điều
+kiện mô phỏng vận hành thực tế, bao gồm nhiệt độ, áp suất, lưu lượng và các tình
+huống vận hành dự kiến; kiểm tra cách nhiệt, thải nhiệt, rung, khe hở, giãn nở
+nhiệt và thiết bị ở nhiệt độ cao và các đặc tính liên quan khác phù hợp với công
+nghệ và thiết kế của nhà máy;
+      b) Giai đoạn nạp nhiên liệu lần đầu và thử nghiệm dưới tới hạn;
+      c) Giai đoạn thử nghiệm tới hạn lần đầu;
+      d) Giai đoạn thử nghiệm công suất thấp;
+      đ) Giai đoạn thử nghiệm tăng công suất.
+      5. Bao gồm tối thiểu các điểm dừng kỹ thuật sau đây:
+                                          19
+
+      a) Trước khi nạp nhiên liệu lần đầu;
+      b) Trước khi đạt tới hạn lần đầu;
+     c) Trước khi tăng công suất sau thử nghiệm công suất thấp và trước khi
+chuyển sang các mức công suất tiếp theo.
+        6. Xác định danh mục các hoạt động vận hành thử, bao gồm các thử nghiệm,
+các giá trị cài đặt của hệ thống an toàn, tóm tắt quy trình thử nghiệm và bảo trì cần
+thiết, trách nhiệm của các tổ chức, cá nhân tham gia. Các quy trình phải được kiểm
+tra, xác nhận về tính chính xác kỹ thuật và khả năng áp dụng với các thiết bị và hệ
+thống điều khiển đã lắp đặt.
+      7. Xác định và phân biệt rõ việc thử nghiệm riêng lẻ đối với hệ thống, bộ
+phận; thử nghiệm tổng thể đối với các hệ thống và thử nghiệm tích hợp hệ thống;
+xác định các tiêu chí chấp nhận và kế hoạch xử lý khi không đạt.
+       8. Biện pháp kiểm soát công việc, sửa đổi, cấu hình nhà máy và sự phối hợp
+giữa các bên tham gia; giám sát, bảo quản, bảo trì nhà máy; đối chiếu trạng thái
+thực tế của nhà máy với các thông số thiết kế; đánh giá, xử lý và lập hồ sơ các sai
+lệch, điểm không phù hợp.
+      9. Việc thực hiện các hoạt động quản lý an toàn trong quá trình vận hành thử,
+bao gồm đào tạo nhân sự, bảo vệ bức xạ, quản lý chất thải, quản lý hồ sơ, phòng
+cháy và chữa cháy, bảo vệ thực thể và chuẩn bị ứng phó sự cố.
+       10. Việc thu thập dữ liệu cần thiết để xác nhận đặc tính của các hạng mục.
+Đối với thiết kế lần đầu triển khai, dữ liệu phải được sử dụng làm cơ sở cho việc
+xác nhận giả thiết thiết kế, hỗ trợ hoàn thiện các mô hình phân tích và phục vụ việc
+triển khai các mô-đun tiếp theo.
+       11. Việc sử dụng kết quả vận hành thử để chứng minh nhà máy đáp ứng các
+đặc tính, yêu cầu an toàn trong hồ sơ cấp phép và các điều kiện của giấy phép vận
+hành thử và có thể vận hành an toàn theo các giới hạn, điều kiện vận hành được
+quy định.
+      12. Biểu mẫu Chương trình vận hành thử được quy định tại Mẫu số 4.3.1
+Phụ lục IV ban hành kèm theo Thông tư này.
+      Điều 21. Triển khai chương trình vận hành thử
+      1. Chuẩn bị thử nghiệm:
+      a) Quy trình thử nghiệm phải nêu rõ cách vận hành thử từng thiết bị, hệ thống
+hoặc bộ phận, được thực hiện và kiểm soát bởi nhân sự có năng lực phù hợp theo
+quy định; có sự tham gia rà soát của tổ chức vận hành, đơn vị thiết kế (khi cần thiết).
+                                       20
+
+Việc thử nghiệm phải tuân thủ quy trình thử nghiệm, các giới hạn và điều kiện vận
+hành; xem xét các trạng thái vận hành bình thường, tình huống vận hành dự kiến
+và điều kiện sự cố trong phạm vi khả thi;
+       b) Quy trình thử nghiệm phải xác định các sai khác hoặc thay đổi tạm thời
+so với cấu hình vận hành bình thường, các biện pháp bù trừ, kiểm tra cần thiết và
+trình tự khôi phục hệ thống, bộ phận về trạng thái phù hợp sau thử nghiệm;
+      c) Thiết bị đo và thiết bị thử nghiệm phải được lựa chọn, sử dụng phù hợp,
+được hiệu chuẩn, quản lý trong danh mục theo dõi và kiểm tra tình trạng trước khi
+thử nghiệm.
+      2. Điều kiện và trình tự thử nghiệm:
+      a) Chủ đầu tư, tổ chức vận hành thử phải hoàn thành các công việc xây
+dựng, lắp đặt liên quan; xác nhận hệ thống đáp ứng yêu cầu chức năng, cấu hình
+thử nghiệm phù hợp và các điều kiện về trạng thái của nhà máy, hệ thống, thiết bị,
+hóa học, môi trường và các điều kiện cần thiết khác theo quy trình thử nghiệm;
+      b) Hoàn thành việc kiểm tra, hiệu chỉnh, hiệu chuẩn các thiết bị, hệ thống
+và phương tiện đo lường; bảo đảm các điều kiện kỹ thuật và cấu hình cần thiết
+cho việc thực hiện thử nghiệm;
+      c) Hoàn thành phê duyệt các quy trình thử nghiệm, các tài liệu chứng minh
+sự sẵn sàng cho thử nghiệm, đào tạo nhân sự, hoàn thành kiểm tra tại hiện trường,
+bảo đảm sự sẵn sàng và phù hợp của thiết bị, các công cụ thông tin liên lạc và
+thực hiện phân tích an toàn để xác nhận các điều kiện thử nghiệm đáp ứng yêu
+cầu an toàn;
+      d) Xác định các điều kiện cần thiết để duy trì cấu hình phù hợp của hệ thống
+sau thử nghiệm và bảo quản thiết bị theo yêu cầu.
+      3. Các giai đoạn thử nghiệm chính được quy định tại khoản 4 Điều 20
+Thông tư này. Yêu cầu cụ thể đối với các giai đoạn thử nghiệm và yêu cầu an toàn
+cơ bản trong quá trình nạp nhiên liệu được quy định tại Phụ lục I ban hành kèm
+theo Thông tư này. Chủ đầu tư, tổ chức vận hành thử phải áp dụng các yêu cầu tại
+Phụ lục I phù hợp với công nghệ lò phản ứng, đặc điểm thiết kế và phương thức
+nạp nhiên liệu của nhà máy; xác định và thực hiện các biện pháp phù hợp đối với
+những yêu cầu không thể áp dụng trực tiếp do đặc thù công nghệ, bảo đảm đáp
+ứng các yêu cầu an toàn theo quy định.
+      4. Các phép kiểm tra và thử nghiệm chính:
+      a) Danh sách các phép kiểm tra và thử nghiệm điển hình đối với nhà máy
+điện hạt nhân sử dụng lò phản ứng có chất làm chậm và chất làm mát là nước
+                                        21
+
+trong giai đoạn vận hành thử được quy định tại Phụ lục II ban hành kèm theo
+Thông tư này;
+      b) Chủ đầu tư, tổ chức vận hành thử phải xác định phạm vi, nội dung các
+phép kiểm tra, thử nghiệm phù hợp với công nghệ lò phản ứng, đặc điểm thiết kế
+và yêu cầu an toàn của nhà máy; xem xét áp dụng các phép kiểm tra, thử nghiệm
+tại Phụ lục II, đồng thời bổ sung các thử nghiệm cần thiết để chứng minh việc đáp
+ứng các yêu cầu thiết kế và khả năng thực hiện các chức năng an toàn;
+       c) Đối với nhà máy nhiều mô-đun, phải xác định, bổ sung các phép kiểm
+tra, thử nghiệm hoặc phương pháp xác nhận phù hợp để đánh giá sự tương tác an
+toàn giữa các mô-đun và các hệ thống dùng chung.
+      5. Rà soát, đánh giá và báo cáo kết quả:
+       a) Sau mỗi thử nghiệm, chủ đầu tư, tổ chức vận hành thử phải tổ chức rà
+soát, đánh giá kết quả bởi nhân sự có đủ năng lực; xác nhận việc tuân thủ quy
+trình thử nghiệm, mức độ đáp ứng yêu cầu thiết kế và tiêu chí chấp nhận, tính đầy
+đủ của dữ liệu và các sai lệch phát hiện;
+      b) Sau mỗi giai đoạn vận hành thử, phải đánh giá tổng thể kết quả thử
+nghiệm, tình trạng nhà máy, các tồn tại và điều kiện an toàn trước khi quyết định
+chuyển sang giai đoạn tiếp theo; lập báo cáo kết quả từng thử nghiệm, từng giai
+đoạn và báo cáo kết quả vận hành thử cuối cùng;
+      c) Đối với nhà máy nhiều mô-đun, phải đánh giá và áp dụng các bài học
+kinh nghiệm, kết quả vận hành thử của các mô-đun trước vào chương trình vận
+hành thử của các mô-đun tiếp theo.
+      6. Xử lý sai lệch trong vận hành thử:
+      a) Chủ đầu tư, tổ chức vận hành thử phải thiết lập và thực hiện quy trình
+kiểm soát các thay đổi về thiết kế, chương trình, trình tự và quy trình thử nghiệm;
+ghi nhận, đánh giá nguyên nhân, ảnh hưởng đến an toàn và xử lý các sai lệch,
+khiếm khuyết, kết quả ngoài tiêu chí chấp nhận và sự kiện bất thường;
+      b) Các thay đổi, biện pháp khắc phục phải được đánh giá an toàn, phê duyệt,
+cập nhật vào tài liệu liên quan và thực hiện thử nghiệm xác nhận khi cần thiết;
+bảo đảm các điều kiện an toàn trước khi tiếp tục thử nghiệm;
+      c) Đối với nhà máy nhiều mô-đun, phải đánh giá ảnh hưởng của các sai lệch,
+khiếm khuyết và kết quả thử nghiệm không đáp ứng tiêu chí chấp nhận tại một
+mô-đun đối với các mô-đun khác và hệ thống dùng chung để xác định biện pháp
+xử lý phù hợp.
+                                         22
+
+      Điều 22. Báo cáo kết quả thử nghiệm không có nhiên liệu hạt nhân; báo
+cáo kết quả vận hành thử tổ máy điện hạt nhân; hồ sơ, tài liệu vận hành thử
+      1. Nội dung báo cáo kết quả thử nghiệm không có nhiên liệu hạt nhân:
+       a) Đánh giá việc hoàn thành các thử nghiệm riêng lẻ và thử nghiệm tích hợp
+đối với cấu trúc, hệ thống và bộ phận theo chương trình vận hành thử và các quy
+trình đã được phê duyệt; xác nhận mức độ đáp ứng các yêu cầu an toàn và tiêu chí
+chấp nhận được áp dụng; xác nhận các hệ thống, thiết bị, điều kiện kỹ thuật cần
+thiết đã sẵn sàng để phục vụ giai đoạn vận hành thử tiếp theo;
+      b) Đánh giá khả năng hoạt động của thiết bị đo, điều khiển, bảo vệ, liên
+động, cảnh báo và hiển thị trong điều kiện thử nghiệm; xác nhận việc kiểm tra,
+hiệu chuẩn, thử nghiệm chức năng, kiểm tra giá trị đặt, tín hiệu, lô-gic điều khiển
+và khả năng truyền thông tin đến phòng điều khiển;
+      c) Ghi nhận các sai lệch so với thiết kế, quy trình thử nghiệm, tiêu chí chấp
+nhận hoặc cấu hình dự kiến của nhà máy; đánh giá nguyên nhân, mức độ ảnh
+hưởng đến an toàn và khả năng chuyển sang giai đoạn tiếp theo; nêu biện pháp
+khắc phục, biện pháp bù trừ, trách nhiệm và thời hạn xử lý đối với các tồn tại chưa
+được xử lý; xác nhận các sai lệch còn tồn tại (nếu có) mà không ảnh hưởng đến
+an toàn nhà máy.
+      2. Nội dung báo cáo kết quả vận hành thử tổ máy điện hạt nhân:
+      a) Phạm vi, mục đích, đối tượng và giai đoạn vận hành thử; thời gian, địa
+điểm; đơn vị thực hiện và đánh giá thử nghiệm; tình trạng hoàn thành các thử
+nghiệm; cơ sở lập báo cáo và việc áp dụng hệ thống quản lý chất lượng;
+      b) Danh mục tài liệu làm căn cứ thực hiện, đánh giá và lập báo cáo kết quả
+vận hành thử, bao gồm: chương trình vận hành thử và các quy trình, tài liệu thiết kế,
+báo cáo phân tích an toàn, giới hạn và điều kiện vận hành, tiêu chí chấp nhận, giấy
+phép, văn bản chấp thuận của cơ quan có thẩm quyền và các tài liệu kỹ thuật có liên
+quan. Tài liệu tham chiếu phải kèm theo mã hiệu, phiên bản và ngày ban hành;
+       c) Mục tiêu, phạm vi, phương pháp và cấu hình thử nghiệm; xác định cấu
+trúc, hệ thống, bộ phận, chức năng, thông số hoặc đặc tính được xác minh; nêu
+tiêu chí chấp nhận, điều kiện thực hiện, phương pháp đo, ghi nhận và đánh giá kết
+quả thử nghiệm;
+       d) Mô tả quá trình vận hành thử, bao gồm: điều kiện trước khi thử nghiệm,
+trạng thái ban đầu và trạng thái sau thử nghiệm, trình tự thực hiện; ghi nhận các
+giới hạn thực tế, điều kiện bất thường, sự cố, sai lệch hoặc kết quả ngoài dự kiến,
+nguyên nhân và biện pháp khắc phục, phòng ngừa; nêu các sửa đổi đối với thiết
+                                          23
+
+kế, cấu hình nhà máy, quy trình thử nghiệm hoặc quy trình vận hành thử phát sinh
+trong quá trình thực hiện;
+       đ) Mô tả các thiết bị thử nghiệm đặc biệt, thiết bị đo tạm thời, công cụ mô
+phỏng, chương trình tính toán và các phương tiện hỗ trợ khác được sử dụng trong
+quá trình thử nghiệm; nêu mục đích sử dụng, phạm vi áp dụng, tình trạng hiệu
+chuẩn hoặc kiểm tra, độ chính xác, giới hạn sử dụng và cấu hình tạm thời liên
+quan (nếu có);
+      e) Các bảng dữ liệu chi tiết về thông số thử nghiệm, giá trị dự kiến, giá trị đo
+được, sai số hoặc độ không đảm bảo đo, thời điểm đo và điều kiện đo; đồ thị, biểu
+đồ, bản ghi xu hướng, bản ghi tín hiệu, phiếu kiểm tra, dữ liệu gốc hoặc tài liệu đo
+khác để chứng minh kết quả thử nghiệm và phục vụ việc kiểm tra, đánh giá lại;
+       g) Tóm tắt, phân tích và so sánh dữ liệu thử nghiệm với giá trị dự kiến, tiêu
+chí chấp nhận; đánh giá các sai lệch, ảnh hưởng đến an toàn, khả năng vận hành và
+điều kiện chuyển giai đoạn; xác định biện pháp xử lý khi kết quả không đạt yêu cầu.
+Đối với thiết kế lần đầu triển khai, phải đánh giá sự phù hợp của các giả thiết, mô
+hình thiết kế và tính năng an toàn trên cơ sở dữ liệu thử nghiệm;
+        h) Kết luận về mức độ hoàn thành thử nghiệm hoặc giai đoạn vận hành thử,
+việc đáp ứng mục tiêu, tiêu chí chấp nhận, yêu cầu an toàn và điều kiện cấp phép;
+điều kiện chuyển giai đoạn, cấu hình thực tế, thiết kế cuối cùng và giới hạn, điều kiện
+vận hành đã được xác nhận; các tồn tại, biện pháp và thời hạn khắc phục (nếu có).
+Đối với thiết kế lần đầu triển khai, xác định các đặc tính, chức năng an toàn và giả
+thiết thiết kế đã được xác nhận hoặc cần tiếp tục theo dõi trong giai đoạn vận hành;
+       i) Báo cáo phải được nhận dạng bằng tên, mã hiệu, số hiệu, phiên bản, ngày
+ban hành, phạm vi và giai đoạn vận hành thử tương ứng; nêu đơn vị lập, người
+lập, người rà soát, người phê duyệt và tình trạng hiệu lực. Báo cáo phải tham chiếu
+đến các tài liệu, hồ sơ liên quan và xác định tổ chức, cá nhân nhận báo cáo. Việc
+phát hành, lưu giữ và cập nhật báo cáo phải được thực hiện theo hệ thống quản lý
+chất lượng, bảo đảm kiểm soát và truy xuất trong suốt vòng đời nhà máy.
+      3. Biểu mẫu báo cáo kết quả thử nghiệm không có nhiên liệu hạt nhân được
+quy định tại Mẫu số 4.3.3 Phụ lục IV ban hành kèm theo Thông tư này. Biểu mẫu
+Báo cáo kết quả vận hành thử tổ máy điện hạt nhân được quy định tại Mẫu số
+4.3.5 Phụ lục IV ban hành kèm theo Thông tư này.
+      4. Yêu cầu về hồ sơ, tài liệu vận hành thử:
+      a) Tài liệu vận hành thử phải được quản lý theo hệ thống quản lý chất lượng
+của chủ đầu tư và tổ chức vận hành, bảo đảm quy định về cấu trúc, nội dung, phạm
+                                         24
+
+vi, kiểm soát, cập nhật, lưu giữ và truy xuất; chứng minh việc đáp ứng mục tiêu thiết
+kế, yêu cầu an toàn và xử lý các sai lệch phát sinh trong quá trình vận hành thử;
+      b) Tài liệu vận hành thử bao gồm: tài liệu tổ chức, quản lý vận hành thử;
+chương trình, quy trình vận hành thử và các quy trình liên quan; hồ sơ, báo cáo kết
+quả vận hành thử. Việc chuẩn bị, phê duyệt và sửa đổi tài liệu phải được kiểm soát
+theo hệ thống quản lý chất lượng, với mức độ rà soát phù hợp với mức độ quan
+trọng về an toàn;
+        c) Hồ sơ kết quả vận hành thử phải được lập, lưu giữ, bao gồm: báo cáo
+từng thử nghiệm, báo cáo từng giai đoạn, báo cáo kết quả vận hành thử cuối cùng,
+các thiếu sót, tồn tại, chứng nhận thử nghiệm (nếu có), hồ sơ bàn giao và các tài
+liệu liên quan;
+        d) Đối với các thử nghiệm thực hiện ngoài địa điểm nhà máy điện hạt nhân,
+tài liệu vận hành thử phải xác định phạm vi các kết quả được sử dụng tại địa điểm
+và cơ sở chứng minh rằng các kết quả đó vẫn có giá trị áp dụng sau quá trình vận
+chuyển, bảo quản và lắp đặt.
+
+
+                                   Chương VI
+                 YÊU CẦU AN TOÀN ĐỐI VỚI VẬN HÀNH
+      Điều 23. Yêu cầu chung về vận hành
+       1. Tổ chức vận hành có trách nhiệm thiết lập và lập thành văn bản quy
+định về cơ cấu tổ chức, chức năng, vai trò và trách nhiệm của nhân sự; bố trí đủ
+nhân lực bảo đảm khả năng vận hành an toàn cả trong trường hợp vận hành tại
+địa điểm hoặc vận hành từ xa. Đối với nhà máy nhiều mô-đun, tổ chức vận hành
+phải xác định rõ trách nhiệm quản lý và vận hành ở cấp mô-đun và cấp nhà máy;
+bảo đảm khả năng quản lý đồng thời các mô-đun ở các trạng thái vận hành khác
+nhau.
+       2. Tổ chức vận hành phải bảo đảm mọi hoạt động ảnh hưởng đến an toàn
+được thực hiện bởi nhân sự có đủ trình độ và năng lực; xây dựng và thực hiện
+chương trình đào tạo cho nhân viên vận hành tại nhà máy và vận hành từ xa (nếu
+có). Đối với nhà máy nhiều mô-đun hoặc có phòng điều khiển dùng chung, tổ
+chức vận hành phải chứng minh cơ cấu nhân sự, khối lượng công việc và bố trí
+vận hành bảo đảm duy trì khả năng thực hiện đầy đủ các chức năng an toàn trong
+tất cả các trạng thái vận hành và điều kiện sự cố.
+                                       25
+
+       3. Tổ chức vận hành phải bảo đảm các hoạt động liên quan đến an toàn
+được phân tích, đánh giá và kiểm soát nhằm duy trì rủi ro bức xạ ở mức thấp nhất
+có thể đạt được một cách hợp lý.
+      4. Tổ chức vận hành phải thiết lập và thực hiện quản lý cấu hình; thiết lập
+và thực hiện chương trình quản lý sửa đổi nhằm bảo đảm mọi sửa đổi đều được
+xác định, đánh giá, phân loại theo mức độ quan trọng về an toàn và lưu giữ hồ sơ
+đầy đủ. Đối với nhà máy nhiều mô-đun hoặc các mô-đun cùng thiết kế, phải đánh
+giá ảnh hưởng của các sửa đổi thiết kế, sửa đổi cấu hình hoặc kinh nghiệm vận
+hành đối với tất cả các mô-đun có liên quan.
+       5. Tổ chức vận hành phải bảo đảm phòng điều khiển và thiết bị điều khiển
+được duy trì ở trạng thái bảo đảm vận hành an toàn. Trường hợp sử dụng phòng
+điều khiển dùng chung hoặc vận hành từ xa, tổ chức vận hành phải chứng minh
+giao diện người - máy, bố trí nhân lực và các biện pháp hỗ trợ vận hành bảo đảm
+khả năng giám sát và điều khiển an toàn đối với từng mô-đun trong tất cả các
+trạng thái vận hành và điều kiện sự cố.
+      6. Tổ chức vận hành phải xây dựng và áp dụng đầy đủ các quy trình vận hành
+cho vận hành bình thường, tình huống vận hành dự kiến và điều kiện sự cố, phù
+hợp với chính sách an toàn và quy định của pháp luật về năng lượng nguyên tử.
+      7. Tổ chức vận hành phải thiết lập và thực hiện các chương trình bảo trì,
+thử nghiệm, giám sát và kiểm tra nhằm bảo đảm độ tin cậy và tính sẵn sàng của
+các hệ thống, cấu trúc, bộ phận. Đối với nhà máy nhiều mô-đun, chương trình
+phải xem xét các hệ thống dùng chung, các phụ thuộc chức năng giữa các mô-đun
+và việc lập kế hoạch bảo trì đồng thời nhiều mô-đun.
+      Điều 24. Giới hạn và điều kiện vận hành
+       1. Tổ chức vận hành phải bảo đảm các tổ máy được vận hành trong phạm
+vi các giới hạn và điều kiện vận hành được thiết lập nhằm ngăn ngừa các trường
+hợp có thể dẫn đến các tình huống vận hành dự kiến hoặc điều kiện sự cố, đồng
+thời giảm thiểu hậu quả của các sự kiện này nếu xảy ra; các giới hạn và điều kiện
+vận hành phải được xây dựng nhằm bảo đảm nhà máy được vận hành phù hợp với
+các mục tiêu thiết kế và các điều kiện giấy phép.
+        2. Các giới hạn và điều kiện vận hành phải được xem xét và sửa đổi khi cần
+thiết, có tính đến kinh nghiệm vận hành, sự phát triển của công nghệ và phương
+pháp tiếp cận an toàn cũng như các thay đổi của nhà máy.
+      3. Các giới hạn và điều kiện vận hành phải bao gồm các yêu cầu đối với vận
+hành bình thường, dập lò và dừng lò, các hành động cần thực hiện và các giới hạn
+mà nhân viên vận hành phải tuân thủ, cụ thể:
+                                       26
+
+      a) Giới hạn an toàn;
+      b) Các giới hạn được thiết lập cho các hệ thống an toàn;
+      c) Các giới hạn và điều kiện cho vận hành bình thường;
+      d) Yêu cầu giám sát và thử nghiệm;
+      đ) Các chỉ thị hành động đối với các sai lệch so với vận hành bình thường;
+      e) Các trạng thái vận hành khác nhau của từng mô-đun và ảnh hưởng của
+các hệ thống dùng chung đối với nhà máy nhiều mô-đun.
+       4. Nhân viên vận hành trực tiếp chịu trách nhiệm vận hành phải được đào
+tạo và hiểu biết đầy đủ các giới hạn và điều kiện vận hành.
+       5. Tổ chức vận hành phải bảo đảm thiết lập và thực hiện chương trình giám
+sát phù hợp nhằm bảo đảm tuân thủ các giới hạn và điều kiện vận hành, đồng thời
+kết quả của chương trình phải được đánh giá và lưu giữ. Đối với các hệ thống
+dùng chung, chương trình giám sát phải bảo đảm khả năng phát hiện kịp thời các
+sai lệch có thể ảnh hưởng đến nhiều mô-đun.
+       6. Nhà máy phải được đưa trở lại trạng thái vận hành an toàn khi xảy ra sự
+kiện trong đó các thông số vượt ra ngoài các giới hạn và điều kiện vận hành bình
+thường và phải thực hiện các hành động khắc phục phù hợp. Tổ chức vận hành
+phải tiến hành xem xét và đánh giá sự kiện đó và thông báo tới Bộ Khoa học và
+Công nghệ.
+      Điều 25. Yêu cầu đối với vận hành dài hạn
+       1. Tổ chức vận hành cần thực hiện các đánh giá an toàn có hệ thống đối với
+nhà máy trong suốt vòng đời vận hành của nhà máy (không quá 10 năm/lần hoặc
+khi cần thiết), có tính đến kinh nghiệm vận hành và các thông tin mới quan trọng
+liên quan đến an toàn, trong đó:
+       a) Các rà soát an toàn phải xem xét một cách phù hợp: các hệ quả của tác
+động tích lũy do lão hóa và các sửa đổi; đánh giá điều kiện của thiết bị; kinh
+nghiệm vận hành, các vấn đề có liên quan đến địa điểm; các vấn đề liên quan
+đến tổ chức và quản lý. Đối với nhà máy nhiều mô-đun hoặc các mô-đun cùng
+thiết kế, phải xem xét bổ sung các kinh nghiệm vận hành, dữ liệu lão hóa, các
+sửa đổi thiết kế và các sự kiện có ý nghĩa đối với an toàn phát sinh tại các mô-
+đun tương tự;
+      b) Phải bảo đảm tiến hành đánh giá có hệ thống nhằm xác nhận một cách
+đáng tin cậy các hạng mục quan trọng đối với an toàn có khả năng thực hiện các
+chức năng theo yêu cầu trong mọi trạng thái vận hành và trong điều kiện sự cố.
+                                       27
+
+Đối với các thiết kế thùng lò tích hợp hoặc có điều kiện làm việc khác với các lò
+phản ứng làm mát bằng nước nhẹ truyền thống, cần xem xét đến tác động với
+trường hợp nhiệt độ cao hoặc các tác động đối với các hạng mục tích hợp với lò
+phản ứng và các bài học kinh nghiệm từ các điều kiện vận hành mới;
+      c) Phạm vi rà soát an toàn phải bao gồm tất cả các khía cạnh liên quan đến
+an toàn của nhà máy đang vận hành. Phân tích an toàn xác suất có thể được sử
+dụng làm đầu vào cho rà soát an toàn nhằm cung cấp thông tin về mức độ đóng
+góp vào an toàn của các khía cạnh an toàn khác nhau của nhà máy để bổ sung cho
+các kết quả đánh giá an toàn tất định;
+       d) Trên cơ sở kết quả của đánh giá an toàn có hệ thống, tổ chức vận hành
+phải thực hiện các hành động khắc phục cần thiết và các sửa đổi hợp lý để bảo
+đảm tuân thủ các tiêu chuẩn áp dụng với mục tiêu nâng cao an toàn của nhà máy,
+giảm khả năng xảy ra và hậu quả của các sự cố.
+       2. Tổ chức vận hành phải bảo đảm thực hiện một chương trình quản lý lão
+hóa hiệu quả nhằm bảo đảm các chức năng an toàn yêu cầu của hạng mục được
+duy trì trong suốt vòng đời vận hành của nhà máy, trong đó:
+        a) Xác định các hậu quả của lão hóa và các hoạt động cần thiết để duy trì
+khả năng vận hành và độ tin cậy của các hạng mục. Chương trình quản lý lão hóa
+phải được phù hợp với các chương trình liên quan khác, bao gồm đánh giá an toàn
+định kỳ. Phải áp dụng cách tiếp cận có hệ thống để phát triển, triển khai và cải
+tiến liên tục chương trình quản lý lão hóa;
+      b) Các tác động dài hạn phát sinh từ điều kiện vận hành và điều kiện môi
+trường phải được đánh giá và xem xét trong chương trình quản lý lão hóa, trong
+đó phải xem xét đến mức độ quan trọng về an toàn của các hạng mục;
+      c) Phải xem xét đến các điều kiện vận hành mới có khả năng ảnh hưởng
+đến chương trình quản lý lão hóa và chương trình vận hành dài hạn, ví dụ như ảnh
+hưởng của nhiệt độ vận hành cao hơn so với các nhà máy điện hạt nhân sử dụng
+công nghệ lò nước nhẹ truyền thống, các điều kiện hóa học do khác biệt về thiết
+kế; ngoài ra, đối với chương trình vận hành dài hạn phải xem xét đến các hoạt
+động đặc thù như việc thay thế các mô-đun, bao gồm trường hợp thay thế toàn bộ
+lò phản ứng.
+       3. Trong trường hợp kéo dài thời gian vận hành SMR so với tuổi thọ thiết
+kế, tổ chức vận hành phải xây dựng chương trình vận hành dài hạn trên cơ sở kết
+quả đánh giá an toàn, có xem xét đầy đủ sự lão hóa của các cấu trúc, hệ thống và
+bộ phận.
+                                        28
+
+      4. Tổ chức vận hành có trách nhiệm xây dựng chương trình bảo vệ bức xạ,
+trong đó:
+      a) Thực hiện giám sát, kiểm tra, đánh giá; rà soát, cập nhật chương trình
+định kỳ;
+      b) Kiểm soát liều chiếu xạ trong tất cả các trạng thái vận hành và phát thải
+phóng xạ có kế hoạch, bảo đảm dưới giới hạn cho phép và ở mức thấp nhất có thể
+đạt được một cách hợp lý;
+      c) Bảo đảm tính độc lập và nguồn lực của chức năng bảo vệ bức xạ;
+      d) Nâng cao nhận thức và trách nhiệm cá nhân; đào tạo nhân sự về nguy cơ
+bức xạ và biện pháp bảo vệ;
+      đ) Đánh giá liều nghề nghiệp đối với nhân sự làm việc trong khu vực kiểm
+soát hoặc giám sát; lưu giữ và cung cấp hồ sơ liều theo quy định;
+        e) Kiểm soát suất liều trong các hoạt động vận hành, bảo trì, thao tác nhiên
+liệu; thiết lập biện pháp duy trì liều ở mức thấp nhất hợp lý.
+       5. Tổ chức vận hành phải thiết lập và duy trì các biện pháp bảo đảm an toàn
+cháy cho nhà máy, bao gồm quản lý an toàn cháy; phòng ngừa, phát hiện và dập
+tắt cháy; ngăn ngừa cháy lan; bảo vệ các hạng mục cần thiết để đưa nhà máy về
+trạng thái dừng an toàn; kiểm soát vật liệu cháy được và nguồn gây cháy; kiểm
+tra, bảo trì và thử nghiệm các hệ thống, thiết bị bảo vệ và chữa cháy; tổ chức đào
+tạo, diễn tập và phối hợp với lực lượng chữa cháy bên ngoài. Phải thực hiện phân
+tích mối nguy cháy toàn diện, định kỳ rà soát và cập nhật khi cần thiết, áp dụng
+nguyên tắc bảo vệ theo chiều sâu và bảo đảm rằng sự hư hỏng hoặc vận hành
+ngoài ý muốn của hệ thống bảo vệ chống cháy và hệ thống chữa cháy không làm
+ảnh hưởng đến khả năng đưa nhà máy về trạng thái dừng an toàn. Đối với các
+trường hợp có nguy cơ phát tán chất phóng xạ do cháy, phải có các biện pháp bảo
+đảm an toàn bức xạ cho nhân viên chữa cháy và kiểm soát phát thải phóng xạ ra
+môi trường.
+      6. Tổ chức vận hành phải thiết lập và thực hiện chương trình kinh nghiệm
+vận hành nhằm thu thập, phân tích và áp dụng bài học từ các sự kiện trong và
+ngoài nhà máy:
+       a) Thiết lập hệ thống báo cáo, thu thập, phân tích, theo dõi xu hướng và
+truyền đạt kinh nghiệm vận hành; khai thác kinh nghiệm trong nước và quốc tế,
+kể cả từ các ngành công nghiệp khác nếu có liên quan;
+      b) Điều tra các sự kiện theo mức độ an toàn; xác định nguyên nhân; sử dụng
+kết quả để đào tạo và cải tiến quy trình, hướng dẫn;
+                                       29
+
+      c) Xem xét thông tin kinh nghiệm vận hành để phát hiện xu hướng và nguy
+cơ tiềm ẩn; thực hiện hành động khắc phục kịp thời;
+      d) Xây dựng và thực hiện các khuyến nghị, hành động khắc phục; lập kế
+hoạch, triển khai và đánh giá hiệu quả; thông tin cho nhân viên vận hành;
+      đ) Khuyến khích văn hóa báo cáo đầy đủ các sự kiện, bao gồm sự kiện nhỏ,
+sự cố có khả năng xảy ra và các vấn đề tiềm ẩn;
+       e) Duy trì phối hợp với các tổ chức liên quan để trao đổi kinh nghiệm và
+tiếp nhận hỗ trợ kỹ thuật khi cần thiết;
+      g) Đánh giá định kỳ hiệu quả chương trình và thực hiện cải tiến.
+      7. Tổ chức vận hành phải thiết lập và thực hiện chương trình hóa học tùy
+thuộc vào loại công nghệ SMR sử dụng nhằm cung cấp hỗ trợ cần thiết cho công
+tác hóa học và hóa phóng xạ:
+      a) Chương trình hóa học phải được xây dựng trước khi vận hành và phải
+được áp dụng trong suốt chương trình vận hành thử. Chương trình hóa học phải
+cung cấp thông tin và hỗ trợ cần thiết về hóa học và hóa phóng xạ nhằm bảo đảm
+vận hành an toàn, duy trì tính toàn vẹn lâu dài của các hạng mục và giảm thiểu tác
+động bức xạ;
+      b) Phải thực hiện giám sát hóa học tại nhà máy để xác minh hiệu quả kiểm
+soát hóa học trong các hệ thống của nhà máy và để xác nhận rằng các hạng mục
+quan trọng về an toàn được vận hành trong giới hạn hóa học quy định;
+       c) Chương trình hóa học phải bao gồm hệ thống giám sát hóa học và thu
+thập dữ liệu. Các hệ thống này phải bảo đảm đo lường và ghi nhận chính xác dữ
+liệu hóa học, đồng thời cung cấp cảnh báo cho các thông số hóa học liên quan. Hồ
+sơ phải được lưu giữ đầy đủ và dễ truy xuất;
+      d) Việc giám sát trong phòng thí nghiệm phải bao gồm việc lấy mẫu và
+phân tích các hệ thống của nhà máy đối với các thông số hóa học cụ thể, nồng độ
+tạp chất hòa tan và lơ lửng, cũng như nồng độ các hạt nhân phóng xạ;
+       đ) Việc sử dụng hóa chất trong nhà máy phải được kiểm soát chặt chẽ. Phải
+áp dụng các biện pháp kiểm soát phù hợp để bảo đảm việc sử dụng các chất hóa
+học không gây ảnh hưởng xấu đến thiết bị hoặc dẫn đến suy giảm chất lượng của
+thiết bị;
+      e) Đối với trường hợp không sử dụng chất làm mát là nước, cần xem xét bổ
+sung tác động của chúng đối với các hệ thống, cấu trúc, bộ phận trong nhà máy.
+                                        30
+
+       8. Tổ chức vận hành phải thiết lập và thực hiện các sắp xếp nhằm bảo đảm
+việc thực hiện, lập kế hoạch và kiểm soát hiệu quả các hoạt động công việc trong
+thời gian dừng lò, bao gồm:
+      a) Việc lập kế hoạch dừng lò phải là một quá trình liên tục và được cải tiến,
+bao gồm các kỳ dừng lò đã qua, hiện tại và các kỳ dừng lò trong tương lai. Phải
+xác định các mốc tham chiếu và sử dụng các mốc này để theo dõi các công việc
+trước dừng lò;
+       b) Trong quá trình lập kế hoạch và thực hiện các hoạt động dừng lò, phải
+ưu tiên các yếu tố liên quan đến an toàn. Đặc biệt phải chú trọng duy trì cấu hình
+nhà máy phù hợp với các giới hạn và điều kiện vận hành;
+        c) Tổ chức vận hành phải chịu trách nhiệm ban hành các chương trình và
+quy trình quản lý dừng lò, đồng thời bảo đảm cung cấp đầy đủ nguồn lực để duy
+trì an toàn trong các hoạt động này;
+      d) Các nhiệm vụ, quyền hạn và trách nhiệm của các nhóm và cá nhân tham
+gia chuẩn bị, thực hiện hoặc đánh giá lịch trình và hoạt động dừng lò phải được
+quy định bằng văn bản và bảo đảm tất cả nhân sự nhà máy và nhân sự nhà thầu
+tham gia tuân thủ;
+       đ) Các mối quan hệ phối hợp giữa nhóm phụ trách dừng lò và các nhóm
+khác, bao gồm cả nhóm trong nhà máy và ngoài nhà máy, phải được xác định rõ
+ràng. Nhân viên vận hành phải được cập nhật thông tin về các hoạt động hiện hành
+liên quan đến bảo trì, sửa đổi và thử nghiệm;
+       e) Việc tối ưu hóa công tác bảo vệ bức xạ và an toàn phi bức xạ, giảm thiểu
+chất thải và kiểm soát các mối nguy hóa học phải được xác định là những nội
+dung trọng tâm trong chương trình và kế hoạch dừng lò; các nội dung này phải
+được phổ biến đầy đủ, rõ ràng đến nhân sự có liên quan và các nhà thầu;
+      g) Phải thực hiện đánh giá toàn diện sau mỗi kỳ dừng lò nhằm rút ra các bài
+học kinh nghiệm.
+      Điều 26. Quản lý sự cố
+      Tổ chức vận hành phải xây dựng, lập thành tài liệu, rà soát định kỳ và cập
+nhật chương trình quản lý sự cố khi cần thiết, trong đó:
+       1. Chương trình quản lý sự cố cần bao gồm các biện pháp chuẩn bị, các quy
+trình và hướng dẫn, cùng với các thiết bị cần thiết để ngăn ngừa sự tiến triển của
+các sự cố, bao gồm cả sự cố nghiêm trọng hơn các sự cố trong cơ sở thiết kế và
+để giảm thiểu hậu quả của chúng nếu chúng xảy ra.
+                                         31
+
+      2. Đối với nhà máy nhiều mô-đun, chương trình quản lý sự cố phải xem xét
+các sự cố có thể xảy ra đồng thời tại nhiều mô-đun, các sự kiện ảnh hưởng đến hệ
+thống dùng chung và các tình huống làm suy giảm đồng thời khả năng ứng phó
+của nhiều mô-đun; bảo đảm nguồn lực phù hợp với các kịch bản này.
+       3. Chương trình quản lý sự cố phải bao gồm các hướng dẫn về việc sử dụng
+các thiết bị hiện có, trong đó ưu tiên các thiết bị liên quan đến an toàn khi có thể,
+nhưng cũng bao gồm cả các thiết bị không liên quan đến an toàn.
+      4. Chương trình quản lý sự cố phải bao gồm các biện pháp dự phòng như
+nguồn cấp nước làm mát thay thế và nguồn cấp điện thay thế, nhằm giảm thiểu
+hậu quả của sự cố. Các thiết bị này phải được bố trí và duy trì ở trạng thái sẵn
+sàng sử dụng và dễ dàng tiếp cận khi cần thiết.
+       5. Chương trình quản lý sự cố phải bao gồm các biện pháp kỹ thuật và hành
+chính cần thiết để giảm thiểu hậu quả của sự cố; bao gồm việc đào tạo cần thiết
+để triển khai chương trình quản lý sự cố.
+       6. Trong quá trình xây dựng chương trình quản lý sự cố và các quy trình
+liên quan, phải tính đến khả năng suy giảm của cơ sở hạ tầng khu vực và các điều
+kiện làm việc bất lợi đối với nhân viên vận hành, cũng như khả năng điều kiện
+vận hành của thiết bị bị suy giảm nhằm bảo đảm các hành động dự kiến trong
+quản lý sự cố có thể thực hiện được và có thể được tiến hành kịp thời và đáng tin
+cậy. Đối với các thiết kế sử dụng các đặc tính an toàn nội tại hoặc hệ thống an
+toàn thụ động, chương trình quản lý sự cố phải xác định rõ các giả thiết, giới hạn
+áp dụng và các hành động cần thiết để duy trì hiệu quả của các đặc tính và hệ
+thống đó trong điều kiện sự cố.
+       7. Các phương án và biện pháp ứng phó sự cố phải bảo đảm cung cấp cho
+nhân viên vận hành năng lực cần thiết, các hệ thống và hỗ trợ kỹ thuật phù hợp.
+Các phương án, biện pháp và hướng dẫn có liên quan phải được xây dựng, chuẩn
+bị sẵn sàng trước khi bắt đầu nạp nhiên liệu; được kiểm tra, xác nhận tính hiệu lực
+và định kỳ rà soát, kiểm tra thông qua các hoạt động diễn tập và đào tạo trong
+phạm vi phù hợp.
+
+
+                                   Chương VII
+        YÊU CẦU AN TOÀN ĐỐI VỚI CHẤM DỨT HOẠT ĐỘNG
+      Điều 27. Yêu cầu chung về chấm dứt hoạt động
+      1. Mục tiêu và nguyên tắc an toàn:
+                                        32
+
+      a) Phải bảo đảm an toàn bức xạ, an toàn hạt nhân, an ninh hạt nhân và bảo
+vệ môi trường, bảo vệ người lao động và công chúng trong mọi tình huống trong
+suốt quá trình chấm dứt hoạt động;
+      b) Phải đáp ứng yêu cầu về hệ thống quản lý chất lượng, mức độ liều bức
+xạ đối với nhân viên tháo dỡ và công chúng, tối ưu hóa theo nguyên lý ALARA
+quy định tại Thông tư số 07/2026/TT-BKHCN;
+     c) Phải có các biện pháp làm sạch và phục hồi môi trường nhằm loại bỏ các
+nguồn ô nhiễm phóng xạ và hóa chất, đưa địa điểm về trạng thái cuối an toàn cho
+các mục đích tái sử dụng;
+      d) Phương pháp tiếp cận theo cấp độ phải được áp dụng trong mọi khía
+cạnh của việc chấm dứt hoạt động nhằm xác định phạm vi và mức độ chi tiết
+tương xứng với mức độ rủi ro bức xạ phát sinh.
+      2. Lập kế hoạch chấm dứt hoạt động và tháo dỡ mô-đun:
+       a) Phải lập kế hoạch chấm dứt hoạt động phù hợp với thiết kế nhà máy, ưu
+tiên phương án tháo dỡ ngay lập tức; trường hợp lựa chọn phương án tháo dỡ khác
+phải phân tích và chứng minh đầy đủ các yếu tố về an toàn, kinh tế, kỹ thuật, khả
+năng quản lý chất thải và nhiên liệu;
+       b) Trường hợp lựa chọn kế hoạch di chuyển mô-đun khỏi địa điểm để xử
+lý, tháo dỡ tại cơ sở chuyên dụng phải chứng minh tuân thủ nghiêm ngặt các quy
+định về an toàn vận chuyển, an toàn bức xạ, an toàn hạt nhân, an ninh hạt nhân và
+bảo vệ môi trường của pháp luật và các điều ước quốc tế có liên quan trong toàn
+bộ quá trình chấm dứt hoạt động;
+       c) Trường hợp chấm dứt hoạt động từng mô-đun trong cấu hình nhiều mô-
+đun tại địa điểm, kế hoạch chấm dứt hoạt động phải chứng minh việc chấm dứt
+hoạt động không làm ảnh hưởng đến an toàn của các mô-đun còn đang vận hành
+và các hệ thống dùng chung. Hoạt động tháo dỡ tại một mô-đun phải bảo đảm
+được cô lập an toàn, tuyệt đối không gây ảnh hưởng hay tạo ra sự cố lan truyền
+đến các mô-đun lân cận đang vận hành.
+       3. Quản lý nhiên liệu trong quá trình chấm dứt hoạt động:
+       a) Việc quản lý nhiên liệu hạt nhân đã qua sử dụng là hoạt động thường
+xuyên thuộc phạm vi của giấy phép vận hành cơ sở và không được coi là một phần
+của quá trình chấm dứt hoạt động;
+       b) Phải loại bỏ nhiên liệu hạt nhân đã qua sử dụng khỏi cơ sở trước khi tiến
+hành các hoạt động tháo dỡ tại địa điểm;
+       c) Đối với kế hoạch di chuyển mô-đun khỏi địa điểm để xử lý, tháo dỡ tại
+cơ sở chuyên dụng, các mô-đun được vận chuyển khỏi địa điểm khi vẫn còn chứa
+                                        33
+
+nhiên liệu hạt nhân hoặc vật liệu phóng xạ, phải tuân thủ các yêu cầu về an toàn
+vận chuyển, an ninh hạt nhân, thanh sát hạt nhân và quản lý vật liệu hạt nhân theo
+quy định của pháp luật và các điều ước quốc tế có liên quan.
+      4. Giám sát của cơ quan quản lý và trạng thái cuối cùng:
+      a) Việc tháo dỡ, tẩy xạ và xử lý thiết bị phải được giám sát chặt chẽ của các
+cơ quan quản lý có liên quan;
+      b) Quá trình chấm dứt hoạt động chỉ hoàn thành khi có quyết định công
+nhận của cơ quan quản lý sau khi đánh giá trạng thái cuối cùng;
+       c) Việc giải phóng địa điểm được chia thành hai mức độ: giải phóng có hạn
+chế (tồn dư ô nhiễm trong giới hạn an toàn kèm theo các biện pháp kiểm soát phù
+hợp) và giải phóng không hạn chế (có thể tái sử dụng cho bất kỳ mục đích nào);
+      d) Trường hợp giải phóng có hạn chế, phải duy trì chương trình quan trắc
+môi trường và các biện pháp kiểm soát phù hợp nhằm ngăn ngừa rủi ro phơi nhiễm
+cho đến khi khu vực đạt đủ điều kiện để giải phóng không hạn chế.
+       5. Báo cáo đánh giá an toàn giai đoạn chấm dứt hoạt động SMR phải được
+xây dựng và trình bày theo các nội dung được quy định chi tiết tại Điều 4 Thông
+tư số 60/2025/TT-BKHCN ngày 31 tháng 12 năm 2025 của Bộ trưởng Bộ Khoa
+học và Công nghệ quy định nội dung Báo cáo phân tích an toàn và Báo cáo đánh
+giá an toàn nhà máy điện hạt nhân (sau đây gọi là Thông tư số 60/2025/TT-
+BKHCN).
+      Điều 28. Kế hoạch chấm dứt hoạt động
+      Yêu cầu chung đối với kế hoạch chấm dứt hoạt động
+       1. Kế hoạch chấm dứt hoạt động phải được xem xét, lập ở mức độ sơ bộ
+ngay từ giai đoạn thiết kế và phải liên tục được cập nhật, duy trì trong suốt vòng
+đời của cơ sở. Đối với SMR nhiều mô-đun, kế hoạch phải xem xét ngay từ giai
+đoạn thiết kế các phương án tháo dỡ tại chỗ, vận chuyển mô-đun khỏi địa điểm
+hoặc thay thế mô-đun trong suốt vòng đời nhà máy.
+       2. Kế hoạch chấm dứt hoạt động phải được cập nhật định kỳ (ít nhất 05 năm
+một lần) hoặc cập nhật khi có thay đổi về cấu hình nhà máy, phương án bảo đảm
+tài chính, căn cứ pháp lý, phương án tháo dỡ, phương án tẩy xạ, phương án quản
+lý nhiên liệu hạt nhân đã qua sử dụng và chất thải phóng xạ, các sự cố có hậu quả
+liên quan đến chấm dứt hoạt động.
+       3. Đối với SMR nhiều mô-đun, việc cập nhật phải xem xét tình trạng vận
+hành, lão hóa và kế hoạch phải đánh giá toàn diện mối liên hệ phụ thuộc giữa các
+mô-đun; bảo đảm quá trình tháo dỡ độc lập của một hoặc một số mô-đun tuyệt
+                                       34
+
+đối không gây ảnh hưởng đến an toàn và vận hành của các mô-đun còn lại và các
+hệ thống dùng chung.
+       4. Nội dung kế hoạch chấm dứt hoạt động nhà máy điện hạt nhân sử dụng
+công nghệ SMR bao gồm:
+       a) Giới thiệu chung: mô tả chung về nhà máy điện hạt nhân, quy mô công
+suất, số lượng mô-đun; thông tin về tổ chức được cấp giấy phép và các giấy phép
+đã được cấp trong suốt vòng đời nhà máy;
+       b) Mô tả về địa điểm và nhà máy điện hạt nhân: thông tin chung về địa điểm
+xây dựng nhà máy điện hạt nhân; mô tả các mô-đun lò phản ứng, các cấu trúc, hệ
+thống và bộ phận riêng biệt cùng các hệ thống dùng chung quan trọng về an toàn;
+lịch sử vận hành nhà máy điện hạt nhân, bao gồm những sự kiện trong quá trình
+vận hành; đặc trưng phóng xạ tại nhà máy điện hạt nhân và khu vực xung quanh;
+mối tương quan an toàn giữa các mô-đun và giữa các cơ sở trên cùng địa điểm;
+       c) Mô tả chiến lược tháo dỡ tổng thể trong trường hợp địa điểm bao gồm
+nhiều mô-đun; chiến lược tháo dỡ được lựa chọn và luận giải cơ sở lựa chọn chiến
+lược tháo dỡ trên cơ sở đánh giá an toàn, điều kiện kỹ thuật, hiện trạng phóng xạ
+và phương án, biện pháp quản lý chất thải phóng xạ, nhiên liệu hạt nhân đã qua
+sử dụng;
+       d) Cơ cấu tổ chức, trách nhiệm và quyền hạn của cơ sở; chính sách quản lý
+an toàn trong chấm dứt hoạt động và tháo dỡ; thông tin về các bên tham gia liên
+quan; quản lý và lưu giữ hồ sơ, dữ liệu kiểm xạ;
+       đ) Thông tin về các giai đoạn triển khai và lịch trình tháo dỡ; mô tả các
+phương pháp và kỹ thuật tháo dỡ, tẩy xạ; các giải pháp kỹ thuật cô lập an toàn
+khu vực tháo dỡ nhằm bảo đảm không gây ảnh hưởng bất lợi đến các mô-đun
+đang vận hành và các hệ thống dùng chung trên cùng địa điểm; các hoạt động
+giám sát và bảo trì;
+       e) Xác định, phân loại và phương án thu gom, lưu giữ tạm thời, xử lý chất
+thải phóng xạ phát sinh từ các mô-đun theo quy định của pháp luật về năng lượng
+nguyên tử;
+       g) Ước tính chi phí và đánh giá nguồn tài chính sẵn có; thông tin về phân
+bổ tài chính cho việc chấm dứt hoạt động từng mô-đun và toàn bộ nhà máy điện
+hạt nhân;
+       h) Các biện pháp kiểm soát liều chiếu đối với nhân viên bức xạ và công
+chúng tuân thủ nguyên lý tối ưu hóa an toàn bức xạ (ALARA); kiểm soát phát
+thải phóng xạ ra môi trường;
+       i) Tóm tắt kết quả báo cáo đánh giá an toàn giai đoạn chấm dứt hoạt động;
+phân tích các kịch bản sự cố tháo dỡ; đánh giá tương tác an toàn giữa mô-đun tháo
+                                       35
+
+dỡ với các mô-đun đang vận hành; phương án bảo đảm an toàn tới hạn và duy trì
+liên tục chức năng làm mát nhiên liệu hạt nhân đã qua sử dụng;
+       k) Đánh giá tác động của việc xả thải chất thải phóng xạ ra môi trường;
+chương trình quan trắc phóng xạ môi trường tại địa điểm và khu vực xung quanh
+trong suốt thời gian tháo dỡ;
+       l) Kế hoạch ứng phó sự cố bức xạ, sự cố hạt nhân phù hợp với các nguy cơ
+trong quá trình tháo dỡ; cơ chế phối hợp xử lý khẩn cấp tại địa điểm giữa khu vực
+tháo dỡ với các mô-đun đang vận hành;
+       m) Hệ thống bảo vệ thực thể, kiểm soát an ninh đối với nhiên liệu hạt nhân
+đã qua sử dụng, vật liệu hạt nhân và chất thải phóng xạ; duy trì hệ thống kiểm
+soát, kiểm kê và thanh sát hạt nhân;
+       n) Kế hoạch và phương pháp đo đạc, khảo sát phóng xạ tồn dư; xác định
+các tiêu chí trạng thái cuối của nhà máy và địa điểm nhằm phục vụ công tác kiểm
+tra, công nhận hoàn thành việc chấm dứt hoạt động và hết trách nhiệm bảo đảm
+an toàn.
+
+
+                                 Chương VIII
+ TRÌNH TỰ, THỦ TỤC, BIỂU MẪU TRONG HOẠT ĐỘNG CẤP PHÉP
+              CỦA NHÀ MÁY ĐIỆN HẠT NHÂN
+      Điều 29. Quy định chung
+      1. Thông tin trong hồ sơ phải chính xác. Đơn đề nghị, báo cáo, kế hoạch
+gửi kèm thuộc trách nhiệm lập của tổ chức nộp hồ sơ, thời điểm ký, xác nhận
+không quá 03 tháng tính đến thời điểm nộp hồ sơ.
+      2. Trường hợp thành phần hồ sơ là bản sao được công chứng, chứng thực
+hoặc được sao y từ bản gốc, cơ quan có thẩm quyền cấp giấy phép có quyền yêu
+cầu chủ đầu tư, tổ chức vận hành xuất trình hoặc gửi bản chính để đối chiếu.
+      3. Hồ sơ bản giấy (bằng tiếng Việt và tiếng Anh) nộp trực tiếp tại Bộ Khoa
+học và Công nghệ hoặc qua dịch vụ bưu chính công ích, kèm theo bản điện tử.
+Trường hợp có sự khác nhau giữa hồ sơ bản giấy và bản điện tử, nội dung hồ sơ
+bản giấy có giá trị pháp lý cuối cùng.
+      Điều 30. Báo cáo phân tích an toàn
+      1. Báo cáo phân tích an toàn phải được xây dựng và trình bày theo các nội
+dung được quy định chi tiết tại Thông tư số 60/2025/TT-BKHCN.
+     2. Đối với SMR, một số nội dung thuyết minh bổ sung so với quy định tại
+Thông tư số 60/2025/TT-BKHCN do đặc thù của SMR:
+                                       36
+
+      a) Yếu tố con người trong điều khiển đồng thời nhiều mô-đun từ một phòng
+điều khiển chung;
+      b) Phân tích sự tương tác, lan truyền sự cố giữa các mô-đun, đánh giá hệ
+thống dùng chung cho nhiều mô-đun trên cùng một địa điểm;
+      c) Hồ sơ thử nghiệm ngoài địa điểm nhà máy điện hạt nhân;
+       d) Phân tích các khía cạnh đối với thiết kế lò phản ứng loại đầu tiên được
+triển khai;
+      đ) Đánh giá hệ thống an toàn thụ động và thời gian duy trì;
+      e) Danh mục và thuyết minh việc áp dụng hệ thống quản lý chất lượng phù
+hợp phương pháp tiếp cận theo cấp độ đối với các hạng mục được chế tạo trước
+khi cấp phép xây dựng;
+       g) Việc áp dụng hệ thống quản lý chất lượng phù hợp với quy định tại khoản
+3 Điều 4 Thông tư này đối với việc chế tạo các mô-đun, kể cả mô-đun được chế
+tạo ở nước ngoài.
+      Điều 31. Nguyên tắc cấp giấy phép
+      1. Giấy phép được cấp cho nhà máy điện hạt nhân và xác định phạm vi vận
+hành được phép của nhà máy, bao gồm tổ máy, mô-đun và các hạng mục có liên
+quan.
+      2. Trường hợp các tổ máy hoặc mô-đun của nhà máy điện hạt nhân được
+đưa vào vận hành theo từng giai đoạn, chủ đầu tư hoặc tổ chức vận hành thực hiện
+việc đề nghị sửa đổi giấy phép để mở rộng phạm vi vận hành được phép đối với
+tổ máy hoặc mô-đun đáp ứng các điều kiện theo quy định.
+      3. Khi xem xét sửa đổi giấy phép để bổ sung tổ máy hoặc mô-đun của nhà
+máy, Bộ Khoa học và Công nghệ xem xét, kế thừa các kết quả đánh giá đã được
+xác nhận còn phù hợp và tập trung thẩm định các nội dung thay đổi, kết quả vận
+hành thử của tổ máy hoặc mô-đun bổ sung, các cấu trúc, hệ thống và bộ phận dùng
+chung và ảnh hưởng của tổ máy hoặc mô-đun bổ sung đối với các tổ máy hoặc
+mô-đun đang vận hành.
+       4. Việc kế thừa kết quả đánh giá theo quy định tại khoản 3 Điều này không
+thay thế việc đánh giá độc lập đối với các nội dung có ảnh hưởng đến an toàn, an
+ninh hạt nhân, bảo vệ môi trường và sự phối hợp vận hành giữa các tổ máy hoặc
+mô-đun.
+      5. Đối với nhà máy điện hạt nhân sử dụng công nghệ SMR, việc đưa các
+mô-đun vào vận hành theo từng giai đoạn phải xem xét đặc điểm thiết kế mô-đun,
+các hệ thống dùng chung và ảnh hưởng tương hỗ giữa các mô-đun.
+                                        37
+
+     Điều 32. Hồ sơ thực hiện trình tự, thủ tục đề nghị phê duyệt địa điểm
+xây dựng nhà máy điện hạt nhân
+      Hồ sơ thực hiện trình tự, thủ tục đề nghị phê duyệt địa điểm xây dựng nhà
+máy điện hạt nhân được quy định tại các Điều 17, Điều 19, Điều 20 của Nghị định
+số 316/2025/NĐ-CP bao gồm:
+      1. Đơn đề nghị phê duyệt địa điểm nhà máy điện hạt nhân theo Mẫu số 3.1
+tại Phụ lục III ban hành kèm theo Thông tư này.
+      2. Báo cáo tổng quan về việc lựa chọn địa điểm theo Mẫu số 4.1.1 tại Phụ
+lục IV ban hành kèm theo Thông tư này.
+      3. Thiết kế sơ bộ.
+      4. Báo cáo mô tả hệ thống quản lý chất lượng giai đoạn khảo sát và đánh
+giá địa điểm nhà máy điện hạt nhân theo Mẫu số 4.1.2 tại Phụ lục IV ban hành
+kèm theo Thông tư này.
+      5. Báo cáo đánh giá sơ bộ tác động môi trường theo quy định của pháp luật
+về bảo vệ môi trường.
+      6. Báo cáo phân tích an toàn theo quy định tại Điều 30 Thông tư này.
+       7. Ý kiến của Hội đồng nhân dân cấp tỉnh nơi dự kiến địa điểm xây dựng
+nhà máy điện hạt nhân thể hiện ý kiến nhân dân về các biện pháp bảo đảm an toàn,
+an ninh, chính sách đầu tư xây dựng hạ tầng kỹ thuật, phát triển văn hóa, giáo dục,
+phúc lợi xã hội nhằm bảo đảm hài hòa lợi ích của Nhà nước, nhà đầu tư và dân cư
+trên địa bàn.
+      8. Dữ liệu, tài liệu kỹ thuật, bản đồ và báo cáo hỗ trợ chứng minh tính phù
+hợp của địa điểm xây dựng nhà máy điện hạt nhân.
+     Điều 33. Hồ sơ thực hiện trình tự, thủ tục cấp giấy phép xây dựng nhà
+máy điện hạt nhân
+      Hồ sơ thực hiện trình tự, thủ tục cấp giấy phép xây dựng nhà máy điện hạt nhân
+được quy định tại Điều 25 và Điều 26 của Nghị định số 316/2025/NĐ-CP bao gồm:
+      1. Đơn đề nghị cấp giấy phép xây dựng theo Mẫu số 3.2 tại Phụ lục III ban
+hành kèm theo Thông tư này.
+     2. Báo cáo phân tích an toàn giai đoạn xây dựng theo quy định tại Điều 30
+Thông tư này.
+      3. Hồ sơ thiết kế xây dựng triển khai sau khi dự án được phê duyệt theo quy
+định tại khoản 3 Điều 25 Nghị định số 316/2025/NĐ-CP.
+                                       38
+
+      4. Tài liệu mô tả hệ thống quản lý chất lượng giai đoạn xây dựng nhà máy
+điện hạt nhân theo Mẫu số 4.2.1 tại Phụ lục IV ban hành kèm theo Thông tư này.
+       5. Kế hoạch bảo đảm an ninh theo quy định của pháp luật về an ninh vật
+liệu hạt nhân, thiết bị hạt nhân, cơ sở hạt nhân và thanh sát hạt nhân.
+      6. Kế hoạch chấm dứt hoạt động sơ bộ theo Mẫu số 4.2.2 tại Phụ lục IV ban
+hành kèm theo Thông tư này.
+      7. Hồ sơ năng lực của chủ đầu tư.
+      Điều 34. Hồ sơ thực hiện trình tự, thủ tục phê duyệt chương trình vận
+hành thử và trình tự, thủ tục điều chỉnh chương trình vận hành thử tổ máy
+điện hạt nhân
+      1. Hồ sơ thực hiện trình tự, thủ tục phê duyệt chương trình vận hành thử quy
+định tại Điều 31 của Nghị định số 316/2025/NĐ-CP ngày 10 tháng 12 năm 2025
+bao gồm:
+      a) Đơn đề nghị phê duyệt chương trình vận hành thử theo Mẫu số 3.3 tại
+Phụ lục III ban hành kèm theo Thông tư này;
+       b) Chương trình vận hành thử, trong đó bao gồm đầy đủ các thử nghiệm
+tiến hành trong giai đoạn thử nghiệm không có nhiên liệu hạt nhân theo Mẫu số
+4.3.1 tại Phụ lục IV ban hành kèm theo Thông tư này;
+     c) Tài liệu mô tả hệ thống quản lý chất lượng giai đoạn vận hành thử theo
+Mẫu số 4.3.2 tại Phụ lục IV ban hành kèm theo Thông tư này;
+      d) Bản thuyết minh năng lực của tổ chức tiến hành vận hành thử.
+      2. Chủ đầu tư phải nộp hồ sơ đề nghị Bộ Khoa học và Công nghệ phê duyệt
+điều chỉnh chương trình vận hành thử trong các trường hợp sau đây:
+      a) Thay đổi mục tiêu, phạm vi, nội dung chính của chương trình vận hành
+thử đã được phê duyệt;
+      b) Thay đổi các thử nghiệm chính, tiêu chí chấp nhận hoặc các điều kiện
+phải đáp ứng trước khi thực hiện các thử nghiệm tiếp theo đã được phê duyệt;
+      c) Thay đổi thiết kế, cấu hình hoặc phương án vận hành của các cấu trúc,
+hệ thống và bộ phận có ảnh hưởng đến chương trình vận hành thử đã được
+phê duyệt;
+      d) Xuất hiện kết quả đánh giá, kết quả thử nghiệm hoặc sự cố làm thay đổi
+cơ sở bảo đảm an toàn của chương trình vận hành thử đã được phê duyệt.
+                                        39
+
+      3. Các thay đổi không ảnh hưởng đến mục tiêu, phạm vi, nội dung chính,
+nội dung về bảo đảm an toàn hoặc kết quả đánh giá của chương trình vận hành
+thử không phải thực hiện thủ tục phê duyệt điều chỉnh.
+      4. Trình tự, thủ tục phê duyệt điều chỉnh chương trình vận hành thử được
+quy định như sau:
+      a) Trong thời hạn 15 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị phê
+duyệt điều chỉnh chương trình vận hành thử, Bộ Khoa học và Công nghệ có trách
+nhiệm kiểm tra tính đầy đủ, hợp lệ của hồ sơ và thông báo bằng văn bản yêu cầu
+sửa đổi, bổ sung hồ sơ nếu hồ sơ chưa đầy đủ, hợp lệ;
+       b) Việc thẩm định hồ sơ đề nghị phê duyệt điều chỉnh chương trình vận
+hành thử tổ máy điện hạt nhân được thực hiện trong thời hạn 03 tháng kể từ ngày
+tiếp nhận đầy đủ hồ sơ hợp lệ;
+      c) Thời gian thẩm định quy định tại điểm b khoản này không bao gồm thời
+gian cần thiết để sửa đổi, bổ sung hồ sơ theo yêu cầu của cơ quan chủ trì thẩm định;
+      d) Chủ đầu tư có trách nhiệm hoàn thiện hồ sơ theo kết luận thẩm định trong
+thời hạn không quá 02 tháng;
+      đ) Trong thời hạn không quá 01 tháng kể từ ngày nhận được hồ sơ hoàn
+chỉnh, Bộ Khoa học và Công nghệ rà soát, xác nhận và phê duyệt chương trình
+vận hành thử tổ máy điện hạt nhân; trường hợp không phê duyệt, phải có văn bản
+nêu rõ lý do và gửi cho chủ đầu tư.
+      5. Hồ sơ đề nghị điều chỉnh chương trình vận hành thử bao gồm:
+       a) Đơn đề nghị phê duyệt điều chỉnh chương trình vận hành thử theo Mẫu
+số 3.4 tại Phụ lục III ban hành kèm theo Thông tư này;
+      b) Báo cáo giải trình nội dung đề nghị điều chỉnh, trong đó nêu rõ lý do
+điều chỉnh, nội dung điều chỉnh và đánh giá ảnh hưởng của việc điều chỉnh đối
+với an toàn và việc thực hiện chương trình vận hành thử đã được phê duyệt;
+      c) Chương trình vận hành thử được cập nhật, điều chỉnh;
+      d) Các tài liệu liên quan đến nội dung điều chỉnh (nếu có).
+      Điều 35. Hồ sơ thực hiện trình tự, thủ tục cấp giấy phép vận hành thử
+tổ máy điện hạt nhân; trình tự, thủ tục gia hạn, sửa đổi giấy phép vận hành
+thử tổ máy điện hạt nhân
+      1. Hồ sơ thực hiện trình tự, thủ tục cấp giấy phép vận hành thử tổ máy điện
+hạt nhân quy định tại Điều 32 Nghị định số 316/2025/NĐ-CP bao gồm:
+                                        40
+
+      a) Đơn đề nghị cấp giấy phép vận hành thử theo Mẫu số 3.5 tại Phụ lục III
+ban hành kèm theo Thông tư này;
+       b) Báo cáo kết quả thử nghiệm không có nhiên liệu hạt nhân theo Mẫu số
+4.3.3 tại Phụ lục IV ban hành kèm theo Thông tư này;
+     c) Báo cáo phân tích an toàn giai đoạn vận hành thử theo quy định tại Điều
+30 Thông tư này;
+      d) Chương trình vận hành thử đã được cập nhật cho giai đoạn vận hành thử
+có nhiên liệu hạt nhân;
+      đ) Chương trình quan trắc phóng xạ môi trường theo Mẫu số 4.3.4 tại Phụ
+lục IV ban hành kèm theo Thông tư này;
+     e) Tài liệu mô tả hệ thống quản lý chất lượng giai đoạn vận hành thử theo
+Mẫu số 4.3.2 tại Phụ lục IV ban hành kèm theo Thông tư này;
+      g) Bản thuyết minh năng lực của tổ chức tiến hành vận hành thử cập nhật;
+     h) Hướng dẫn vận hành; bản mô tả các giới hạn và điều kiện vận hành theo
+Mẫu số 4.4.1 tại Phụ lục IV ban hành kèm theo Thông tư này;
+      i) Kế hoạch ứng phó sự cố bức xạ, sự cố hạt nhân cấp cơ sở;
+      k) Kế hoạch bảo đảm an ninh được cập nhật cho giai đoạn vận hành thử;
+      l) Quy chế về đào tạo, bồi dưỡng và sử dụng nhân viên vận hành thử;
+      m) Giấy phép môi trường theo quy định của pháp luật về bảo vệ môi trường.
+       2. Trường hợp có nhu cầu tiếp tục vận hành thử sau khi giấy phép vận hành
+thử hết thời hạn, chủ đầu tư phải nộp hồ sơ đề nghị gia hạn giấy phép vận hành
+thử đến Bộ Khoa học và Công nghệ chậm nhất 06 tháng trước ngày giấy phép hết
+hiệu lực.
+      3. Trình tự, thủ tục gia hạn giấy phép vận hành thử được quy định như sau:
+      a) Trong thời hạn 15 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị gia
+hạn giấy phép, Bộ Khoa học và Công nghệ có trách nhiệm kiểm tra tính đầy đủ,
+hợp lệ của hồ sơ và thông báo bằng văn bản yêu cầu sửa đổi, bổ sung hồ sơ nếu
+hồ sơ chưa đầy đủ, hợp lệ;
+      b) Việc thẩm định hồ sơ đề nghị gia hạn giấy phép vận hành thử tổ máy
+điện hạt nhân được thực hiện trong thời hạn 06 tháng kể từ ngày tiếp nhận đầy đủ
+hồ sơ hợp lệ;
+      c) Thời gian thẩm định quy định tại điểm b khoản này không bao gồm thời
+gian cần thiết để sửa đổi, bổ sung hồ sơ theo yêu cầu của cơ quan chủ trì thẩm định;
+                                       41
+
+      d) Chủ đầu tư có trách nhiệm hoàn thiện hồ sơ theo kết luận thẩm định trong
+thời hạn không quá 02 tháng;
+      đ) Trong thời hạn không quá 01 tháng kể từ ngày nhận được hồ sơ hoàn
+chỉnh, Bộ Khoa học và Công nghệ rà soát, xác nhận và cấp giấy phép gia hạn;
+trường hợp không cấp giấy phép gia hạn, phải có văn bản nêu rõ lý do và gửi cho
+chủ đầu tư.
+      4. Hồ sơ đề nghị gia hạn giấy phép vận hành thử bao gồm:
+       a) Đơn đề nghị gia hạn giấy phép vận hành thử theo Mẫu số 3.6 tại Phụ lục
+III ban hành kèm theo Thông tư này;
+      b) Báo cáo phân tích an toàn giai đoạn vận hành thử cập nhật, nếu có thay
+đổi so với lần cấp phép gần nhất;
+      c) Báo cáo kết quả thực hiện vận hành thử kể từ ngày được cấp giấy phép
+vận hành thử, trong đó nêu rõ: các hoạt động vận hành thử đã thực hiện và các kết
+quả chính đạt được; các vấn đề kỹ thuật, an toàn, an ninh phát sinh (nếu có);
+      d) Các tài liệu cập nhật khác có liên quan.
+      5. Chủ đầu tư, tổ chức vận hành thử phải đề nghị Bộ Khoa học và Công
+nghệ sửa đổi giấy phép vận hành thử trong các trường hợp sau đây:
+      a) Thay đổi phạm vi, điều kiện, giới hạn vận hành thử tổ máy được phép
+vận hành thử đã ghi trong giấy phép;
+      b) Thay đổi các nội dung của hồ sơ cấp phép làm ảnh hưởng đến hoạt động
+vận hành thử, bao gồm: cấu trúc, hệ thống và bộ phận thuộc phạm vi vận hành
+thử, nhiên liệu hạt nhân, giới hạn và điều kiện vận hành hoặc các nội dung quan
+trọng khác liên quan đến an toàn.
+      6. Trình tự, thủ tục sửa đổi giấy phép vận hành thử được quy định như sau:
+      a) Trong thời hạn 15 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị sửa
+đổi giấy phép, Bộ Khoa học và Công nghệ có trách nhiệm kiểm tra tính đầy đủ,
+hợp lệ của hồ sơ và thông báo bằng văn bản yêu cầu sửa đổi, bổ sung hồ sơ nếu
+hồ sơ chưa đầy đủ, hợp lệ;
+      b) Việc thẩm định hồ sơ đề nghị sửa đổi giấy phép vận hành thử tổ máy
+điện hạt nhân được thực hiện trong thời hạn 06 tháng kể từ ngày tiếp nhận đầy đủ
+hồ sơ hợp lệ;
+      c) Thời gian thẩm định quy định tại điểm b khoản này không bao gồm
+thời gian cần thiết để sửa đổi, bổ sung hồ sơ theo yêu cầu của cơ quan chủ trì
+thẩm định;
+                                          42
+
+      d) Chủ đầu tư có trách nhiệm hoàn thiện hồ sơ theo kết luận thẩm định trong
+thời hạn không quá 02 tháng;
+      đ) Trong thời hạn không quá 01 tháng kể từ ngày nhận được hồ sơ hoàn
+chỉnh, Bộ Khoa học và Công nghệ rà soát, xác nhận và cấp giấy phép sửa đổi;
+trường hợp không cấp giấy phép sửa đổi, phải có văn bản nêu rõ lý do và gửi cho
+chủ đầu tư.
+         7. Hồ sơ đề nghị sửa đổi giấy phép vận hành thử bao gồm:
+       a) Đơn đề nghị sửa đổi giấy phép vận hành thử theo Mẫu số 3.7 tại Phụ lục
+III ban hành kèm theo Thông tư này;
+       b) Báo cáo giải trình nội dung đề nghị sửa đổi, trong đó nêu chi tiết: các nội
+dung đề nghị sửa đổi và các lý do sửa đổi; đánh giá ảnh hưởng của việc sửa đổi
+đối với an toàn bức xạ, an toàn hạt nhân, an ninh hạt nhân và việc thực hiện chương
+trình vận hành thử;
+      c) Báo cáo phân tích an toàn giai đoạn vận hành thử cập nhật những nội
+dung sửa đổi;
+         d) Các tài liệu có liên quan đến nội dung đề nghị sửa đổi.
+      Điều 36. Trình tự, thủ tục cho phép tiếp tục vận hành thử sau khi tạm
+đình chỉ
+      1. Chủ đầu tư có trách nhiệm nộp 01 bộ hồ sơ đề nghị cho phép tiếp tục vận
+hành thử sau khi tạm đình chỉ.
+      2. Trong thời hạn 05 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Bộ Khoa
+học và Công nghệ có trách nhiệm kiểm tra tính đầy đủ, hợp lệ của hồ sơ và thông
+báo bằng văn bản yêu cầu sửa đổi, bổ sung hồ sơ nếu hồ sơ chưa đầy đủ, hợp lệ.
+         3. Thời hạn thẩm định:
+       a) Trong thời hạn 25 ngày làm việc kể từ ngày nhận được hồ sơ đầy đủ, hợp
+lệ, Bộ Khoa học và Công nghệ có trách nhiệm thẩm định hồ sơ đề nghị cho phép
+tiếp tục vận hành thử sau khi tạm đình chỉ, ban hành Quyết định của Bộ trưởng
+Bộ Khoa học và Công nghệ cho phép tiếp tục vận hành thử; trường hợp từ chối
+cho phép tiếp tục vận hành thử sau khi tạm đình chỉ, phải có văn bản nêu rõ lý do
+và gửi cho chủ đầu tư;
+         b) Thời gian sửa đổi, bổ sung hồ sơ không tính vào thời gian thẩm định
+hồ sơ;
+      c) Chủ đầu tư có trách nhiệm hoàn thiện hồ sơ theo kết luận thẩm định trong
+thời hạn không quá 02 tháng.
+                                      43
+
+      4. Thành phần hồ sơ:
+     a) Văn bản đề nghị cho phép tiếp tục vận hành thử sau khi tạm đình chỉ theo
+Mẫu số 3.8 tại Phụ lục III ban hành kèm theo Thông tư này;
+      b) Báo cáo giải trình, đề xuất các biện pháp bảo đảm tuân thủ đầy đủ quy
+định về an toàn bức xạ, an toàn hạt nhân;
+      c) Báo cáo phân tích an toàn trong hồ sơ đề nghị cấp giấy phép vận hành
+thử được cập nhật, điều chỉnh sau khi việc vận hành thử bị tạm đình chỉ;
+      d) Chương trình vận hành thử đã điều chỉnh sau khi việc vận hành thử bị
+tạm đình chỉ.
+     Điều 37. Hồ sơ thực hiện trình tự, thủ tục cấp giấy phép vận hành nhà
+máy điện hạt nhân; trình tự, thủ tục gia hạn, sửa đổi giấy phép vận hành nhà
+máy điện hạt nhân
+      1. Hồ sơ thực hiện trình tự, thủ tục cấp giấy phép vận hành nhà máy điện
+hạt nhân theo quy định tại Điều 36 Nghị định số 316/2025/NĐ-CP bao gồm:
+       a) Đơn đề nghị cấp giấy phép vận hành nhà máy điện hạt nhân theo Mẫu số
+3.9 tại Phụ lục III ban hành kèm theo Thông tư này;
+     b) Báo cáo phân tích an toàn giai đoạn vận hành theo quy định tại Điều 30
+Thông tư này;
+      c) Bản mô tả cập nhật các giới hạn và điều kiện vận hành, quy trình và
+hướng dẫn vận hành theo Mẫu số 4.4.1 tại Phụ lục IV ban hành kèm theo Thông
+tư này;
+      d) Báo cáo kết quả vận hành thử theo Mẫu số 4.3.5 tại Phụ lục IV ban hành
+kèm theo Thông tư này; biên bản nghiệm thu và xác nhận hoàn thành xây dựng,
+lắp đặt theo thiết kế được phê duyệt;
+      đ) Tài liệu mô tả về hệ thống quản lý chất lượng áp dụng cho giai đoạn vận
+hành theo Mẫu số 4.4.2 tại Phụ lục IV ban hành kèm theo Thông tư này;
+      e) Kế hoạch ứng phó sự cố bức xạ, sự cố hạt nhân đã được cập nhật;
+      g) Kế hoạch bảo đảm an ninh hạt nhân trong giai đoạn vận hành;
+      h) Kế hoạch thay đảo nhiên liệu (nếu có) và chương trình vận hành;
+      i) Kế hoạch chấm dứt hoạt động sơ bộ theo Mẫu số 4.2.2 tại Phụ lục IV ban
+hành kèm theo Thông tư này;
+      k) Kế hoạch kiểm toán vật liệu hạt nhân;
+                                         44
+
+      l) Tài liệu chứng minh biện pháp bảo đảm tài chính để thực hiện các nghĩa
+vụ pháp lý trong suốt quá trình vận hành và chấm dứt hoạt động;
+      m) Chương trình kiểm tra, bảo trì, sửa chữa đối với các cấu trúc, hệ thống
+và bộ phận quan trọng về an toàn;
+      n) Chương trình quan trắc phóng xạ môi trường theo Mẫu số 4.3.4 tại Phụ
+lục IV ban hành kèm theo Thông tư này;
+      o) Chương trình quản lý lão hóa;
+      p) Quy chế tuyển dụng, đào tạo, bồi dưỡng và sử dụng nhân viên vận hành;
+      q) Hướng dẫn quản lý sự cố nghiêm trọng;
+      r) Hồ sơ khác liên quan tới việc thẩm định an toàn vận hành nhà máy điện
+hạt nhân.
+      2. Trường hợp có nhu cầu tiếp tục vận hành nhà máy điện hạt nhân sau khi
+giấy phép vận hành hết thời hạn, tổ chức vận hành phải nộp hồ sơ đề nghị gia hạn
+giấy phép vận hành đến Bộ Khoa học và Công nghệ chậm nhất 24 tháng trước
+ngày giấy phép hết hiệu lực.
+      3. Trình tự, thủ tục gia hạn giấy phép vận hành nhà máy điện hạt nhân được
+quy định như sau:
+      a) Trong thời hạn 15 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị gia
+hạn giấy phép, Bộ Khoa học và Công nghệ có trách nhiệm kiểm tra tính đầy đủ,
+hợp lệ của hồ sơ và thông báo bằng văn bản yêu cầu sửa đổi, bổ sung hồ sơ nếu
+hồ sơ chưa đầy đủ, hợp lệ;
+      b) Việc thẩm định hồ sơ gia hạn giấy phép vận hành nhà máy điện hạt nhân
+được thực hiện trong thời hạn 09 tháng kể từ ngày tiếp nhận đầy đủ hồ sơ hợp lệ;
+      c) Thời gian thẩm định quy định tại điểm b khoản này không bao gồm
+thời gian cần thiết để sửa đổi, bổ sung hồ sơ theo yêu cầu của cơ quan chủ trì
+thẩm định;
+       d) Tổ chức vận hành có trách nhiệm hoàn thiện hồ sơ theo kết luận thẩm
+định trong thời hạn không quá 02 tháng;
+      đ) Trong thời hạn không quá 01 tháng kể từ ngày nhận được hồ sơ hoàn
+chỉnh, Bộ Khoa học và Công nghệ rà soát, xác nhận và cấp giấy phép gia hạn;
+trường hợp không cấp giấy phép gia hạn, phải có văn bản nêu rõ lý do và gửi cho
+tổ chức vận hành.
+      4. Hồ sơ đề nghị gia hạn giấy phép vận hành bao gồm:
+                                        45
+
+      a) Đơn đề nghị gia hạn giấy phép vận hành theo Mẫu số 3.10 tại Phụ lục III
+ban hành kèm theo Thông tư này;
+      b) Báo cáo tổng thể 10 năm được cập nhật đến thời điểm đề nghị gia hạn
+giấy phép;
+      c) Báo cáo phân tích an toàn đã được cập nhật;
+      d) Bản mô tả các giới hạn và điều kiện vận hành đã được cập nhật;
+      đ) Kế hoạch ứng phó sự cố bức xạ, sự cố hạt nhân đã được cập nhật;
+      e) Kế hoạch bảo đảm an ninh hạt nhân đã được cập nhật;
+     g) Báo cáo đánh giá kết quả thực hiện chương trình quản lý lão hóa và
+chương trình quản lý lão hóa cập nhật (nếu có thay đổi);
+     h) Hồ sơ khác liên quan tới việc thẩm định an toàn gia hạn vận hành nhà
+máy điện hạt nhân (nếu có).
+      5. Tổ chức vận hành phải đề nghị Bộ Khoa học và Công nghệ sửa đổi giấy
+phép vận hành trong các trường hợp sau đây:
+      a) Thay đổi phạm vi vận hành tổ máy được phép vận hành đã ghi trong
+giấy phép;
+       b) Thay đổi thiết kế, cấu hình nhà máy, nhiên liệu hạt nhân, hệ thống, cấu
+trúc, bộ phận quan trọng về an toàn, giới hạn và điều kiện vận hành hoặc các nội
+dung khác liên quan đến an toàn được quy định tại điều kiện của giấy phép vận
+hành;
+      c) Kết quả vận hành, kết quả đánh giá an toàn, kết quả thực hiện chương trình
+quản lý lão hóa hoặc sự cố phát sinh làm thay đổi cơ sở cấp giấy phép vận hành.
+      6. Trình tự, thủ tục sửa đổi giấy phép vận hành nhà máy điện hạt nhân được
+quy định như sau:
+      a) Trong thời hạn 15 ngày làm việc kể từ ngày tiếp nhận hồ sơ đề nghị sửa
+đổi giấy phép, Bộ Khoa học và Công nghệ có trách nhiệm kiểm tra tính đầy đủ,
+hợp lệ của hồ sơ và thông báo bằng văn bản yêu cầu sửa đổi, bổ sung hồ sơ nếu
+hồ sơ chưa đầy đủ, hợp lệ;
+      b) Việc thẩm định hồ sơ sửa đổi giấy phép vận hành nhà máy điện hạt nhân
+được thực hiện trong thời hạn 09 tháng kể từ ngày tiếp nhận đầy đủ hồ sơ hợp lệ;
+      c) Thời gian thẩm định quy định tại điểm b khoản này không bao gồm
+thời gian cần thiết để sửa đổi, bổ sung hồ sơ theo yêu cầu của cơ quan chủ trì
+thẩm định;
+                                       46
+
+       d) Tổ chức vận hành có trách nhiệm hoàn thiện hồ sơ theo kết luận thẩm
+định trong thời hạn không quá 02 tháng;
+      đ) Trong thời hạn không quá 01 tháng kể từ ngày nhận được hồ sơ hoàn
+chỉnh, Bộ Khoa học và Công nghệ rà soát, xác nhận và cấp giấy phép sửa đổi;
+trường hợp không cấp giấy phép sửa đổi, phải có văn bản nêu rõ lý do và gửi cho
+tổ chức vận hành.
+      7. Hồ sơ đề nghị sửa đổi giấy phép vận hành bao gồm:
+      a) Đơn đề nghị sửa đổi giấy phép vận hành theo Mẫu số 3.11 tại Phụ lục III
+ban hành kèm theo Thông tư này;
+      b) Văn bản trình bày nội dung đề nghị sửa đổi, trong đó nêu rõ: nội dung
+đề nghị sửa đổi; đánh giá ảnh hưởng của việc sửa đổi đối với an toàn bức xạ, an
+toàn hạt nhân, an ninh hạt nhân, bảo vệ môi trường và việc vận hành nhà máy;
+      c) Các tài liệu trong hồ sơ đề nghị cấp phép trước khi sửa đổi được cập nhật
+tương ứng với nội dung đề nghị sửa đổi.
+      Điều 38. Trình tự, thủ tục chấp thuận nâng cấp, cải tạo quan trọng về
+an toàn đối với nhà máy điện hạt nhân
+      1. Tổ chức vận hành có trách nhiệm nộp 01 bộ hồ sơ đề nghị Bộ Khoa học
+và Công nghệ chấp thuận việc nâng cấp, cải tạo quan trọng về an toàn trong các
+trường hợp sau:
+      a) Ảnh hưởng đến rủi ro phóng xạ;
+      b) Làm thay đổi nguyên tắc thiết kế và thông số cấp phép ban đầu;
+      c) Làm thay đổi các giới hạn và điều kiện vận hành an toàn đã được phê duyệt;
+      d) Thay đổi tập hợp sự kiện khởi phát giả định;
+      đ) Thay đổi quy tắc vận hành cơ bản.
+      2. Trong thời hạn 15 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Bộ Khoa
+học và Công nghệ có trách nhiệm kiểm tra tính đầy đủ, hợp lệ của hồ sơ và thông
+báo bằng văn bản yêu cầu sửa đổi, bổ sung hồ sơ nếu hồ sơ chưa đầy đủ, hợp lệ.
+      3. Thời hạn thẩm định:
+      a) Trong thời hạn 05 tháng kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ, Bộ
+Khoa học và Công nghệ có trách nhiệm thẩm định hồ sơ đề nghị chấp thuận việc
+nâng cấp, cải tạo quan trọng về an toàn, ban hành Quyết định của Bộ trưởng Bộ
+Khoa học và Công nghệ về việc chấp thuận việc nâng cấp, cải tạo quan trọng về
+an toàn; trường hợp từ chối phê duyệt, phải có văn bản nêu rõ lý do và gửi cho tổ
+chức vận hành;
+                                        47
+
+      b) Thời gian sửa đổi, bổ sung hồ sơ không tính vào thời gian thẩm định hồ sơ;
+       c) Tổ chức vận hành có trách nhiệm hoàn thiện hồ sơ theo kết luận thẩm
+định trong thời hạn không quá 02 tháng.
+      4. Thành phần hồ sơ:
+      a) Văn bản đề nghị chấp thuận việc nâng cấp, cải tạo quan trọng về an toàn
+theo Mẫu số 3.12 tại Phụ lục III ban hành kèm theo Thông tư này;
+      b) Văn bản thuyết minh các nội dung nâng cấp, cải tạo quan trọng về an
+toàn đối với nhà máy điện hạt nhân;
+      c) Báo cáo phân tích an toàn trong hồ sơ đề nghị cấp giấy phép vận hành
+quy định tại Điều 30 Thông tư này với các thông số dự kiến nâng cấp, cải tạo quan
+trọng về an toàn;
+      d) Các tài liệu khác có liên quan đến nâng cấp, cải tạo quan trọng về an toàn
+đã được cập nhật.
+      Điều 39. Hồ sơ thực hiện trình tự, thủ tục cấp giấy phép chấm dứt hoạt
+động nhà máy điện hạt nhân; trình tự, thủ tục sửa đổi giấy phép chấm dứt
+hoạt động nhà máy điện hạt nhân
+      1. Hồ sơ đề nghị thực hiện trình tự cấp giấy phép chấm dứt hoạt động của
+nhà máy điện hạt nhân theo quy định tại Điều 44 Nghị định số 316/2025/NĐ-CP
+bao gồm:
+      a) Đơn đề nghị cấp giấy phép chấm dứt hoạt động nhà máy điện hạt nhân
+theo Mẫu số 3.13 tại Phụ lục III ban hành kèm theo Thông tư này;
+      b) Kế hoạch chấm dứt hoạt động theo Mẫu số 4.5.1 tại Phụ lục IV ban hành
+kèm theo Thông tư này;
+      c) Báo cáo đánh giá an toàn giai đoạn chấm dứt hoạt động theo các nội dung
+quy định tại Thông tư số 60/2025/TT-BKHCN;
+      d) Tài liệu mô tả hệ thống quản lý chất lượng giai đoạn tháo dỡ nhà máy
+theo Mẫu số 4.5.2 tại Phụ lục IV ban hành kèm theo Thông tư này;
+      đ) Báo cáo đánh giá tác động môi trường theo quy định pháp luật về bảo vệ
+môi trường.
+      2. Tổ chức có nhà máy điện hạt nhân phải đề nghị sửa đổi giấy phép chấm
+dứt hoạt động trong các trường hợp sau đây:
+     a) Thay đổi phương án, trình tự thực hiện chấm dứt hoạt động tổ máy hoặc
+mô-đun đã được phê duyệt;
+                                          48
+
+      b) Thay đổi phương án quản lý nhiên liệu hạt nhân, vật liệu hạt nhân đã qua
+sử dụng; chất thải phóng xạ;
+      c) Thay đổi các biện pháp bảo đảm an toàn bức xạ, an toàn hạt nhân, an
+ninh hạt nhân hoặc bảo vệ môi trường đã được phê duyệt, dẫn đến thay đổi các
+điều kiện hoặc yêu cầu thực hiện chấm dứt hoạt động;
+      d) Kết quả khảo sát, đánh giá hoặc triển khai hoạt động chấm dứt hoạt động
+dẫn đến phải thay đổi phạm vi, phương án, trình tự hoặc các điều kiện, yêu cầu
+thực hiện chấm dứt hoạt động đã được phê duyệt;
+         đ) Thay đổi các nội dung khác được ghi trong giấy phép chấm dứt hoạt động.
+      3. Trình tự, thủ tục sửa đổi giấy phép chấm dứt hoạt động nhà máy điện hạt
+nhân được quy định như sau:
+      a) Trong thời hạn 15 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Bộ Khoa
+học và Công nghệ có trách nhiệm kiểm tra tính đầy đủ, hợp lệ của hồ sơ và thông
+báo bằng văn bản yêu cầu sửa đổi, bổ sung hồ sơ nếu hồ sơ chưa đầy đủ, hợp lệ;
+      b) Việc thẩm định hồ sơ đề nghị sửa đổi giấy phép chấm dứt hoạt động nhà
+máy điện hạt nhân được thực hiện trong thời hạn 12 tháng kể từ ngày tiếp nhận
+đầy đủ hồ sơ hợp lệ;
+         c) Thời gian sửa đổi, bổ sung hồ sơ không tính vào thời gian thẩm định
+hồ sơ;
+       d) Tổ chức có nhà máy điện hạt nhân có trách nhiệm hoàn thiện hồ sơ theo
+kết luận thẩm định trong thời hạn không quá 02 tháng;
+      đ) Trong thời hạn không quá 01 tháng kể từ ngày nhận được hồ sơ hoàn
+chỉnh, Bộ Khoa học và Công nghệ rà soát, xác nhận và cấp giấy phép sửa đổi;
+trường hợp không cấp giấy phép sửa đổi, phải có văn bản nêu rõ lý do và gửi cho
+tổ chức có nhà máy điện hạt nhân.
+         4. Hồ sơ đề nghị sửa đổi giấy phép chấm dứt hoạt động bao gồm:
+      a) Đơn đề nghị sửa đổi giấy phép chấm dứt hoạt động theo Mẫu số 3.14 tại
+Phụ lục III ban hành kèm theo Thông tư này;
+      b) Báo cáo giải trình nội dung đề nghị sửa đổi, trong đó nêu rõ: nội dung đề
+nghị sửa đổi; lý do sửa đổi; đánh giá ảnh hưởng của việc sửa đổi đối với an toàn
+bức xạ, an toàn hạt nhân, an ninh hạt nhân, bảo vệ môi trường và việc thực hiện
+hoạt động chấm dứt hoạt động;
+         c) Các tài liệu được cập nhật tương ứng với nội dung đề nghị sửa đổi;
+         d) Các tài liệu khác có liên quan đến nội dung đề nghị sửa đổi (nếu có).
+                                        49
+
+      Điều 40. Trình tự, thủ tục cho phép tiếp tục tháo dỡ sau khi tạm dừng,
+tạm đình chỉ
+      1. Tổ chức có nhà máy điện hạt nhân có trách nhiệm nộp 01 bộ hồ sơ đề
+nghị cho phép tiếp tục tháo dỡ sau khi tạm dừng, tạm đình chỉ.
+      2. Trong thời hạn 05 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Bộ Khoa
+học và Công nghệ có trách nhiệm kiểm tra tính đầy đủ, hợp lệ của hồ sơ và thông
+báo bằng văn bản yêu cầu sửa đổi, bổ sung hồ sơ nếu hồ sơ chưa đầy đủ, hợp lệ.
+         3. Thời hạn và nội dung thẩm định:
+       a) Trong thời hạn 25 ngày làm việc kể từ ngày nhận được hồ sơ đầy đủ, hợp
+lệ, Bộ Khoa học và Công nghệ có trách nhiệm thẩm định hồ sơ đề nghị cho phép
+tiếp tục tháo dỡ sau khi tạm dừng, tạm đình chỉ; ban hành Quyết định của Bộ
+trưởng Bộ Khoa học và Công nghệ cho phép tiếp tục tháo dỡ sau khi tạm dừng,
+tạm đình chỉ; trường hợp từ chối cho phép tiếp tục tháo dỡ sau khi tạm dừng, tạm
+đình chỉ phải có văn bản nêu rõ lý do và gửi cho tổ chức có nhà máy điện hạt nhân;
+         b) Thời gian sửa đổi, bổ sung hồ sơ không tính vào thời gian thẩm định
+hồ sơ;
+       c) Tổ chức có nhà máy điện hạt nhân có trách nhiệm hoàn thiện hồ sơ theo
+kết luận thẩm định trong thời hạn không quá 02 tháng.
+         4. Thành phần hồ sơ:
+      a) Đơn đề nghị cho phép tiếp tục tháo dỡ sau khi tạm dừng, tạm đình chỉ
+theo Mẫu số 3.15 tại Phụ lục III ban hành kèm theo Thông tư này;
+      b) Văn bản giải trình, đề xuất các biện pháp bảo đảm tuân thủ đầy đủ quy
+định về an toàn bức xạ, an toàn hạt nhân và bảo vệ môi trường kèm báo cáo đánh
+giá an toàn trong hồ sơ cấp giấy phép chấm dứt hoạt động quy định tại Điều 39
+Thông tư này được cập nhật, điều chỉnh sau khi việc tháo dỡ bị tạm dừng, tạm
+đình chỉ.
+      Điều 41. Trình tự, thủ tục công nhận nhà máy điện hạt nhân chấm dứt
+hoạt động
+      1. Tổ chức có nhà máy điện hạt nhân nộp hồ sơ đề nghị công nhận chấm
+dứt hoạt động khi đã hoàn thành toàn bộ các hành động tháo dỡ theo kế hoạch
+chấm dứt hoạt động chính thức đã được phê duyệt.
+      2. Trong thời hạn 15 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Bộ Khoa
+học và Công nghệ có trách nhiệm kiểm tra tính đầy đủ, hợp lệ của hồ sơ và thông
+báo bằng văn bản yêu cầu sửa đổi, bổ sung hồ sơ nếu hồ sơ chưa đầy đủ, hợp lệ.
+                                       50
+
+      3. Thời hạn và nội dung thẩm định:
+      a) Trong thời hạn 03 tháng kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ, Bộ
+Khoa học và Công nghệ có trách nhiệm thẩm định hồ sơ đề nghị công nhận chấm
+dứt hoạt động, ban hành Quyết định của Bộ trưởng Bộ Khoa học và Công nghệ
+công nhận chấm dứt hoạt động; trường hợp từ chối công nhận chấm dứt hoạt động,
+phải có văn bản nêu rõ lý do và gửi cho tổ chức có nhà máy điện hạt nhân;
+      b) Thời gian sửa đổi, bổ sung hồ sơ không tính vào thời gian thẩm định hồ sơ;
+       c) Tổ chức có nhà máy điện hạt nhân có trách nhiệm hoàn thiện hồ sơ theo
+kết luận thẩm định trong thời hạn không quá 02 tháng.
+      4. Thành phần hồ sơ:
+      a) Văn bản đề nghị công nhận nhà máy điện hạt nhân chấm dứt hoạt động
+theo Mẫu số 3.16 tại Phụ lục III ban hành kèm theo Thông tư này;
+      b) Kết quả thực hiện kế hoạch chấm dứt hoạt động;
+      c) Kết quả thực hiện các cam kết trong báo cáo đánh giá tác động môi
+trường;
+      d) Hồ sơ tổng kết quản lý chất thải phóng xạ phát sinh trong quá trình tháo
+dỡ, gồm phương án lưu giữ, xử lý và tình trạng xử lý đến thời điểm đề nghị;
+      đ) Đề xuất mục đích sử dụng địa điểm trong tương lai và các biện pháp
+kiểm soát, giám sát dài hạn tương ứng (nếu có).
+
+
+                                 Chương IX
+                             HIỆU LỰC THI HÀNH
+      Điều 42. Hiệu lực thi hành
+      1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 02 năm 2027.
+      2. Trường hợp các văn bản quy phạm pháp luật dẫn chiếu để áp dụng tại
+Thông tư này được sửa đổi, bổ sung hoặc thay thế thì áp dụng theo quy định tại
+văn bản được sửa đổi, bổ sung hoặc thay thế.
+      3. Cục trưởng Cục An toàn bức xạ và hạt nhân, Thủ trưởng các cơ quan,
+đơn vị thuộc Bộ Khoa học và Công nghệ, chủ đầu tư, tổ chức vận hành nhà máy
+điện hạt nhân và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi
+hành Thông tư này.
+                                           51
+
+      4. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị tổ chức,
+cá nhân phản ánh kịp thời về Bộ Khoa học và Công nghệ để được hướng dẫn hoặc
+xem xét, giải quyết./.
+Nơi nhận:                                                BỘ TRƯỞNG
+- Thủ tướng, các Phó Thủ tướng Chính phủ;
+- Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ;
+- Văn phòng Trung ương Đảng;
+- Văn phòng Tổng Bí thư;
+- Văn phòng Chủ tịch nước;
+- Văn phòng Chính phủ;
+- Văn phòng Quốc hội;
+- Tòa án nhân dân tối cao;
+- Viện kiểm sát nhân dân tối cao;                         Vũ Hải Quân
+- Kiểm toán Nhà nước;
+- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;
+- UBND, Sở KH&CN các tỉnh, thành phố trực thuộc TW;
+- Cục Kiểm tra văn bản và Quản lý xử lý vi phạm hành
+chính (Bộ Tư pháp);
+- Cổng thông tin điện tử Chính phủ;
+- Công báo;
+- Bộ KH&CN: Bộ trưởng; các Thứ trưởng, các cơ quan,
+đơn vị thuộc Bộ, Cổng thông tin điện tử Bộ;
+- Lưu: VT, ATBXHN.
+
