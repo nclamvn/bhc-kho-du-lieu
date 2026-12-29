@@ -1,0 +1,412 @@
+C THÔNG TIN VÀ TRUYÊN THÔNG CHÍNH PHÙ
+hu/.chinhphu.vn
+
+ẤN PHÒNG CHÍNH PHÙ Ký bởi: BỘ TÀI CHÍNH
+28122026 143027 tT00 kau Thời gian ký: 28/12/2026 18:21:00
++07:00
+
+BỘ TÀI CHÍNH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+
+Số: 193/2026/TT-BTC Hà Nội, ngày 28 tháng 12 năm 2026
+
+THÔNG TƯ
+Hướng dẫn việc trích lập và xử lý các khoản dự phòng tại doanh nghiệp
+
+Căn cứ Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 được sửa đổi, bỏ
+sưng bởi Luật số 16/2025/QH15, Luật số 127/2025/QH15, Luật số 13/2025/QH15,
+Luật số 14/2025/QH15, Luật số 143/2025/QH15, Luật số 09/2026/QH16;
+
+Căn cứ Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính
+phú quy định chỉ tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật
+Thuế thu nhập doanh nghiệp được sửa đôi, bổ sung bởi Nghị định số 141/2026/NĐ-CP
+ngày 29 tháng 4 năm 2026 và Nghị định số 441/2026/NĐ-CP ngày 14 tháng 12
+năm 2026;
+
+Căn cứ Nghị định số 376/2026/NĐ-CP ngày 01 tháng 10 năm 2026 của Chính
+phủ quy định chức năng, nhiệm vụ, quyên hạn và cơ câu tô chức Bộ Tài chính;
+
+Theo đè nghị của Cục trưởng Cục Phát triển doanh nghiệp nhà nước;
+
+Bộ trưởng Bộ Tài chính ban hành Thông tư hướng dẫn việc trích lập và xử
+lý các khoản dự phòng tại doanh nghiệp.
+
+Điều 1. Phạm vi điều chỉnh
+
+Thông tư này hướng dẫn việc trích lập và xử lý các khoản dự phòng giảm
+giá hàng tồn kho, tổn thất tài sản sinh học, tôn thất các khoản đầu tư, nợ phải thu
+khó đòi và bảo hành sản phâm, hàng hóa, dịch vụ, công trình xây dựng làm cơ sở
+xác định khoản chỉ phí được trừ khi xác định thu nhập chịu thuế thu nhập doanh
+nghiệp theo quy định của pháp luật vê thuê thu nhập doanh nghiệp.
+
+Việc trích lập các khoản dự phòng cho mục đích lập và trình bày báo cáo tài
+chính của các tổ chức kinh tế thực hiện theo pháp luật về kê toán.
+
+Điều 2. Đối tượng áp dụng
+
+1. Thông tư này áp dụng đối với các tổ chức kinh tế được thành lập, hoạt
+động sản xuất, kinh doanh theo quy định của pháp luật Việt Nam (sau đây gọi tắt
+là doanh nghiệp).
+
+2. Tổ chức tín dụng, chỉ nhánh ngân hàng nước ngoài được thành lập hợp
+pháp tại Việt Nam thực hiện trích lập và xử lý các khoản dự phòng theo quy định
+tại Thông tư này. Đôi với dự phòng rủi ro trong hoạt động của tô chức tín dụng,
+chi nhánh ngân hàng nước ngoài được thành lập hợp pháp tại Việt Nam thực hiện
+trích lập và sử dụng dự phòng để xử lý rủi ro theo quy định của pháp luật về các tổ
+chức tín dụng.
+
+Ể
+
+3. Các cơ quan, đơn vị và cá nhân có liên quan.
+
+Điều 3. Giải thích từ ngữ
+
+Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
+
+1. Dự phòng giảm giá hàng tôn kho là dự phòng khi có sự suy giảm của giá
+trị thuần có thê thực hiện được thấp hơn so với giá gốc ghi sô của hàng tồn kho.
+
+2. Dự phòng tổn thất tài sản sinh học là dự phòng khi có sự suy giảm giá trị
+thuần có thê thực hiện được thấp hơn giá gốc ghi số của tài sản sinh học.
+
+3. Dự phòng tốn thất các khoản đầu tư là dự phòng phần giá trị bị tôn thất
+đã hoặc có thê xảy ra do giảm giá các loại chứng khoán kinh doanh và các khoản
+đầu tư khác của doanh nghiệp (không bao gồm đầu tư ra nước ngoài dưới các hình
+thức: Đầu tư theo hình thức hợp đồng ở nước ngoài; Mua, bán chứng khoán, giấy
+tờ có giá khác hoặc đầu tư thông qua các quỹ đầu tư chứng khoán, các định chế tài
+chính trung gian khác ở nước ngoài).
+
+4. Dự phòng nợ phải thu khó đòi là dự phòng phần giá trị tổn thất của các
+khoản nợ phải thu đã quá hạn thanh toán và khoản nợ phải thu chưa đền hạn thanh
+toán có khả năng không thu hồi được.
+
+5. Dự phòng bảo hành sản phẩm, hàng hóa, dịch vụ, công trình xây dựng là
+dự phòng chỉ phí cho những sản phâm, hàng hóa, dịch vụ, công trình xây dựng đã
+bán, đã cung cấp hoặc đã bàn giao cho khách hàng mua nhưng doanh nghiệp tiếp
+tục có nghĩa vụ phải sửa chữa, hoàn thiện theo hợp đông hoặc theo cam kêt với
+khách hàng.
+
+6. Văn bản điện tử là văn bản dưới dạng thông điệp dữ liệu được tạo lập
+hoặc được số hóa từ văn bản giấy; được thê hiện dưới các hình thức như tài liệu
+điện tử, chứng thư điện tử, chứng từ điện tử, hợp đông điện tử, thư điện tử và các
+hình thức trao đổi dữ liệu điện tử khác theo quy định của pháp luật về giao dịch
+điện tử.
+
+Điều 4. Áp dụng quy định pháp luật
+
+l; Việc thực hiện trích lập các khoản dự phòng tại doanh nghiệp hoạt động
+trong một số lĩnh vực chuyên ngành hoặc quy định của cấp có thẩm quyền được
+thực hiện theo cơ ché, chính sách đặc thù thì áp dụng theo văn bản quy phạm pháp
+luật chuyên ngành hoặc cơ chế, chính sách đặc thù. Trường hợp pháp luật chuyên
+ngành hoặc quy định của cấp có thâm quyền về cơ ché, chính sách đặc thù không
+quy định về việc trích lập và xử lý các khoản dự phòng thì thực hiện theo hướng
+dẫn tại Thông tư này.
+
+2. Các doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ và công ty
+trách nhiệm hữu hạn một thành viên do doanh nghiệp nhà nước đâu tư 100% vôn
+điều lệ đang thực hiện chuyên thành công ty cô phần thì việc xử lý các khoản dự
+phòng theo quy định của pháp luật về cơ cấu lại vốn nhà nước tại doanh nghiệp.
+
+3
+
+Điều 5. Nguyên tắc chung trong trích lập các khoản dự phòng
+
+1. Các khoản trích lập và xử lý dự phòng quy định tại Thông tư này được
+tính vào chi phí được trừ khi xác định thu nhập chịu thuế thu nhập doanh nghiệp
+trong kỳ tính thuế năm để bù đắp tổn thất đã hoặc có thể xảy ra; bảo đảm cho
+doanh nghiệp phản ánh giá trị hàng tồn kho, tài sản sinh học và các khoản đầu tư
+chứng khoán kinh doanh không cao hơn giá trên thị trường; các khoản nợ phải thu
+và các khoản đầu tư khác không cao hơn giá trị có thể thu hồi được tại thời điểm
+lập báo cáo tài chính năm.
+
+2. Thời điểm trích lập và xử lý các khoản dự phòng là thời điểm lập báo cáo
+tài chính năm. Trường hợp doanh nghiệp lập báo cáo tài chính quý thì doanh
+nghiệp được tạm trích lập dự phòng theo quý và được đánh giá lại khi lập báo cáo
+tài chính năm.
+
+3. Doanh nghiệp căn cứ đặc điểm, hoạt động sản xuất, kinh doanh đẻ quyết
+định việc xây dựng và ban hành các quy chế quản lý hàng tồn kho, quản lý danh
+mục đầu tư, quản lý công nợ và nghĩa vụ bảo hành theo hợp đồng phù hợp với quy
+định làm căn cứ trích lập, xử lý, hoàn nhập dự phòng; quy chế khi ban hành phải
+bảo đảm tuân thủ Điều lệ doanh nghiệp, pháp luật về doanh nghiệp, pháp luật có
+liên quan đến doanh nghiệp và phải công khai, minh bạch, có quy trình lựa chọn,
+kiểm soát và cơ chế giám sát kiểm tra chặt chẽ, phải đầy đủ các thông tin về nguồn
+gốc, giá trị, thời hạn; đồng thời, quy định rõ phương thức xử lý các khoản dự
+phòng và trách nhiệm của từng bộ phận, từng cá nhân đối với việc quản lý, giám
+sát, kiểm tra vật tư, hàng hóa, các khoản đầu tư, công nợ, bảo hành.
+
+4. Việc trích lập các khoản dự phòng không được trùng với các khoản tổn
+thất đã có nguồn chỉ trả theo cơ ché quản trị rủi ro từ các nguồn bù đắp hợp pháp
+của doanh nghiệp, bao gồm: các quỹ đặc thù được trích lập; các khoản đền bù từ
+cơ quan bảo hiểm, đối tác vi phạm hợp đồng, nước chủ nhà (đối với đầu tư vào tô
+chức kinh tế nước ngoài) và các nguồn khác (nếu có).
+
+5. Doanh nghiệp chịu trách nhiệm trước pháp luật về tính trung thực và hợp
+lý của hồ sơ, tài liệu và các căn cứ xác định mức trích lập, xử lý và hoàn nhập theo
+quy định tại Thông tư này.
+
+Điều 6. Dự phòng giảm giá hàng tồn kho
+
+1. Đối tượng trích lập dự phòng, bao gồm: hàng mua đang đi đường;
+nguyên liệu, vật liệu; công cụ, dụng cụ; bán thành phẩm; thành phẩm; hàng hóa;
+hàng gửi đi bán; nguyên liệu, vật tư tại kho bảo thuế của doanh nghiệp (sau đây
+gọi tắt là hàng tồn kho) mà giá trị thuần có thể thực hiện được thấp hơn so với giá
+gốc hàng tồn kho ghi trên số kế toán và đáp ứng đồng thời các điều kiện sau:
+
+a) Có đầy đủ hóa đơn, chứng từ theo quy định của pháp luật để chứng minh
+đối với giá gốc hàng tồn kho;
+
+4
+
+b) Có tài liệu, chứng từ chứng minh đối với giá trị thuần có thể thực hiện
+được của hàng tồn kho;
+
+c) Là hàng tồn kho thuộc quyền sở hữu của doanh nghiệp tại thời điểm lập
+báo cáo tài chính năm.
+
+2. Không thực hiện trích lập dự phòng hàng tồn kho đối với các trường hợp:
+
+a) Hàng tồn kho đã được bù đắp tổn thất hoặc doanh nghiệp đã ký hợp đồng
+không hủy ngang đẻ tiêu thụ hàng tồn kho với mức giá trị thuần có thể thực hiện
+được không thấp hơn giá gốc của hàng tồn kho đó.
+
+b) Nguyên liệu, vật liệu dùng cho xây dựng tài sản có định hoặc bất động sản
+bị giảm giá mà tài sản hình thành từ nguyên liệu, vật liệu này không bị giảm giá.
+
+3. Mức trích lập dự phòng tính theo công thức sau:
+
+L.ŠN Tổng tản ; Giá trị thuần có thể
+Mức trích lập dự kho thực tế tại thời Giá gốc hàng in thực làm được của
+phòng giảm giá = điểối lRẾ báo cáo x( khotheosôkê - hàngtôn kho tạithời )
+hàng tồn kho » _ : toán điểm lập báo cáo tài
+Xu S2-NG chính năm
+Trong đó:
+
+a) Giá gốc hàng tồn kho được xác định theo quy định của pháp luật về kế toán.
+
+b) Giá trị thuần có thể thực hiện được là giá bán ước tính của hàng tồn kho
+trong kỳ sản xuất, kinh doanh bình thường trừ (-) chỉ phí ước tính để hoàn thành
+sản phẩm và chỉ phí ước tính cần thiết cho việc tiêu thụ hàng tồn kho đó. Giá bán
+ước tính của hàng tồn kho được xác định trên cơ SỞ thông tin, dữ liệu về giá giao
+dịch gàn nhất hoặc giá trị thị trường, giá niêm yết hoặc kết quả thâm định giá hoặc
+các nguôn thông tin phù hợp với đặc điểm, hiện trạng, chất lượng, điều kiện và
+phương thức giao dịch của hàng tồn kho; doanh nghiệp chịu trách nhiệm về tính
+khách quan, thận trọng và nhất quán của phương pháp xác định.
+
+b1) Trường hợp hàng tồn kho là vật tư, thiết bị chuyên dùng hoặc sản phẩm
+được sử dụng phục vụ nghiên cứu, thiết kế, chế tạo thử, thử nghiệm hoặc sản xuất,
+sửa chữa, cải tiến, cải hoán, hiện đại hóa, tăng hạn sử dụng trong lĩnh vực quốc
+phòng, an ninh không có trên thị trường giao dịch hoặc không có hàng hóa tương
+tự hoặc không thể thu thập được thông tin trên thị trường (do yêu cầu bảo mật,
+tính chất đặc thù kỹ thuật hoặc hạn chế về giao dịch) tại thời điểm trích lập dự
+phòng, doanh nghiệp được xác định giá trị thuần có thể thực hiện được theo kết
+quả đánh giá nội bộ tại quy chế của doanh nghiệp và doanh nghiệp phải chịu trách
+nhiệm về tính hợp lý của kết quả đánh giá.
+
+b2) Trường hợp hàng tồn kho phục vụ nghiên cứu, thiết kế, chế tạo thử
+nghiệm, phát triển sản phẩm quốc gia, công nghệ cao không có trên thị trường
+giao dịch hoặc không có hàng hóa tương tự hoặc không thể thu thập được thông
+
+5
+
+tin trên thị trường, doanh nghiệp được xác định giá trị thuần có thê thực hiện được
+tại biên bản hoặc kết quả nghiệm thu của Hội đồng khoa học và công nghệ hoặc
+Hội đồng tư vấn chuyên môn theo quy chế của doanh nghiệp và doanh nghiệp
+phải chịu trách nhiệm về tính hợp lý của kết quả đánh giá.
+
+4. Tại thời điểm lập báo cáo tài chính năm, trên cơ sở hồ sơ, tài liệu và bằng
+chứng chứng minh giá trị thuần có thẻ thực hiện được thấp hơn giá gốc hàng tồn
+kho, doanh nghiệp căn cứ quy định tại khoản 1 và khoản 2 Điều này để thực hiện
+trích lập dự phòng giảm giá hàng tồn kho như sau:
+
+a) Trường hợp khoản dự phòng giảm giá hàng tồn kho phải trích lập lớn
+hơn khoản dự phòng giảm giá hàng tồn kho đã trích lập ở báo cáo năm trước thì số
+chênh lệch được ghi tăng chỉ phí được trừ khi xác định thu nhập chịu thuế thu
+nhập doanh nghiệp trong kỳ.
+
+b) Trường hợp khoản dự phòng giảm giá hàng tồn kho phải trích lập nhỏ
+hơn khoản dự phòng giảm giá hàng tồn kho đã trích lập ở báo cáo năm trước thì số
+chênh lệch được ghi giảm chi phí được trừ khi xác định thu nhập chịu thuế thu
+nhập doanh nghiệp trong kỳ.
+
+c) Mức trích lập dự phòng giảm giá hàng tồn kho được tính cho từng mặt
+hàng tồn kho bị giảm giá và tổng hợp toàn bộ vào bảng kê chỉ tiết là căn cứ để
+xác định chi phí được trừ khi xác định thu nhập chịu thuế thu nhập doanh nghiệp
+trong kỳ.
+
+5. Xử lý đối với hàng tồn kho đã trích lập dự phòng do thiên tai, dịch bệnh,
+hỏa hoạn, hư hỏng, lạc hậu, lỗi thời do thay đổi quá trình sinh hóa tự nhiên, hết
+hạn sử dụng và không còn giá trị sử dụng hoặc không đủ điều kiện lưu thông trên
+thị trường theo quy định của pháp luật có liên quan được thực hiện như sau:
+
+a) Thẩm quyền xử lý:
+
+Doanh nghiệp thành lập Hội đồng xử lý hàng tồn kho hoặc thuê tổ chức tư
+vấn có chức năng thẩm định giá đề xác định giá trị hàng tồn kho hủy bỏ, thanh lý
+hoặc phân cấp, ủy quyền cho người đứng đầu đơn vị hạch toán trực thuộc quyết
+định xử lý hàng tồn kho. Việc phân cấp, ủy quyền phải được quy định cụ thể trong
+quy chế quản lý hàng tồn kho hoặc quy chế phân cấp, ủy quyền do doanh nghiệp
+ban hành; việc phân cấp, ủy quyền phải xác định rõ phạm vi, đối tượng, thời hạn,
+giá trị, trách nhiệm của người được phân cấp, ủy quyền, chế độ báo cáo và cơ chế
+kiểm tra, giám sát sau xử lý. Biên bản kiểm kê xác định giá trị hàng tồn kho xử lý
+do doanh nghiệp lập và phải xác định rõ giá trị hàng tồn kho bị hư hỏng, nguyên
+nhân hư hỏng, chủng loại, sô lượng, giá trị hàng tồn kho có thê thu hồi được (nếu
+có). Thành phần Hội đồng xử lý hàng tồn kho do doanh nghiệp quyết định.
+
+Hội đồng quản trị, Hội đồng thành viên, Chủ tịch công ty, Tổng giám đốc,
+Giám đốc, chủ doanh nghiệp tư nhân và chủ sở hữu của các tô chức kinh tế khác
+căn cứ vào Biên bản của Hội đồng xử lý hàng tồn kho hoặc đề xuất của tô chức tư
+
+6
+
+vấn có chức năng thâm định giá, các bằng chứng liên quan đến hàng tồn kho để
+quyết định xử lý hủy bỏ, thanh lý; quyết định xử lý trách nhiệm của những người
+có liên quan đến hàng tồn kho đó và chịu trách nhiệm về quyết định của mình theo
+quy định của pháp luật.
+
+b) Khoản tổn thất thực tế của từng loại hàng tồn kho không thu hồi được là
+chênh lệch giữa giá trị ghỉ trên sô kế toán trừ đi giá trị thu hồi từ người gây ra thiệt
+hại đền bù, từ cơ quan bảo hiểm bồi thường và từ bán thanh lý hàng tồn kho.
+
+Giá trị tôn thất thực tế của hàng tồn kho không thu hồi được đã có quyết
+định xử lý, sau khi bù đắp bằng nguồn dự phòng giảm giá hàng tồn kho, phần
+chênh lệch được tính vào chỉ phí được trừ khi xác định thu nhập chịu thuế thu
+nhập doanh nghiệp.
+
+Điều 7. Dự phòng tôn thất tài sản sinh học
+
+1. Đối tượng lập dự phòng bao gồm: sản phẩm được tạo ra từ cây lâu năm
+theo định kỳ khi chưa thu hoạch; sản phâm một lần của cây trồng; cây trồng theo
+mùa vụ hằng năm; súc vật nuôi lấy thịt cho sản phẩm một lần và súc vật nuôi cho
+sản phâm định kỳ theo quy định của pháp luật về kế toán. Không thực hiện trích lập
+dự phòng đối với súc vật nuôi cho sản phẩm định kỳ khi đến giai đoạn trưởng thành.
+
+Doanh nghiệp thực hiện trích lập dự phòng tổn thất tài sản sinh học khi có
+bằng chứng cho thấy giá trị thuần có thể thực hiện được thấp hơn so với giá gốc
+của tài sản sinh học ghi trên số kế toán.
+
+2. Mức trích lập:
+
+Số lượng tài sản
+
+Mức trích lập dự ` ch Giá gốc tài sản Giá trị thuần có thể
+phòng tổn thất tài = cớ tt ” Hi. ( sinhhọctheosổ - thực hiện được của tài )
+sản sinh h _.. kế toán sản sinh b
+Tự cáo tài chính năm k =
+Trong đó:
+
+a) Giá gốc tài sản sinh học được xác định theo quy định của pháp luật về
+kế toán.
+
+b) Giá trị thuần có thê thực hiện được của tài sản sinh học do doanh nghiệp
+xác định là giá bán ước tính trong kỳ sản xuất, kinh doanh bình thường tại thời
+điểm lập báo cáo tài chính năm trừ (-) chỉ phí ước tính để có thể khai thác và chỉ
+phí ước tính cần thiết cho việc tiêu thụ tài sản sinh học đó.
+
+Giá bán ước tính của tài sản sinh học được xác định trên cơ sở thông tin, dữ
+liệu về giá giao dịch gần nhất hoặc giá trị thị trường, giá niêm yết hoặc kết quả thẩm
+định giá hoặc các nguồn thông tin phù hợp với đặc điểm, hiện trạng, chất lượng,
+điều kiện và phương thức giao dịch của tài sản sinh học; doanh nghiệp chịu trách
+nhiệm về tính khách quan, thận trọng và nhất quán của phương pháp xác định.
+
+
+:
+
+3. Việc trích lập, hoàn nhập và xử lý đối với tài sản sinh học đã trích lập dự
+phòng được thực hiện theo quy định vê trích lập, hoàn nhập và xử lý dự phòng
+giảm giá hàng tồn kho tại Điều 6 Thông tư này.
+
+Điều 8. Dự phòng tổn thất các khoản đầu tư
+
+1. Các khoản đầu tư chứng khoán kinh doanh:
+
+a) Đối tượng lập dự phòng là các loại chứng khoán do các tổ chức kinh tế
+trong nước phát hành theo quy định của pháp luật và do doanh nghiệp năm giữ vì
+mục đích kinh doanh (kê cả chứng khoán có thời gian đáo hạn trên 12 tháng
+nhưng được doanh nghiệp mua vào, bán ra đề kiêm lời) đang được niêm yêt hoặc
+đăng ký giao dịch trên thị trường chứng khoán trong nước được tự do mua bán
+trên thị trường và giá chứng khoán thực tê trên thị trường tại thời điêm lập báo cáo
+tài chính năm thấp hơn giá trị của khoản đầu tư chứng khoán đang được hạch toán
+trên số kế toán.
+
+b) Mức trích lập dự phòng tổn thất đầu tư chứng khoán kinh doanh được
+tính theo công thức sau:
+
+Giá trị khoản đầu tư Số lượng chứng
+Mức trích lập dự chứng khoán đang khoán doanh
+phòng tổn thất đầu _ hạch toán trên số kế _„ nghiệp đang sở £ Giá chứng khoán thực
+tưchứng khoán toán của doanh nghiệp hữu tại thời điểm tế trên thị trường )
+kinh doanh tại thời điểm lập báo lập báo cáo tài
+cáo tài chính năm chính năm
+
+b1) Đối với chứng khoán đã niêm yết (bao gồm cả cô phiếu, chứng chỉ quỹ,
+chứng khoán phái sinh, chứng quyền có bảo đảm đã niêm yết): giá chứng khoán
+thực tế trên thị trường được tính theo giá đóng cửa tại ngày giao dịch gần nhất tính
+đến thời điểm lập báo cáo tài chính năm.
+
+Trường hợp chứng khoán đã niêm yết trên thị trường nhưng không có giao
+dịch trong vòng 30 ngày trước ngày trích lập dự phòng thì doanh nghiệp xác định
+mức trích dự phòng cho từng khoản đầu tư chứng khoán theo quy định tại điểm b
+khoản 2 Điều này.
+
+Trường hợp tại ngày trích lập dự phòng, chứng khoán bị hủy niêm yết hoặc
+bị đình chỉ giao dịch hoặc bị ngừng giao dịch thì doanh nghiệp xác định mức trích
+dự phòng cho từng khoản đâu tư chứng khoán theo quy định tại điểm b khoản 2
+Điều này.
+
+b2) Đối với cổ phiếu đã đăng ký giao dịch trên thị trường UPCoM, giá
+chứng khoán thực tế trên thị trường được xác định là giá tham chiếu bình quân
+trong 30 ngày giao dịch liên kê do Sở Giao dịch chứng khoán công bố.
+
+Trường hợp tại ngày trích lập dự phòng, cổ phiếu bị hủy đăng ký giao dịch
+hoặc bị đình chỉ giao dịch hoặc bị ngừng giao dịch thì doanh nghiệp xác định mức
+
+§
+
+trích dự phòng cho từng khoản đầu tư cỗ phiếu theo quy định tại điểm b khoản 2
+Điều này.
+
+b3) Đối với trái phiếu đã niêm yết, đăng ký giao dịch, giá trái phiếu trên
+thị trường được xác định theo giá giao dịch gần nhất tại Sở Giao dịch chứng
+khoán trong vòng 30 ngày tính đến thời điểm lập báo cáo tài chính năm. Trường
+hợp không có giao dịch trong vòng 30 ngày tính đến thời điểm lập báo cáo tài
+chính năm thì doanh nghiệp không thực hiện trích lập dự phòng đối với khoản
+đầu tư này.
+
+c) Tại thời điểm lập báo cáo tài chính năm, nếu giá trị đầu tư thực tế của
+khoản đầu tư chứng khoán đang hạch toán trên số kế toán của doanh nghiệp bị suy
+giảm so với giá thị trường thì doanh nghiệp được trích lập dự phòng theo các quy
+định tại điểm a, điểm b khoản 1 Điều này và các quy định sau:
+
+c1) Trường hợp số dự phòng phải trích lập cao hơn số dư khoản dự phòng
+giảm giá đầu tư chứng khoán kinh doanh đã trích lập ở báo cáo năm trước thì số
+chênh lệch được ghi tăng chi phí được trừ khi xác định thu nhập chịu thuế thu
+nhập doanh nghiệp trong kỳ.
+
+c2) Nếu số dự phòng phải trích lập kỳ này thấp hơn số dư khoản dự phòng
+giảm giá đầu tư chứng khoán kinh doanh đã trích lập ở báo cáo năm trước thì số
+chênh lệch được ghi giảm chỉ phí được trừ khi xác định thu nhập chịu thuế thu
+nhập doanh nghiệp trong kỳ.
+
+c3) Doanh nghiệp phải trích lập dự phòng riêng cho từng khoản đầu tư
+chứng khoán kinh doanh có biến động giảm giá tại thời điểm lập báo cáo tài chính
+năm và được tông hợp vào bảng kê chỉ tiết dự phòng giảm giá các khoản đầu tư
+chứng khoán kinh doanh làm căn cứ xác định chỉ phí được trừ khi xác định thu
+nhập chịu thuế thu nhập doanh nghiệp trong kỳ.
+
+c4) Mức trích lập dự phòng của từng khoản đầu tư chứng khoán được xác
+định tại điểm b khoản 1 Điều này tối đa bằng giá trị đầu tư thực tế đang hạch toán
+trên số kế toán của doanh nghiệp.
+
+d) Đối với chứng khoán chưa niêm yết, chưa đăng ký giao dịch thì doanh
+nghiệp xác định mức trích dự phòng cho từng khoản đầu tư chứng khoán theo quy
+định tại điểm b khoản 2 Điều này.
+
+2. Các khoản đầu tư khác:
+
+a) Đối tượng: là các khoản đầu tư vào tô chức kinh tế trong nước và nước
+ngoài, không phải các khoản đầu tư chứng khoán kinh doanh theo quy định tại
+khoản 1 Điều này, doanh nghiệp đang sở hữu các khoản đầu tư tại thời điểm lập
+báo cáo tài chính năm có cơ sở xác định giá trị khoản đầu tư bị suy giảm so với giá
+trị đầu tư của doanh nghiệp.
+

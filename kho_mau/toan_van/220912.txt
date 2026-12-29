@@ -1,0 +1,378 @@
+tời ký: CỤC Hườế: ME) đà 'ÊN THÔNG CHÍNH PHỦ
+® Cơ quan phát hành: VĂN PHÒNG CHÍNH PHÙ @ Tạm N,
+
+THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+————— Độc lập - Tự do - Hạnh phúc
+
+Số: 2615/QĐ-TTg Hà Nội, ngày 28 tháng 12 năm 2026
+
+QUYẾT ĐỊNH
+Phê duyệt Đề án “Xây dựng Cơ sở dữ liệu quốc gia về an sinh xã hội”
+
+THỦ TƯỚNG CHÍNH PHỦ
+
+Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;
+Căn cứ Luật Giao dịch điện tử ngày 22 tháng 6 năm 2023;
+Căn cứ Luật Dữ liệu ngày 30 tháng 11 năm 2024,
+
+Căn cứ Nghị định số l 94/2025/NĐ-CP ngày 03 tháng 7 năm 2025 của Chính
+phủ quy định chỉ tiết một số điều của Luật Giao dịch điện tử về cơ sở dữ liệu quốc
+gia, kết nói và chia sẻ dữ liệu, dữ liệu mở phục vụ giao dịch điện tử của cơ quan
+nhà nước;
+
+Căn cứ Nghị định số 278/2025/NĐ-CP ngày 22 tháng 10 năm 2025 của
+Chính phi quy định về kết nói, chia sẻ dữ liệu bắt buộc giữa các cơ quan thuộc
+hệ thống chính trị;
+
+Căn cứ Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của Bộ Chính
+trị về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyến đổi số
+quốc gia;
+
+Căn cứ Nghị quyết số 214/NQ- CP ngày 23 tháng 7 năm 2025 của Chính phủ
+ban hành Kế hoạch hành động về thúc đây tạo lập dữ liệu phục vụ chuyển đổi số
+toàn điện;
+
+Căn cứ Quyết định số I 1⁄2026OQĐÐ-TTg ngày 28 tháng 3 năm 2026 của Thủ
+tướng Chính phủ ban hành Danh mục cơ sở đữ liệu quốc gia;
+
+Theo đề nghị của Bộ trưởng Bộ Nội vụ.
+
+QUYÉT ĐỊNH:
+
+Điều 1. Phê duyệt Đề án “Xây dựng Cơ sở dữ liệu quốc gia về an sinh xã
+hội” (sau đây gọi là Đề án) với những nội dung sau đây:
+
+I. QUAN ĐIÊM
+
+1. Bám sát chủ trương của Đảng, chính sách, pháp luật của Nhà nước về an
+sinh xã hội, phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyên đổi số;
+lấy người dân làm trung tâm, chất lượng phục vụ và hiệu quả thực hiện chính sách
+làm thước đo. Đề án xác định mục tiêu, nhiệm vụ, sản phẩm, tiến độ, phân công
+
+và nguồn lực để tổ chức triển khai Nghị định số 430/2026/NĐ-CP; bảo đảm thống
+nhất với phạm vi dữ liệu, quyền khai thác và trách nhiệm quy định tại Nghị định.
+
+2. Xây dựng, quản lý thống nhất Cơ sở dữ liệu quốc gia về an sinh xã hội
+trên phạm vi toàn quôc; phân định rõ trách nhiệm trong giải quyết chính sách, tạo
+lập, quản lý dữ liệu nguồn, quản lý cơ sở dữ liệu quốc gia và bảo đảm hạ tầng.
+Việc kết nối, tích hợp dữ liệu không làm thay đổi thâm quyền giải quyết chính
+sách và trách nhiệm đối với dữ liệu nguồn.
+
+3. Kế thừa, sử dụng hiệu quả dữ liệu, nền tảng, hệ thống thông tin và hạ tầng
+hiện có; tạo lập, cập nhật đữ liệu tại nguồn có thẩm quyên, chia sẻ và tái sử dụng
+theo quy định. Không đầu tư trùng lặp, không thu thập lại dữ liệu đã có thể khai
+thác hợp pháp; không tạo lập dữ liệu chủ trùng với cơ sở dữ liệu quốc gia khác,
+trừ mã định danh đối tượng theo quy định của pháp luật.
+
+4. Triển khai đồng bộ theo kiến trúc thống nhất, phù hợp với Khung kiến trúc
+tổng thể quốc gia sô, Khung kiến trúc dữ liệu quốc gia, Khung quản trị, quản lý
+dữ liệu quôc gia và Từ điển dữ liệu dùng chung; bảo đảm chất lượng dữ liệu, kết
+nối thông suốt, chia sẻ và khai thác hiệu quả.
+
+5. Bảo đảm an ninh mạng, an ninh dữ liệu, bảo vệ dữ liệu cá nhân và bí mật
+nhà nước trong quá trình xây dựng, vận hành; kiểm soát truy cập, sử dụng dữ liệu
+đúng thẩm quyền, mục đích. Bảo đảm khả năng tiếp cận của người cao tuôi, người
+khuyết tật và người gặp khó khăn trong sử dụng dịch vụ số.
+
+I. MỤC TIÊU, YÊU CÀU
+1. Mục tiêu tống quát
+
+Xây dựng, hoàn thiện và khai thác hiệu quả Cơ sở dữ liệu quốc gia về an sinh
+xã hội để quản lý thống nhất trên phạm vi toàn quốc thông tin về đối tượng, chính
+sách, chế độ được hưởng, căn cứ xác định việc hưởng và kết quả thực hiện chính
+sách; quản lý dữ liệu chủ theo phạm vi pháp luật quy định, kết hợp khai thác dữ
+liệu tham chiếu và dữ liệu khác từ các nguồn hợp pháp, không thay thế các cơ sở
+dữ liệu chuyên ngành hoặc làm thay đổi thâm quyên giải quyết chính sách. Từng
+bước hình thành, cập nhật hồ sơ an sinh xã hội số của cá nhân, hộ gia đình thuộc
+phạm vi thực hiện chính sách, liên kết dữ liệu theo vòng đời để phục vụ quản lý,
+cung cấp dịch vụ, giám sát, phân tích, quản lý hoạt động, dự báo và hoạch định
+chính sách. Qua đó, hỗ trợ phát hiện trường hợp bỏ sót đối tượng, hưởng hoặc chỉ
+trả không đúng quy định; thúc đây tái sử dụng dữ liệu, cắt giảm giây tờ, đơn giản
+hóa thủ tục hành chính, nâng cao chất lượng phục vụ, hiệu quả sử dụng nguồn lực
+và bảo vệ quyền, lợi ích hợp pháp của người dân.
+
+2. Mục tiêu cụ thể
+a) Đến hết năm 2026
+
+- Chuẩn bị điều kiện tổ chức thi hành Nghị định số 430/2026/NĐ-CP: hoàn
+thiện theo thâm quyền các quy định về cấu trúc dữ liệu, danh mục đữ liệu phục
+
+vụ triển khai theo phạm vi quy định tại Điều 7 và Phụ lục ban hành kèm theo Nghị
+định, tiêu chuẩn kỹ thuật và quy chê quản lý, vận hành, khai thác Cơ sở dữ liệu
+quốc gia về an sinh xã hội.
+
+- Hoàn thành xây dựng nền tảng, cơ sở dữ liệu lõi và các chức năng thiết yếu
+về quản trị, tích hợp, kết nôi, chia sẻ, tra cứu, khai thác dữ liệu; triên khai trên hạ
+tầng Trung tâm dữ liệu quốc gia, bảo đảm các điều kiện về an ninh mạng, an ninh
+dữ liệu và bảo vệ dữ liệu cá nhân trước khi vận hành chính thức.
+
+- Hoàn thành rà soát, đánh giá hiện trạng, xác định phạm vi, dữ liệu cần chia
+sẻ và phương án kêt nôi đôi với 100% các cơ sở dữ liệu chuyên ngành thuộc phạm
+vi giai đoạn đâu; ưu tiên kết nối, đông bộ dữ liệu từ các cơ sở dữ liệu chuyên
+ngành đáp ứng điều kiện theo quy định, tập trung vào các nhóm đối tượng đang
+hưởng trợ câp hăng tháng.
+
+- Bước đầu hình thành hồ sơ an sinh xã hội số gắn với số định danh cá nhân;
+thực hiện kiểm tra, đối soát 100% bản ghi cá nhân được tiêp nhận, xác định rõ dữ
+liệu khớp, chưa khớp và các trường hợp cần tiếp tục xác minh, xử lý theo quy định.
+
+b) Đến hết năm 2027
+
+- Hoàn thành kết nối, chia sẻ dữ liệu với 100% các cơ sở đữ liệu chuyên
+ngành thuộc phạm vi giai đoạn đầu theo điều kiện và phương thức phù hợp; duy
+trì cập nhật thường xuyên, bảo đảm thống nhất với dữ liệu tại nguôn.
+
+- Bảo đảm 100% đối tượng đang hưởng trợ cấp hằng tháng thuộc danh mục
+chính sách triển khai trong giai đoạn này có hồ sơ an sinh xã hội số; phấn đấu ít
+nhất 95% hồ sơ của đối tượng đang hưởng có đủ thông tin định danh và được xác
+thực thành công với Cơ sở dữ liệu quốc gia về dân cư; các trường hợp chưa đủ
+điều kiện xác thực được quản lý, tiếp tục xử lý, không làm gián đoạn quyền hưởng
+chính sách.
+
+- Thu thập, chuẩn hóa, kết nói dữ liệu của ít nhất 80% đối tượng hưởng chính
+sách an sinh xã hội một lần thuộc danh mục chính sách và phạm vi dữ liệu được
+xác định triển khai trong năm 2027.
+
+- Mở rộng kết nối, khai thác dữ liệu từ các cơ sở dữ liệu quốc gia, chuyên
+ngành có liên quan; triển khai tái sử dụng dữ liệu trong ít nhất 05 thủ tục hành
+chính ưu tiên thuộc lĩnh vực an sinh xã hội, góp phần cắt giảm giấy tờ, thời gian
+và chi phí thực hiện cho người dân.
+
+- Phát triển các chức năng thống kê, tổng hợp, phân tích dữ liệu phục vụ theo
+dõi, giám sát và đánh giá thực hiện chính sách; cung cấp dữ liệu phục vụ xây
+dựng, tính toán Bộ chỉ số quốc gia về chính sách xã hội, an sinh xã hội; từng bước
+tự động hóa các chỉ tiêu, báo cáo có đủ dữ liệu đáp ứng yêu cầu.
+
+c) Từ năm 2028 đến năm 2030 và những năm tiếp theo
+
+- Tiếp tục hoàn thiện, mở rộng phạm vi dữ liệu, kết nối, chia sẻ thông tin
+thiết yếu về dân cư, bảo hiểm, thuế, việc làm, y tế, giáo dục, nhà ở và thiên tai
+trong phạm vi quy định tại Điều 7, Điều §, Điều 9 và Phụ lục ban hành kèm theo
+Nghị định số 430/2026/NĐ-CP; từng bước hình thành, hoàn thiện hồ sơ an sinh
+xã hội theo vòng đời của người dân và thông tin đánh giá nhu cầu hỗ trợ của hộ
+gia đình.
+
+- Bảo đảm các tỉnh, thành phố được kết nói, khai thác dữ liệu phục vụ quản
+lý, thực hiện và giám sát chính sách an sinh xã hội; phấn đầu ít nhất 80% thủ tục
+hành chính thuộc danh mục ưu tiên có đữ liệu được kết nôi, chia sẻ và đủ điều
+kiện khai thác thực hiện tái sử dụng dữ liệu để thay thế thành phần hồ sơ, giấy tờ.
+
+- Phát triển các tiện ích an sinh xã hội trên ứng dụng VNeID và các nền tảng
+số dùng chung, tạo thuận lợi cho người dân tra cứu, theo dõi quyên lợi, kết quả
+thực hiện chính sách, phản ánh và đề nghị hiệu chỉnh thông tin.
+
+- Đẩy mạnh phân tích dữ liệu, ứng dụng trí tuệ nhân tạo để hỗ trợ nhận diện
+đối tượng cần trợ giúp, cảnh báo nguy cơ bỏ sót, trùng lặp, sai sót trong thực hiện
+chính sách; phục vụ phân tích, dự báo, hoạch định chính sách và nâng cao hiệu
+quả sử dụng nguồn lực an sinh xã hội; bảo đảm việc ứng dụng trí tuệ nhân tạo
+(AI) có kiểm soát, không thay thế thẩm quyền quyết định của cơ quan nhà nước.
+
+^ À
+3. Yêu cầu
+
+a) Xác định rõ cơ quan chủ trì, phối hợp, sản phẩm đầu ra, tiến độ, nguồn lực
+và tiêu chí đánh giá kết quả thực hiện từng nhiệm vụ; phân định trách nhiệm của
+Bộ Nội vụ, các bộ, ngành, địa phương trong quản lý, cập nhật, kết nối, chia sẻ và
+bảo đảm chất lượng dữ liệu theo chức năng, nhiệm vụ được giao. Việc xác định
+danh mục triển khai, cơ sở tính và kiểm đếm các chỉ tiêu phải bảo đảm đúng phạm
+vi, đối tượng và điều kiện quy định tại Mục II của Đề án; tiến độ thực hiện gắn
+với kết quả đã có, phần việc còn lại, nguồn lực và các điều kiện pháp lý, kỹ thuật
+cần đáp ứng.
+
+b) Bảo đảm dữ liệu được tạo lập một lần, cập nhật kịp thời tại nguồn, kết nối,
+chia sẻ, đồng bộ theo quy định; phân định rõ dữ liệu chủ, dữ liệu tham chiếu và
+dữ liệu khác theo Nghị định số 430/2026/NĐ-CP, bảo đảm tính chính xác, thống
+nhất và giá trị pháp lý của dữ liệu trong quá trình khai thác, sử dụng.
+
+c) Thực hiện định danh, đối soát, xác thực dữ liệu với Cơ sở dữ liệu quốc gia
+về dân cư và các cơ sở dữ liệu có liên quan; bảo đảm quản lý thống nhất hồ sơ an
+sinh xã hội số, xử lý kịp thời dữ liệu thiếu, sai lệch, không làm ảnh hưởng đến
+quyền hưởng chính sách hợp pháp của người dân.
+
+d) Phân định trách nhiệm xử lý sai lệch dữ liệu tại nguồn và trong quá trình
+tích hợp, khai thác, chia sẻ; bảo đảm khả năng truy xuất nguồn gốc, lịch sử cập
+nhật, lưu trữ, sao lưu và xử lý dữ liệu theo quy định của pháp luật.
+
+đ) Bảo đảm an ninh mạng, an ninh dữ liệu, bảo vệ dữ liệu cá nhân; thực hiện
+xác thực, phân quyền truy cập, khai thác, sử dụng dữ liệu đúng mục đích, phạm
+vi, thâm quyền và quy định của pháp luật.
+
+e) Kế thừa, khai thác hiệu quả hạ tằng, nền tảng số, cơ sở dữ liệu hiện có;
+bảo đảm kiến trúc thống nhất, kết nôi, chia sẻ dữ liệu qua các nên tảng dùng chung:
+không đầu tư, xây dựng trùng lặp hệ thông, cơ sở dữ liệu và các chức năng đã có;
+bảo đảm tiệt kiệm, hiệu quả, tránh lãng phí nguồn lực.
+
+II. NHIỆM VỤ, GIẢI PHÁP
+
+1. Hoàn thiện thể chế: Chuẩn bị, tổ chức thi hành Nghị định số 430/2026/NĐ-
+CP; rà soát, ban hành theo thâm quyền các quy định về cấu trúc, tiêu chuẩn, quy
+chuẩn kỹ thuật, quản trị, kết nối, chia sẻ và khai thác dữ liệu; bảo đảm thông nhất,
+đông bộ với pháp luật và các khung kiến trúc, quản trị dữ liệu quốc gia.
+
+2. Xây dựng cơ sở dữ liệu và hệ thống thông tin: Xây dựng, hoàn thiện Cơ
+sở dữ liệu quốc gia về an sinh xã hội; chuẩn hóa, làm sạch, cập nhật dữ liệu tại
+nguồn; kêt nôi, chia sẻ với các cơ sở dữ liệu, nền tảng số dùng chung: phát triển
+hô sơ an sinh xã hội số, dịch vụ dữ liệu và các tiện ích phục vụ người dân, quản
+lý, thực hiện và hoạch định chính sách.
+
+3. Phát triển nguồn nhân lực: Đào tạo, bồi dưỡng, nâng cao năng lực quản
+trị, cập nhật, kêt nỗi, chia sẻ và khai thác dữ liệu; tô chức hướng dẫn, hỗ trợ nghiệp
+vụ và kỹ thuật thông nhất trên phạm vi toàn quôc.
+
+4. Bảo đảm hạ tầng, an ninh mạng, an ninh dữ liệu: Tận dụng hiệu quả hạ
+tâng sô dùng chung; bảo đảm an ninh mạng, an ninh dữ liệu, bảo vệ dữ liệu cá
+nhân và các điêu kiện an toàn trước khi vận hành, trong suôt quá trình khai thác,
+sử dụng.
+
+5. Kiểm tra, đánh giá, giám sát: Theo dõi, kiểm tra tiến độ, chất lượng dữ
+liệu, hiệu quả kết nôi, chia sẻ và khai thác; kịp thời tháo gỡ vướng mắc, khắc phục
+hạn chê, bảo đảm sử dụng hiệu quả nguồn lực, tránh đầu tư và báo cáo trùng lặp.
+
+6. Hợp tác quốc tế: Nghiên cứu, trao đổi kinh nghiệm, tiếp thu có chọn lọc
+các mô hình quản trị, công nghệ và giải pháp khai thác dữ liệu tiên tiên, phù hợp
+với điều kiện thực tiễn và pháp luật Việt Nam.
+
+(Các nhiệm vụ, giải pháp trọng tâm, cơ quan chủ trì, phối hợp, sản phẩm
+đâu ra và thời hạn thực hiện tại Phụ lục kèm theo Quyết định này).
+
+IV. TÔ CHỨC THỰC HIỆN
+
+1. Phân công trách nhiệm
+
+a) Bộ Nội vụ
+
+- Chủ trì tổ chức triển khai Đề án; xây dựng kế hoạch thực hiện, hướng dẫn,
+đôn đốc, kiểm tra, đánh giá và tổng hợp kết quả thực hiện của các bộ, ngành, địa
+
+phương; kịp thời báo cáo Thủ tướng Chính phủ những khó khăn, vướng mắc vượt
+thẩm quyền.
+
+- Là cơ quan chủ quản Cơ sở dữ liệu quốc gia về an sinh xã hội; chủ trì xây
+dựng, quản lý, vận hành Hệ thống thông tỉn về an sinh xã hội và Cơ sở dữ liệu
+quốc gia về an sinh xã hội; xây dựng, ban hành theo thẩm quyền hoặc trình cấp
+có thâm quyền ban hành các quy định về cấu trúc dữ liệu, tiêu chuẩn, quy chuẩn
+kỹ thuật, kết nối, chia sẻ, quản lý và khai thác dữ liệu, bảo đảm thống nhất với các
+quy định của pháp luật.
+
+- Chủ trì, phối hợp với Bộ Công an, các bộ, cơ quan, địa phương tổ chức
+chuẩn hóa, tích hợp, kết nối, chia sẻ dữ liệu; hình thành hồ sơ an sinh xã hội số;
+phát triển các dịch vụ dữ liệu, tiện ích phục vụ người dân và công cụ hỗ trợ quản
+lý, thực hiện, giám sát, hoạch định chính sách. Cơ quan quản lý dữ liệu nguồn chủ
+trì chuẩn hóa, làm sạch, cập nhật và hiệu chỉnh dữ liệu tại nguồn theo thẩm quyền;
+Bộ Nội vụ tổ chức tiếp nhận, kiểm tra, đối soát, tích hợp và xử lý sai lệch thuộc
+phạm vi quản lý, phối hợp với cơ quan quản lý dữ liệu nguồn theo quy định.
+
+- Chủ trì xây dựng, quản lý, cập nhật cơ sở dữ liệu người "hưởng chính sách
+ưu đãi người có công với cách mạng và cơ sở dữ liệu giải quyết hưởng bảo hiểm
+thất nghiệp theo thẩm quyền.
+
+- Thực hiện đầy đủ trách nhiệm của cơ quan chủ quản về bảo đảm an ninh
+mạng, an ninh dữ liệu và bảo vệ dữ liệu cá nhân đối với Hệ thống thông tin về an
+sinh xã hội, Cơ sở dữ liệu quốc gia về an sinh xã hội và hoạt động xử lý dữ liệu
+thuộc phạm vi quản lý; phối hợp với Bộ Công an, Ban Cơ yếu Chính phủ và các
+cơ quan có thâm quyền triển khai phương án bảo vệ, kiểm tra, đánh giá và bảo
+đảm các điều kiện theo quy định trước khi đưa hệ thống vào vận hành.
+
+- Tổ chức đào tạo, bồi dưỡng, hướng dẫn nghiệp vụ, hỗ trợ kỹ thuật; tổng
+hợp nhu cầu kinh phí, nguồn lực thực hiện Đề án theo quy định.
+
+b) Bộ Công an
+
+- Chịu trách nhiệm cung cấp, quản lý, vận hành hạ tầng kỹ thuật tại Trung
+tâm dữ liệu quốc gia phục vụ Hệ thống thông tin về an sinh xã hội, Cơ sở dữ liệu
+quốc gia về an sinh xã hội theo phương án được cấp có thẩm quyền phê duyệt;
+hướng dẫn, hỗ trợ Bộ Nội vụ kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc gia
+về dân cư, Cơ sở dữ liệu tổng hợp quốc gia và các nền tảng định danh, xác thực,
+chia sẻ, điều phối dữ liệu.
+
+- Chủ trì, phối hợp với Bộ Nội vụ phát triển, tích hợp các tiện ích an sinh xã
+hội trên ứng dụng VNeID; hỗ trợ định danh, xác thực, đối soát dữ liệu phục vụ
+thực hiện chính sách an sinh xã hội.
+
+- Chủ trì bảo đảm an ninh mạng, an ninh dữ liệu đối với hạ tầng thuộc phạm
+vi quản lý; hướng dẫn, kiểm tra, đánh giá việc kết nối, chia sẻ, bảo vệ dữ liệu theo
+thâm quyền; phối hợp xử lý sự cố, bảo đảm an toàn hệ thống.
+
+- Chủ trì xây dựng, quản lý, cập nhật cơ sở dữ liệu người cai nghiện ma túy
+và sau cai nghiện ma túy; thực hiện kết nối, chia sẻ dữ liệu với Cơ sở dữ liệu quốc
+gia về an sinh xã hội theo quy định.
+
+c) Bộ Y tế chủ trì xây dựng, quản lý, cập nhật, chuẩn hóa và chia sẻ dữ liệu
+thuộc phạm vi quản lý về y tế, trợ giúp xã hội, trẻ em, cơ SỞ trợ giúp xã hội, người
+khuyết tật, người cao tuổi; phối hợp với Bộ Nội vụ kết nối, đồng bộ dữ liệu, bảo
+đảm chất lượng dữ liệu tại nguồn và bảo vệ dữ liệu cá nhân theo quy định.
+
+d) Bộ Nông nghiệp và Môi trường chủ trì xây dựng, quản lý, cập nhật, chuẩn
+hóa và chia sẻ dữ liệu hộ nghèo, hộ cận nghèo; phối hợp kết nối, khai thác thông
+tin liên quan về nước sạch, thiên tai và các điều kiện ảnh hưởng đến an sinh xã
+
+hội thuộc phạm vi quản lý, bảo đảm đúng mục đích, thẩm quyền và quy định của
+pháp luật.
+
+đ) Bộ Khoa học và Công nghệ chủ trì hướng dẫn, phối hợp bảo đảm việc xây
+dựng, kết nối, chia sẻ dữ liệu phù hợp với Khung kiến trúc tổng thể quốc gia số, các
+tiêu chuẩn, quy chuẩn kỹ thuật và nền tảng số dùng chung; hỗ trợ nghiên cứu, ứng
+dụng công nghệ mới, trí tuệ nhân tạo; phối hợp với Bộ Tài chính và các cơ quan liên
+quan trong việc tổng hợp, đề xuất nguồn lực thực hiện Đề án theo quy định.
+
+e) Bộ Tài chính
+
+- Chủ trì, phối hợp với các cơ quan liên quan tổng hợp, trình cấp có thẩm
+quyền bố trí kinh phí thực hiện Đề án theo quy định của pháp luật về ngân sách
+
+nhà nước và pháp luật có liên quan; hướng dẫn quản lý, sử dụng kinh phí, bảo
+đảm tiết kiệm, hiệu quả, tránh đầu tư trùng lặp.
+
+- Tổ chức kết nối, chia sẻ dữ liệu từ Cơ sở dữ liệu quốc gia về bảo hiểm và
+các cơ sở dữ liệu có liên quan thuộc phạm vi quản lý; phối hợp với Bộ Nội vụ
+phân định dữ liệu bảo hiểm thất nghiệp, bảo đảm thống nhất, không trùng lặp;
+cung cấp thông tin có liên quan về thuế, tài chính theo quy định của pháp luật.
+
+ø) Ban Cơ yếu Chính phủ chủ trì, phối hợp với Bộ Nội vụ, Bộ Công an triển
+khai các giải pháp mật mã cơ yếu, chữ ký số chuyên dùng công vụ và bảo mật
+
+thông tin trong kết nối, chia sẻ, đồng bộ dữ liệu theo chức năng, nhiệm vụ, thẩm
+quyền và quy định của pháp luật.
+
+h) Các bộ, cơ quan ngang bộ
+
+- Theo chức năng, nhiệm vụ được giao, tổ chức xây dựng, quản lý, chuẩn
+hóa, cập nhật và chia sẻ dữ liệu thuộc phạm vi quản lý; chịu trách nhiệm về tính
+đầy đủ, chính xác, kịp thời của dữ liệu tại nguồn; phối hợp với Bộ Nội vụ trong
+kết nói, tích hợp, khai thác và xử lý sai lệch đữ liệu.
+
+- Bộ Tư pháp phối hợp chia sẻ dữ liệu hộ tịch; Bộ Giáo dục và Đào tạo chia
+sẻ dữ liệu liên quan đến chính sách hỗ trợ người học; Bộ Xây dựng chia sẻ dữ liệu
+về chính sách nhà ở; Bộ Dân tộc và Tôn giáo chia sẻ dữ liệu về địa bàn, đối tượng
+thuộc chính sách dân tộc; các bộ, cơ quan khác chia sẻ dữ liệu có liên quan theo
+phạm vi quản lý và quy định của pháp luật.
+
+- Chủ động rà soát, hoàn thiện cơ chế, chính sách, quy trình nghiệp vụ thuộc
+thấm quyền; hướng dẫn địa phương thực hiện cập nhật, khai thác dữ liệu trên các hệ
+thống dùng chung, bảo đảm nguồn lực và tiến độ thực hiện nhiệm vụ được giao.
+
+Ù) Ủy ban nhân dân các tỉnh, thành phố
+
+- Tổ chức triển khai Đề án trên địa bàn; bố trí nguồn lực theo phân cấp; chỉ đạo
+các cơ quan, đơn vị thuộc phạm vỉ quản lý thu thập, xác minh, cập nhật, chuẩn hóa
+dữ liệu và biến động đối tượng hưởng chính sách, bảo đảm tính đầy đủ, chính xác,
+kịp thời theo thâm quyền.
+
+- Tổ chức kết nối, khai thác, tái sử dụng dữ liệu phục vụ quản lý, giải quyết
+chính sách an sinh xã hội; hỗ trợ người dân tiếp cận các dịch vụ, tiện ích số; không
+đầu tư, xây dựng hệ thống, cơ sở dữ liệu trùng lặp.
+
+- Theo dõi, kiểm tra, đánh giá kết quả thực hiện; tổng hợp, báo cáo Bộ Nội vụ
+theo chế độ báo cáo hiện hành, bảo đảm không phát sinh báo cáo trùng lặp.
+
+k) Đề nghị Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, các tổ chức
+chính trị - xã hội, Hội Chữ thập đỏ Việt Nam phối hợp tuyên truyền, vận động,
+hỗ trợ người dân, giám sát thực hiện Đề án; kết nối, chia sẻ thông tin về các
+hoạt động, chương trình hỗ trợ an sinh xã hội thuộc phạm vi quản lý theo quy
+định của pháp luật.
+
+2. Kinh phí thực hiện
+
+a), Kinh phí thực hiện Đề án được bảo đảm từ ngân sách nhà nước theo
+phân cấp và các nguồn kinh phí hợp pháp khác; việc xác định nguồn vốn đầu
+

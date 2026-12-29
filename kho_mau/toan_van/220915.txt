@@ -1,0 +1,377 @@
+Ngư ký: CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ
+x ^ h ¬ ngtinchinhphu(/chinhphu.vn
+át hành: lên quan VĂN Ũ
+® Cơ quan phát hành: VĂN PHÒNG CHÍNH PHÙ TA 02770110 3
+
+THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+
+Số: 2616/QĐ-TTg Hà Nội, ngày 28 tháng 12 năm 2026
+
+QUYẾT ĐỊNH
+Phê duyệt Đề án “Thiết lập và vận hành hiệu quả hệ thống thông t tin
+hai chiều giữa Nhà nước và người dân thông qua các nền tảng số,
+các công cụ lấy ý ý kiến Nhân dân”
+
+THỦ TƯỚNG CHÍNH PHỦ
+Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025,
+Căn cứ Luật Dữ liệu ngày 30 tháng 11 năm 2024;
+Căn cứ Luật Bảo vệ dữ liệu cá nhân ngày 26 tháng 6 năm 2025;
+Căn cứ Luật Trí tuệ nhân tạo ngày 10 tháng 12 năm 2025,
+Căn cứ Luật An ninh mạng ngày 10 tháng 12 năm 2025;
+Căn cứ Luật Chuyển đổi số ngày 11 tháng 12 năm 2025;
+Căn cứ Luật Tiếp cận thông tin ngày 23 tháng 4 năm 2026;
+
+Căn cứ Nghị định số 49/2024/NĐ-CP ngày 10 tháng 5 năm 2024 của
+Chính phủ quy định về hoạt động thông tin cơ sở, được sửa đổi, bồ sung bởi
+Nghị định số 431/2026/NĐ-CP ngày 30 tháng 11 năm 2026;
+
+Căn cứ Nghị định số 196/2026/NĐ-CP ngày 01 tháng 6 năm 2026 của
+Chính phủ quy định chức năng, nhiệm vụ, quyên hạn và cơ cấu tổ chức của Văn
+phòng Chính phú;
+
+Căn cứ Nghị định số 224/2026/NĐ-CP ngày 24 tháng 6 năm 2026 của
+Chính phú quy định chỉ tiết một số điều và biện pháp thi hành Luật Chuyến đổi số:
+
+Căn cứ Nghị định số 298/2026/NĐ-CP ngày 27 tháng 7 năm 2026 của
+Chính phủ quy định chức năng, nhiệm vụ, quyên hạn và cơ cấu tổ chức của Bộ
+Văn hóa, Thể thao và Du lịch;
+
+Căn cứ Nghị quyết số 57- -VN@/TW ngày 22 tháng 12 năm 2024 của Bộ
+Chính trị về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển
+đổi số quốc gia;
+
+Căn cứ Nghị quyết số 25- -N@/TW ngày 22 tháng 8 năm 2026 của Bộ Chính
+trị về Chiến lược công tác tư tưởng trong bối cảnh mới;
+
+Căn cứ Nghị quyết số 109/NQ-CP ngày 16 tháng 4 năm 2026 của Chính
+phủ về việc cập nhật, bồ sung Chương trình hành động của Chính phủ thực
+hiện Nghị quyết Đại hội đại biểu toàn quốc lân thứ XI của Đảng và Kết luận
+số 16-KL/TW của Trung ương về Ề Kế hoạch phát triển kinh tế - xã hội, tài chính
+quốc gia và vay, trả nợ công, đâu tư công trung hạn 2 Tiến 2026 - 2030 gắn
+với thực hiện mục tiêu phần đấu tăng trưởng “2 con số”
+
+Căn cứ Quyết định số 1 368/QĐ-TTg ngày 29 tháng 9 năm 2026 của Thủ
+tướng Chính phủ phê duyệt Chiến lược phát triển lĩnh vực thông tin cơ sở giai
+đoạn 2026 - 2030 và định hướng đến năm 2045;
+
+Căn cứ Quyết định số 1942/QĐ-TTg ngày 08 tháng 10 năm 2026 của
+Thủ tướng Chính phủ phê duyệt Đêán xây dựng Cơ sở dữ liệu lớn về 2 pháp luật;
+
+: Theo đê nghị của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch tại Tờ trình
+số 634/TTr-BVHTTTDL ngày 21 tháng 10 năm 2026.
+
+QUYÉT ĐỊNH:
+
+Điều 1. Phê duyệt Đề án “Thiết lập và vận hành hiệu quả hệ thống thông
+tin hai chiều giữa Nhà nước và người dân thông qua các nền tảng sô, các công
+cụ lấy ý kiến Nhân dân” (sau đây gọi là Đề án) với các nội dung sau đây:
+
+L. QUAN ĐIÊM CHỈ ĐẠO
+1. Lấy người dân làm trung tâm
+
+a) Lấy hiệu quả phục vụ làm thước đo chủ yếu: Không lấy số lượng ứng
+dụng, lượt truy cập hay khôi lượng dữ liệu làm tiêu chí đánh giá; tập trung nâng
+cao chât lượng phục vụ và sự thuận tiện cho Nhân dân.
+
+b) Bảo đảm tính bao trùm, bình đăng: Mọi người dân (ở trong nước, người
+Việt Nam ở nước ngoài, nhóm yếu. thế, người dân ở vùng sâu, vùng xa, biên
+giới, hải đảo, đồng bào dân tộc thiểu số) đều có cơ hội tiếp cận thông tin và
+phản hồi qua kênh phù hợp, kết hợp hài hòa giữa kênh số và kênh truyền thống.
+
+c) Tối ưu hóa trải nghiệm tương tác: Không phát triển thêm ú ứng dụng mới;
+tạo lập cơ chế “một phản ánh - một mã định danh - một hồ sơ điện tử xuyên
+suốt” trên cơ sở kế thừa, liên thông các hệ thống hiện có.
+
+2. Tăng cường công khai, minh bạch
+
+a) Trách nhiệm giải trình xuyên suốt: Vận hành theo chu trình khép kín,
+minh bạch ở tất cả các khâu (tiếp nhận - phân tích - chuyên xử lý - phản hồi kết
+quả - đánh giá mức độ hài lòng - hoàn thiện chính sách).
+
+b) Kiểm soát xử lý dữ liệu: Mọi hoạt động thu thập, phân tích, xử lý dữ
+liệu phải thực hiện đúng mục đích, đúng thẩm quyền, công khai, có kiểm soát;
+bảo đảm an ninh mạng và bảo vệ dữ liệu cá nhân ngay từ khâu thiết kế.
+
+c) Tuân thủ chuẩn mực quản trị: Bảo đảm tính thống nhất toàn quốc, tuân
+thủ Khung kiến trúc tổng thể quôc gia số, Khung kiến trúc dữ liệu quốc gia,
+Khung quản trị, quản lý dữ liệu quôc gia và Từ điển dữ liệu dùng chung; khắc
+phục tình trạng dữ liệu phân tán, trùng lặp, thiếu chuẩn hóa.
+
+3. Cung cấp thông tin đầy đủ, chính xác
+
+a) Cung cấp thông tin chủ động, thống nhất: Đưa thông tin thiết yếu, chính
+thống của cơ quan nhà nước đến người dân một cách kịp thời, chính xác thông qua
+đa kênh (công thông tin điện tử, ứng dụng di động, trang, tài khoản chính thức của
+cơ quan nhà nước trên mạng xã hội, tổng đài, truyền thanh cơ sở, tuyên truyền viên).
+
+b) Đổi mới truyền thông chính sách: Góp phần đổi mới phương thức quản
+trị quôc gia, quản trị xã hội trong kỷ nguyên sô; (ận dụng hạ tầng số quốc gia
+và dữ liệu dùng chung để nâng cao hiệu quả truyền thông.
+
+c) Bảo đảm kiểm soát chất lượng thông tin: Ứng dụng công nghệ dữ liệu
+và trí tuệ nhân tạo (AI) để hỗ trợ phân loại, tổng hợp thông tin; quán triệt nguyên
+tắc “Công nghệ và AI chỉ hỗ trợ, không thay thế trách nhiệm của con người”
+trong việc bảo đảm tính chính xác của thông tin công bố.
+
+4. Phản hồi, đánh giá chất lượng
+
+a) Rõ trách nhiệm xử lý và phản hồi: Quy định rõ nghĩa vụ tiếp nhận, phân
+loại, chuyển xử lý và phản hồi kết quả đúng thâm quyền, đúng thời hạn của
+từng cơ quan, đơn vị; khắc : phục tình trạng chuyền đơn thư, phản ánh, kiến nghị
+lòng vòng, không đúng thấm quyền, phản hồi không đúng thời hạn.
+
+b) Đánh giá thực chất mức độ hài lòng: Tích hợp công cụ đo lường mức
+độ hài lòng của người dân sau môi lượt phản hôi, lây đó làm một trong các căn
+cứ đánh giá chât lượng hoạt động của cơ quan nhà nước.
+
+c) Hoàn thiện chính sách từ thực tiễn: Khai thác dữ liệu tương tác để tổng
+hợp, phân tích, nhận diện các vấn đề người dân quan tâm, phản ánh; đánh giá
+hiệu quả truyền thông; sử dụng kết quả phản hồi của Nhân dân làm căn cứ điều
+chỉnh, hoàn thiện chính sách và dịch vụ công.
+
+5. Bảo đảm đúng chức năng, nhiệm vụ, thâm quyền và hiệu quả đầu tư
+
+a) Việc thiết lập và vận hành Hệ thống thông tin hai chiều giữa Nhà nước và
+người dân (sau đây gọi là Hệ thống thông tin hai chiều) không làm thay đổi chức
+năng, nhiệm vụ, quyên hạn, trách nhiệm quản lý nhà nước và quy trình nghiệp vụ
+của các bộ, ngành, địa phương đã được pháp luật quy định; không hình thành đầu
+môi quản lý, tiêp nhận, xử lý, báo cáo, tham mưu thông tin trùng lặp.
+
+b) Các bộ, ngành, địa phương tiếp tục quản lý, vận hành các hệ thống
+thông tin, nền tảng số thuộc phạm vi quản lý; phối hợp triển khai Đề án trên cơ
+sở chức năng, nhiệm vụ, thâm quyền được g giao.
+
+c) Việc đầu tư, phát triển các thành phần kỹ thuật dùng chung chỉ được
+thực hiện sau khi rà soát, đánh giá khả năng đáp ứng, kế thừa, sử dụng lại các
+hệ thống, nền tảng hiện có, bảo đảm tính cần thiết, hiệu quả, tiết kiệm và không
+trùng lặp.
+
+I. MỤC TIÊU
+1. Mục tiêu tổng quát
+
+a) Xây dựng cơ chế và hạ tầng liên thông phục vụ cung cấp thông tin chính
+thống, tiếp nhận, . phân loại, chuyển xử lý, theo dõi và phản hồi ý kiến của người
+dân trên cơ sở kế thừa các nền tảng hiện có.
+
+b) Chuẩn hóa đữ liệu tương tác, hỗ trợ tổng hợp các vấn đề người dân và
+xã hội quan tâm, phản ánh; sử dụng kết quả phản hôi để nâng cao chất lượng
+chính sách, dịch vụ công và hiệu quả truyền thông chính sách.
+
+c) Phát huy vai trò của báo chí vừa là kênh truyền thông chính sách, vừa
+là một trong những nguồn thông tin quan trọng phản ánh tâm tư, nguyện vọng
+của người dân để cơ quan nhà nước tiệp nhận, xử lý và phản hồi thông qua Hệ
+thống thông tin hai chiều.
+
+d) Bảo đảm người dân có thê tiếp cận thuận tiện, kịp thời thông tin thiết
+yếu của cơ quan nhà nước thông qua các kênh hiện có; gửi ý kiến, phản ánh,
+kiến nghị, góp ý chính sách bằng phương thức phù hợp; được cung cập thông
+tin về cơ quan có trách nhiệm tiếp nhận, giải quyết, mã theo dõi và trạng thái
+xử lý đối với các ý kiến, phản ánh, kiến nghị đủ điều kiện tiếp nhận theo quy
+định; nhận được phản hỏi rõ ràng, có căn cứ, đúng thấm quyền và đúng thời
+hạn theo quy định của pháp luật. Từng bước nâng cao tính minh bạch, khả năng
+tiếp cận, chất lượng phản hồi và mức độ hài lòng của người dân.
+
+2. Mục tiêu cụ thể
+
+a) Năm 2027: Hoàn thiện các điều kiện kỹ thuật, quy trình nghiệp vụ và
+cơ chế phối hợp; tổ chức lựa chọn và triển khai thí điểm Hệ thống thông tin hai
+chiều tại một số địa phương. Ưu tiên địa phương đã có Trung tâm điều hành
+thông minh (IOC), tổng đài 1022 hoặc nên tảng số tương tác với người dân hoạt
+động hiệu quả, có khả năng kết nối, chia sẻ dữ liệu; đồng thời bảo đảm tính đại
+diện về vùng, miền và điều kiện kinh tế - xã hội.
+
+b) Năm 2028: Tiếp tục hoàn thiện, đánh giá và mở rộng phạm vi thí điểm;
+phần đấu các địa phương thí điểm đạt tỷ lệ phản hồi đúng hạn từ 90% trở lên
+đối với các ý kiến, phản ánh, kiến nghị thuộc phạm vi thí điểm và có thời hạn
+phản hồi được xác định theo quy định. Tổng kết việc thí điểm, hoàn thiện mô
+hình, quy trình nghiệp vụ, tiêu chuẩn kết nối, chia sẻ dữ liệu làm cơ sở triển
+khai nhân rộng.
+
+c) Năm 2029: Từng bước mở rộng phạm vi kết nối Hệ thống thông tin hai
+chiều theo danh mục các hệ thống, nên tảng số được cơ quan có thẩm quyền
+phê duyệt hoặc thống nhất triển khai; ưu tiên các hệ thống đáp ứng điều kiện
+kết nối, chia sẻ dữ liệu và có nhu cầu tương tác cao với người dân; hướng tới
+chuẩn hóa dữ liệu trên phạm vi toàn quốc; triển khai đánh giá hiệu quả truyền
+thông chính sách và mức độ hài lòng của người dân.
+
+d) Năm 2030: Cơ bản hoàn thành kết nối, chia sẻ dữ liệu phản ánh, kiến
+nghị, lấy ý kiến và truyền thông chính sách theo chuẩn thống nhất trên phạm vi
+phù hợp với điều kiện và khả năng kết nói thực tế của từng bộ, ngành, địa phương;
+phấn đấu tỷ lệ phản ánh, kiến nghị hợp lệ thuộc phạm vi thống kê của Hệ thống
+thông tin hai chiều được Cơ quan có thấm quyền phản hồi đúng thời hạn đạt từ
+90% trở lên theo lộ trình triển khai. Chỉ tiêu được tính trên số phản ánh, kiến nghị
+hợp lệ đã đến hạn phản hồi trong kỳ, có đủ dữ liệu xác định thời hạn và kết quả
+phản hồi; không bao gồm các loại thông tin thuộc quy trình chuyên ngành riêng
+khi chưa được xác định trong phạm vi thống kê. Việc hình thành các chức năng
+AI nâng cao được xem xét trên cơ sở kết quả thử nghiệm, đánh giá.
+
+- Hình thành Bảng thông tin điều hành (Dashboard) tổng hợp, phân tích
+đữ liệu tương tác phục vụ theo dõi, chỉ đạo, điều hành; hỗ trợ nhận diện các vấn
+đề người dân quan tâm, phản ánh, đánh giá hiệu quả truyền thông chính sách
+và mức độ hài lòng của người dân. Phương pháp đo lường mức độ tin cậy, niềm
+tin xã hội và tác động quản trị được nghiên cứu, thử nghiệm, chuẩn hóa, hoàn
+thiện từng bước, bảo đảm khoa học, khách quan.
+
+- Dữ liệu cá nhân và dữ liệu tương tác của người dân được xử lý theo
+nguyên tặc bảo vệ dữ liệu ngay từ thiệt kê, có phân quyên, nhật ký truy cập, mã
+hóa, giám sát an ninh mạng và cơ chê ứng cứu sự cô.
+
+- Hệ thống trở thành hạ tầng dữ liệu phục vụ chỉ đạo, điều hành, có khả
+năng hỗ trợ tổng hợp, phân tích thông tin, dự báo, xây dựng và hoàn thiện chính
+sách, cá nhân hóa thông tin thiết yếu và hỗ trợ người dân tham gia quản trị quốc
+gia một cách an toàn, thuận tiện, bình đẳng.
+
+HI. ĐÓI TƯỢNG VÀ PHẠM VI
+
+1. Đối tượng của Đề án gồm: Người dân Việt Nam ở trong nước và người
+Việt Nam ở nước ngoài; người nước ngoài đang sinh sống, học tập, làm việc
+tại Việt Nam theo quy định của pháp luật; các cơ quan nhà nước; doanh nghiệp,
+tổ chức chính trị - xã hội, tổ chức xã hội; cơ quan báo chí, truyền thông;
+hệ thống thông tin cơ sở và các lực lượng tham gia hoạt động thông tin, tuyên
+truyền ở cơ sở.
+
+2. Phạm vi hoạt động của Hệ thống thông tin hai chiều: Hỗ trợ cung cấp,
+phố biến và đánh giá hiệu quả tuyên truyền thông tin thiết yếu của cơ quan
+nhà nước; hỗ trợ tô chức khảo sát, lấy ý kiến Nhân dân và công khai kết quả
+
+tiếp thu, giải trình theo quy định; kết nối, phân loại, chuyển tiếp và hỗ trợ theo
+dõi phản ánh, kiên nghị của người dân trên cơ sở kê thừa các hệ thông tiêp
+nhận, giải quyết hiện có.
+
+3. Phạm vi triển khai: Toàn quốc, đồng thời có cơ chế kết nối với cộng
+đồng người Việt Nam ở nước ngoài thông qua các nền tảng số, cơ quan đại
+diện, cơ quan báo chí đối ngoại và kênh thông tin đối ngoại chính thống.
+
+4. Phạm vi kỹ thuật: Bao gồm nền tảng trung ương, hệ thống tích hợp với
+bộ, ngành, địa phương, Ứng dụng định danh điện tử quốc gia (VNeID),
+cổng/trang thông tin điện tử, ứng dụng di động, giao diện lập trình ứng dụng
+(API) kết nối, dashboard, lớp dữ liệu phục vụ Hệ thống thông tin hai chiều,
+công cụ trí tuệ nhân tạo (AI) thí điểm, hệ thống bảo mật, kênh tổng đài, trang,
+tài khoản chính thức của cơ quan nhà nước trên mạng xã hội và các trang thiết
+bị thông tin cơ sở.
+
+IV. NHIỆM VỤ VÀ GIẢI PHÁP
+
+1. Hoàn thiện thể chế và xây dựng kiến trúc tổng thể Hệ thống thông tin
+hai chiều
+
+a) Nội dung thực hiện:
+
+- Hoàn thiện thể chế: Rà soát quy định pháp luật liên quan đến hoạt động
+tiếp nhận, xử lý, phản hồi và lấy ý ý kiến Nhân dân trên môi trường SỐ; xây dựng,
+ban hành hoặc trình cấp có thẩm quyền ban hành cơ chế phối hợp giữa các bộ,
+ngành, địa phương trong tiếp nhận, xử lý và trả lời ý kiến của người dân; cơ chế
+chia sẻ, khai thác đữ liệu; yêu cầu về bảo đảm an ninh mạng và bảo vệ dữ liệu
+cá nhân; quy chế quản lý, vận hành và khai thác Hệ thống thông tin hai chiều.
+
+- Xây dựng kiến trúc tông thể: Xây dựng, ban hành Kiến trúc tổng thể Hệ
+thống thông tin hai chiều; xác định mô hình tổ chức, mô hình quản trị và phân
+câp quản lý giữa trung ương và địa phương.
+
+- Chuẩn hóa quy trình nghiệp vụ: Chuẩn hóa quy trình tiếp nhận, xác nhận,
+phân loại, chuyền xử lý, theo dõi, phản hồi và đánh giá mức độ hài lòng; chuẩn
+hóa danh mục dùng chung, mã định danh hồ sơ và các chỉ tiêu thống kê.
+
+b) Cơ quan chủ trì/phối hợp:
+
+- Bộ Văn hóa, Thể thao và Du lịch: Chủ trì tổ chức triển khai hiệu quả Đề
+án; xây dựng Kiến trúc tổng thể Hệ thống thông tin hai chiều; xây dựng, ban
+hành theo thâm quyền hoặc trình cấp có thâm quyền ban hành các yêu câu, tiêu
+chí, mô hình dữ liệu và hướng dẫn kỹ thuật kết nôi, liên thông Hệ thống; tổ
+chức áp dụng các tiêu chuẩn, quy chuân kỹ thuật về dữ liệu và quy định vê kết
+nối, chia sẻ dữ liệu theo quy định của pháp luật; hướng dẫn triển khai trên phạm
+vi toàn quốc.
+
+- Bộ Khoa học và Công nghệ: Phối hợp về tiêu chuẩn, quy chuẩn kỹ thuật,
+kiến trúc công nghệ, nên tảng số, dữ liệu, AI và bảo đảm tính tương thích với
+Khung kiến trúc tồng thể quốc gia số. Nghiên cứu, đánh giá khả năng áp dụng
+các tiêu chuẩn quốc tế về mã định danh tài liệu (như GDTI/GSI) kết hợp với
+hệ thống mã định danh hành chính công hiện hành để ban hành theo thâm quyền
+quy định kỹ thuật về mã định danh hồ sơ tương tác thống nhất trên toàn quốc.
+
+„.* Bộ Công an: Phối hợp về định danh điện tử, xác thực người dùng, kết
+nôi với VNeID, bảo đảm an ninh mạng và bảo vệ dữ liệu cá nhân theo quy định.
+
+- Các bộ, cơ quan ngang bộ: Rà soát quy trình nghiệp vụ thuộc lĩnh vực
+quản lý; đề xuất chuẩn hóa dữ liệu, quy trình xử lý thông tin và kết nói hệ thống
+chuyên ngành.
+
+- Ủy ban nhân dân các tỉnh, thành phố: Rà soát hệ thống hiện có; xây dựng
+kế hoạch triển khai tại địa phương; chuẩn hóa quy trình và chuẩn bị điều kiện
+kết nối với Hệ thống thông tin hai chiều.
+
+c) Sản phẩm:
+
+- Khung Kiến trúc tổng thể Hệ thống thông tin hai chiều.
+- Danh mục hệ thống và dữ liệu ưu tiên kết ni.
+
+- Mô hình dữ liệu, yêu cầu và hướng dẫn kết nói.
+
+- Quy trình nghiệp vụ, quy chế phối hợp.
+
+d) Thời gian thực hiện: Năm 2027 - 2028.
+
+2. Xây dựng Hệ thống thông tin hai chiều, nền tảng dữ liệu và ứng dụng
+trí tuệ nhân tạo
+
+a) Nội dung thực hiện:
+- Xây dựng Hệ thống thông tin hai chiều:
+
++ Xây dựng, thử nghiệm và từng bước hoàn thiện các thành phần dùng
+chung của Hệ thống thông tin hai chiều; ưu tiên năng lực kết nối, tổng hợp,
+phân loại, chuyền xử lý, theo dõi và phân tích thông tin tương tác trên cơ sở kế
+thừa các hệ thống hiện có;
+
+TP Ưu tiên khai thác, sử dụng lại các hạ tầng, nền tảng, cơ sở dữ liệu và
+công cụ số đang hoạt động hiệu quả; không xây dựng trùng lặp các công cụ lấy
+ý kiến dự thảo văn bản quy phạm pháp luật, hệ thống tiếp nhận phản ánh, kiến
+nghị hoặc các chức năng phân tích, tông hợp thông tin đã được cơ quan khác
+đầu tư, quản lý theo thâm quyên;
+
++ Rà soát, lập và cập nhật danh mục các hệ thống thông tin, nền tảng số
+dự kiến kế thừa, kết nối; xác định đối với đừng hệ thông: cơ quan chủ quản,
+chức năng nghiệp vụ hiện có, chức năng cân bố sung, loại dữ liệu được phép
+chia sẻ, phương thức kết nói, điều kiện kỹ thuật, yêu câu bảo mật và trách nhiệm
+phối hợp vận hành. Ưu tiên kết nối các hệ thống đáp ứng nhu cầu tương tác
+thiết thực của người dân, có khả năng chia sẻ dữ liệu và được cơ quan quản lý
+thống nhất tham gia thí điểm;
+
++ Rà soát, đối chiếu chức năng, nhiệm vụ, thành phần kỹ thuật, đữ liệu và
+phương án đầu tư của Hệ thống thông tin hai chiều với các hệ thống, nền tảng
+số hiện có của Văn phòng Chính phủ, các bộ, ngành và địa phương; xác định
+rõ các chức năng sử dụng lại, kết nối, tích hợp và các chức năng dùng chung
+cần nghiên cứu xây dựng mới;
+
++ Việc xây dựng các thành phần kỹ thuật dùng chung được thực hiện trên
+cơ sở khảo sát, đánh giá hiện trạng, ưu tiên sử dụng lại hạ tầng, dữ liệu và nền
+tảng hiện có, bảo đảm tiết kiệm, hiệu quả, không trùng lặp đầu tư;
+
++ Kết nối, tích hợp với các hệ thống thông tin, cơ sở dữ liệu của bộ, ngành,
+địa phương liên quan dến thông tin phản ánh, kiến nghị của người dân. Việc
+kết nối, tích hợp, chia sẻ và khai thác thông tin, dữ liệu thuộc phạm vi quản lý
+của Bộ Quốc phòng phải bảo đảm yêu cầu về quân sự, quốc phòng, bảo vệ bí
+mật nhà nước và an ninh mạng. Không thực hiện kết nối, chia sẻ tự động đối
+với các hệ thống thông tin, cơ sở dữ liệu có yêu cầu bảo vệ đặc thù; việc kết
+nối, chia sẻ chỉ được thực hiện khi đáp ứng đầy đủ các điều kiện và được cơ
+quan có thâm quyền cho phép theo quy định của pháp luật;
+
++ Thực hiện các giải pháp kỹ thuật về kiến trúc số, tích hợp và chia sẻ dữ
+liệu, quản trị API, quản trị dữ liệu và ứng dụng AI; đồng thời bảo đảm khả năng
+mở rộng, tính sẵn sàng cao, khả năng giám sát, vận hành và bảo đảm an toàn
+hệ thống.
+
+- Xây dựng Kho dữ liệu tổng hợp phục vụ Hệ thống thông tin hai chiều:
+
++ Xây dựng lớp dữ liệu phục vụ Hệ thống thông tin hai chiều theo nguyên
+tắc ưu tiên kết nối, khai thác và chia sẻ dữ liệu từ các hệ thống nguồn; không
+sao chép, tập trung dữ liệu trùng lặp khi có thể khai thác trực tiếp từ hệ thống
+nguồn. Hệ thống chỉ lưu trữ tập trung các dữ liệu nghiệp vụ phát sinh trực tiếp
+tại Hệ thống và các lớp dữ liệu thông tin đặc tả (metadata), chỉ mục, dữ liệu
+tổng hợp, dữ liệu dẫn xuất cần thiết phục vụ quản lý, theo dõi, phân tích, báo
+cáo, AI và hỗ trợ chỉ đạo, điều hành;
+
++ Xây dựng cơ sở tri thức về chính sách, pháp luật và bản đồ hiểu biết về
+xã hội (National Social Knowledge Graph) làm nên tảng dữ liệu phục vụ tra
+cứu, tổng hợp, phân tích thông tin và ứng dụng AI;
+

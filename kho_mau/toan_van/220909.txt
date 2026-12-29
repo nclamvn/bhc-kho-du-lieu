@@ -1,0 +1,138 @@
+ý: CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ
+inchinhphu(0chinhphu.vn.
+
+Ngt
+® Cơ quan hát hành: VĂN PHÒNG CHÍNH PHỦ @- PHÒNG CHÍNH PHÙ)
+"Thời gian ký: » 12.2026 15:40:37 +07:00
+
+THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+———~ Độc lập - Tự do - Hạnh phúc
+
+Số: 2⁄/CĐ-TTg Hà Nội, ngày 2§ tháng 42 năm 2026
+
+CÔNG ĐIỆN
+Về việc triển khai đợt cao điểm cung cấp thông tin và xác thực văn bằng,
+chứng chỉ trên ứng dụng VNeID
+
+THỦ TƯỚNG CHÍNH PHỦ điện:
+
+- Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan khác ở trung ươngH]:
+- Chủ tịch Ủy ban nhân dân các tỉnh, thành phó.
+
+Triển khai Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của Bộ Chính
+trị về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyên đổi số
+quốc gia; Nghị quyết số 71-NQ/TW ngày 22 tháng. 8 năm 2025 của Bộ Chính trị
+về đột phá phát triển giáo dục và đào tạo; Nghị quyết số 03/NQ-CP ngày 09 tháng
+01 năm 2025 của Chính phủ ban hành Chương trình hành động thực hiện Nghị quyết
+số 57-NQ/TW (được sửa đổi, bổ sung, cập nhật tại Nghị quyết số 71/NQ-CP ngày
+01 tháng 4 năm 2025 và Nghị quyết số 11/NQ-CP ngày 14 tháng 01 năm 2026);
+Nghị quyết số 214/NQ-CP ngày 23 tháng 7 năm 2025 của Chính phủ ban hành Kế
+hoạch hành động của Chính phủ về thúc đẩy tạo lập dữ liệu phục vụ chuyền đổi số
+toàn diện.
+
+Để đẩy nhanh việc số hóa và bảo đảm chất lượng dữ liệu văn bằng, chứng
+chỉ, tạo thuận lợi cho người dân, cơ quan, tổ chức trong việc tra cứu, xác thực và
+sử dụng văn bằng, chứng chỉ khi thực hiện thủ tục hành chính trên môi trường
+điện tử, Thủ tướng Chính phủ yêu cầu các bộ, cơ quan, địa phương thực hiện các
+nhiệm vụ sau:
+
+1. Bộ Giáo dục và Đào tạo:
+
+a) Chủ trì, phối hợp với Bộ Công an thống nhất biểu mẫu hiển thị và ban
+hành văn bản hướng dẫn sử dụng chức năng, tiếp nhận, chuyển xử lý phản ánh và
+thông báo kết quả cho người dân, hoàn thành trước ngày 15 tháng 01 năm 2027.
+
+b) Chỉ đạo các cơ sở giáo dục, đơn vị cấp văn bằng, chứng chỉ: (¡) hoàn thành
+số hóa 100% văn bằng, chứng chỉ đã cấp cho người sinh từ năm 1970 trở đi trước
+ngày 15 tháng 01 năm 2027; (ii) đối chiếu hồ sơ gốc, xác minh, cập nhật và ký số dữ
+liệu đối với trường hợp có phản ánh.
+
+f Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam; Chánh Văn phòng Trung ương Đảng; Giám đốc Học
+viện Chính trị quốc gia Hồ Chí Minh; Tổng giám đốc Đài Truyền hình Việt Nam; Tổng giám đốc Đài Tiếng nói
+Việt Nam; Tổng giám đốc Thông tấn xã Việt Nam; Chủ tịch Viện Hàn lâm Khoa học xã hội Việt Nam; Chủ tịch
+Viện Hàn lâm Khoa học và Công nghệ Việt Nam; Chánh án Tòa án nhân dân tối cao; Viện trưởng Viện kiểm sát
+nhân dân tối cao; Tổng Kiểm toán Nhà nước.
+
+2
+
+c) Hướng dẫn các đơn vị đối chiếu số lượng đã số hóa với tổng số văn
+bằng, chứng chỉ thuộc phạm vi chỉ tiêu theo sô gôc cấp văn bằng, chứng chỉ
+và hỗ sơ gốc có liên quan, loại trừ bản ghi trùng lặp.
+
+d) Phối hợp với Bộ Công. an bảo đảm hạ tầng kỹ thuật, kết nối với cơ sở
+dữ liệu quốc gia về dân cư để đối sánh, định danh dữ liệu và đồng bộ trên
+ứng dụng VNeID các bản ghi đã được xác minh, cập nhật và ký sô.
+
+đ) Xây dựng, hoàn thiện các giao diện lập trình ứng dụng (API) kết nối
+với hệ thống định danh và xác thực điện tử (VNeID) để tiếp nhận thông tin
+văn bằng, chứng chỉ do người dân cung cấp trên ứng dụng VNeID; bảo đảm
+an toàn dữ liệu của người dân và hạ tầng của Nhà nước; tổ chức kiểm tra,
+xác minh, cập nhật, ký số, đồng bộ dữ liệu văn bằng, chứng chỉ và cung cấp
+kết quả xử lý để thông báo cho người dân trên ứng dụng VNeID, bảo đảm
+tiến độ triển khai các chức năng theo nhiệm vụ được giao.
+
+2. Bộ Công an chủ trì, phối hợp với Bộ Giáo dục và Đào tạo khẩn trương
+hoàn thiện 02 chức năng trên ứng dụng VNeID gôm:
+
+a) Hoàn thiện chức năng để người dân cung cấp thông tin trên tiện ích
+tích hợp giấy tờ của ứng dụng VNelD phục vụ xác thực dữ liệu văn bằng,
+chứng chỉ đã được số hóa và đối khớp 1:1 với Cơ sở dữ liệu quốc gia về dân
+cư; thực hiện tra cứu, hiển thị văn bằng, chứng chỉ trên ứng dụng VNeID sau
+khi Bộ Giáo dục và Đào tạo xác thực và đồng bộ dữ liệu văn bằng, chứng
+chỉ đã được xác thực về Bộ Công an (Cục Cảnh sát quản lý hành chính về
+trật tự xã hội). Hoàn thành trước ngày 30 tháng 12 năm 2026.
+
+b) Hoàn thiện chức năng cung cấp thông tin văn bằng, chứng chỉ trên
+tiện ích “Cung cấp thông tin cho cơ quan nhà nước” của ứng dụng VNeID;
+kết nối, chuyển thông tin do người dân cung cấp đến Bộ Giáo dục và Đào
+tạo để kiểm tra, xác minh, làm sạch, định danh dữ liệu văn bằng, chứng chỉ;
+tiếp nhận kết quả xử lý từ Bộ Giáo dục và Đào tạo để thông báo cho người
+dân trên ứng dụng VNeID. Hoàn thành trước ngày 1Š tháng 01 năm 2027.
+
+3. Các bộ, cơ quan ngang bộ, Ủy ban nhân dân các tỉnh, thành phố đây
+mạnh tuyên truyền và tổ chức triển khai đợt cao điểm từ ngày 15 tháng 01
+năm 2027 đến hết ngày 15 tháng 02 năm 2027, chỉ đạo, hướng dẫn cán bộ,
+công chức, viên chức, người lao động thuộc phạm vi quản lý sử dụng ứng
+dụng VNeID để cung cấp, kiểm tra, xác nhận thông tin văn bằng, chứng chỉ;
+kịp thời gửi phản ánh khi thông tin không chính xác hoặc chưa hiển thị để
+được kiểm tra, cập nhật, điều chỉnh.
+
+: 4. Ủy ban nhân dân các tỉnh, thành phố tổ chức triển khai đợt cao
+điểm từ ngày 15 tháng 01 năm 2027 đến hết ngày 15 tháng 02 nắm 2027;
+chỉ đạo các cơ quan chuyên môn, các cơ SỞ giáo dục, Ủy ban nhân dân cấp
+xã, lực lượng công an câp xã tuyên truyền, vận động, hướng dẫn, hỗ trợ
+người dân sử dụng ứng dụng VNeID để cung cấp, kiểm tra, xác nhận thông
+
+3
+
+tin văn bằng, chứng chỉ; kịp thời gửi phản ánh khi thông tin không chính xác hoặc
+chưa hiền thị để được kiểm tra, cập nhật, điều chỉnh.
+
+5. Các bộ, cơ quan, địa phương rà soát, điều chỉnh quy trình giải quyết thủ
+tục hành chính thuộc phạm vi quản lý, bảo đảm khai thác, sử dụng dữ liệu về văn
+bằng, chứng chỉ để thay thế giấy tờ theo quy định; tăng cường kiểm tra, kịp thời
+chắn chỉnh việc yêu cầu người dân nộp văn bằng, chứng chỉ bằng giấy hoặc cung
+cấp lại thông tin khi dữ liệu tương ứng đã có, hợp lệ và cơ quan giải quyết thủ tục
+hành chính có thể khai thác, sử dụng.
+
+6. Đề nghị Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam chỉ đạo các tổ
+chức chính trị - xã hội phối hợp với chính quyền các cấp đẩy mạnh tuyên truyên,
+vận động, hướng dẫn, hỗ trợ người dân kiểm tra, xác nhận thông tin văn bằng,
+chứng chỉ trên ứng dụng VNeID; khai thác, sử dụng dữ liệu đã được xác thực để
+thực hiện thủ tục hành chính trực tuyến theo quy định.
+
+7. Giao Bộ Giáo dục và Đào tạo hướng dẫn, theo dõi, kiểm tra, đôn đốc việc
+thực hiện Công điện này; tổng hợp, báo cáo Thủ tướng Chính phủ về tiến độ, kết
+quả thực hiện; kịp thời báo cáo, đề xuất Thủ tướng Chính phủ xem xét, giải quyết
+những khó khăn, vướng mắc vượt thâm quyền./.
+
+Nơi nhận:
+
+- Như trên;
+
+- Thủ tướng, các Phó Thủ tướng Chính phủ;
+
+- VPCP: BTCN, PCN Trần Anh Tiến: Vụ KGVX;
+- Lưu: VT, CĐS Đ,
+
+

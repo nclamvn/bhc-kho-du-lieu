@@ -1,0 +1,395 @@
+® Cơ quan phát hành: VĂN PHÒNG CHÍNH PHỦ
+
+CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Số: 458/2026/NĐ-CP Hà Nội, ngày 28 tháng 12 năm 2026
+NGHỊ ĐỊNH
+
+Sửa đỗi, bỗ sung một số điều của Nghị định số 27/2026/NĐ- CP
+
+ngày 19 tháng 01 năm 2026 của Chính phủ quy định về
+Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức
+
+Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;
+
+Căn cứ Luật Cán bộ, công chức số 80/2025/QH15;
+
+Căn cứ Luật Viên chức số 129/2025/QH15;
+
+Căn cứ Luật Cơ yếu số 05/2011/QH13;
+
+Căn cứ Luật Giao dịch điện tử số 20/2023/QH15;
+
+Căn cứ Luật Lưu trữ số 33/2024/QH15;
+
+Căn cứ Luật Dữ liệu số 60/2024/QH15;
+
+Căn cứ Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15;
+
+Căn cứ Luật An ninh mạng số 1 16/2025/QH15;
+
+Căn cứ Luật Bảo vệ bí mật nhà nước số 1 17/2025/QH15;
+
+Căn cứ Luật Chuyển đổi só số 148/2025/QH15;
+
+Theo đề nghị của Bộ trưởng Bộ Nội vụ;
+
+Chính phủ ban hành Nghị định sửa đổi, bồ sung một số điều của Nghị định
+số 27/2026/NĐ- CP ngày 19 tháng 01 năm 2026 của Chính phủ quy định về Cơ sở
+đữ liệu quốc gia về cán bộ, công chức, viên chúc.
+
+Điều 1. Sửa đổi, bỗ sung điểm d khoản 2 Điều 2
+
+*đ) Bộ, cơ quan ngang bộ;”.
+
+Điều 2. Sửa đối, bỗ sung Điều 3
+
+“Điều 3. Giải thích từ ngữ
+
+1. Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức là cơ sở dữ liệu
+dùng chung quốc gia, chứa dữ liệu phản ánh các thông tin cơ bản về cán bộ, công
+chức, viên chức trong công tác quản lý của các cơ quan, tổ chức, đơn vị; được lưu
+trữ tập trung, chia sẻ, khai thác, sử dụng trên phạm vi toàn quốc. Cơ sở dữ liệu
+
+quốc gia về cán bộ, công chức, viên chức có Nền tảng quản lý cán bộ, công chức,
+viên chức quốc gia để cung cấp các chức năng, dịch vụ phục vụ quản lý cán bộ,
+
+
+2
+
+công chức, viên chức và kết nôi, chia sẻ thông tin, dữ liệu với các cơ sở dữ liệu quôc
+gia, cơ sở dữ liệu, nên tảng sô, hệ thông thông tin có liên quan.
+
+2. Nền tảng quản lý cán bộ, công chức, viên chức quốc gia là nền tảng số
+dùng chung quốc gia được xây dựng, vận hành tập trung, bảo đảm thực hiện các
+chức năng, dịch vụ của Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức,
+phục vụ các cơ quan, tổ chức, đơn vị, cán bộ, công chức, viên chức theo thâm
+quyền, trách nhiệm được giao.
+
+3. Hệ thống thông tin quản lý cán bộ, công chức, viên chức là hệ thống thông
+tin do các cơ quan quản lý cán bộ, công chức, viên chức thiết lập để quản lý, cập
+nhật, lưu trữ dữ liệu, hồ sơ điện tử và thực hiện các nghiệp vụ quản lý cán bộ,
+công chức, viên chức trong phạm vi quản lý trên môi trường điện tử. Dữ liệu trong
+hệ thống thông tin quản lý cán bộ, công chức, viên chức bao gồm đầy đủ các thành
+phần dữ liệu cán bộ, công chức, viên chức thuộc Cơ sở dữ liệu quốc gia về cán
+bộ, công chức, viên chức và các thành phần khác phục vụ yêu cầu quản lý riêng.
+
+4. Hồ sơ điện tử của cán bộ, công chức, viên chức là hồ sơ được tạo lập, cập
+nhật, sử dụng, lưu trữ bằng phương thức điện tử, bao gồm các thông tin, dữ liệu
+về cán bộ, công. chức, viên chức trong quá trình làm việc, công tác từ khi được
+bầu cử hoặc tuyển dụng đến khi thôi việc hoặc nghỉ hưu.
+
+5. Lý lịch điện tủ, lý lịch tóm tắt điện tử, Sơ yếu lý lịch điện tử của cán bộ,
+công chức, viên chức là lý lịch, lý lịch tóm tắt, sơ yếu lý lịch được tạo lập, lưu trữ
+bằng phương thức điện tử, bao gôm các thông tin theo quy định của cấp có thẩm
+quyền về quản lý hồ sơ cán bộ, công chức, viên chức.
+
+6. Khai thác dữ liệu là hoạt động truy cập, tra cứu, phân tích, tổng hợp dữ
+liệu từ Cơ sở dữ liệu quốc gia vê cán bộ, công chức, viên chức. Hoạt động khai
+thác dữ liệu có thể thực hiện trực tiếp hoặc gián tiếp thông qua các hệ thông thông
+tin khác.
+
+7. Sử dụng dữ liệu là hoạt động vận dụng, áp dụng thông tin, dữ liệu được
+khai thác từ Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức vào công tác
+quản lý, lãnh đạo, chỉ đạo, điều hành của cơ quan có thâm quyên; công tác giải
+quyết thủ tục hành chính, cung cấp dịch vụ công; công tác quản lý nhà nước về
+cán bộ, công chức, viên chức và các mục đích hợp pháp khác của tổ chức, cá nhân
+sử dụng dữ liệu.
+
+8. Đồng bộ dữ liệu là quá trình bao gồm các hoạt động kết nối, chia sẻ dữ
+liệu giữa Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức với các cơ sở dữ
+liệu, hệ thống thông tin liên quan để thu thập, đối chiếu, cập nhật bảo đảm sự
+chính xác, thống nhất về dữ liệu giữa các cơ sở dữ liệu, hệ thống thông tin.
+
+9. Tài liệu điện tử là thành phần hồ sơ cán bộ, công chức, viên chức được số
+hóa từ tài liệu giấy hợp lệ hoặc được tạo lập, xác thực bằng ký số theo quy định.”.
+
+Điều 3. Sửa đỗi, bổ sung Điều 5
+
+1. Sửa đổi Điều 5
+
+“Điều 5. Dữ liệu trong Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên
+chức
+
+1. Dữ liệu về cán bộ, công chức, viên chức trong Cơ sở dữ liệu quốc gia, bao
+gồm:
+
+a) Dữ liệu phản ánh thông tin cơ bản về bản thân, bao gồm các thông tin
+
+để xác định danh tính, thành phần xuất thân, định danh cán bộ, công chức, viên
+chức;
+
+b) Dữ liệu phản ánh thông tin quan hệ gia đình;
+c) Dữ liệu phản ánh thông tin lịch sử bản thân;
+
+d) Dữ liệu phản ánh thông tin về tuyển dụng, bầu cử, bổ nhiệm, quy hoạch,
+điều động, luân chuyển, biệt phái, thôi việc, nghỉ hưu;
+
+đ) Dữ liệu phản ánh thông tin về học vấn, trình độ chuyên môn, quá trình
+đào tạo; quá trình bồi dưỡng chuyên môn, nghiệp vụ, bao gồm lý luận chính trị;
+quốc phòng, an ninh; quản lý nhà nước, kỹ năng chuyên môn, nghiệp vụ; ngoại
+ngữ, tin học, tiếng dân tộc;
+
+e) Dữ liệu phản ánh thông tin về cơ quan, đơn vị làm việc; vị trí việc làm;
+chức danh, chức vụ; tiền lương cơ bản, phụ cấp lương; đánh giá, xếp loại chất
+lượng; thi đua, khen thưởng; kỷ luật;
+
+ø) Dữ liệu phản ánh thông tin về việc tham gia tổ chức chính trị, tổ chức
+chính trị - xã hội;
+
+h) Dữ liệu phản ánh thông tin về việc đã từng tham gia lực lượng vũ trang;
+)) Dữ liệu phản ánh thông tin về kinh tế bản thân;
+
+k) Dữ liệu phản ánh thông tin về tình trạng sức khỏe và các thành phần hồ
+sơ khác theo quy định của cơ quan có thẩm quyền về hồ sơ cán bộ.
+
+2. Các dữ liệu quy định tại khoản 1 Điều này và dữ liệu chủ, dữ liệu tham
+chiếu của Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức được quy định
+cụ thể tại Phụ lục kèm theo Nghị định này. Trong quá trình tổ chức, triển khai
+thực hiện, cơ quan chủ quản cơ sở dữ liệu quốc gia về cán bộ, công chức, viên
+chức chủ trì, phối hợp các cơ quan liên quan báo cáo Thủ tướng Chính phủ ban
+hành quyết định điều chỉnh cho phù hợp với thực tiễn phát triển cơ sở dữ liệu.”.
+
+2. Thay thế Phụ lục dữ liệu về cán bộ, công chức, viên chức trong cơ sở dữ
+
+liệu quốc gia về cán bộ, công chức, viên chức bằng Phụ lục ban hành kèm theo
+Nghị định này.
+
+Điều 4. Sửa đổi, bỗ sung Điều 6
+“Điều 6. Nền tảng quản lý cán bộ, công chức, viên chức quốc gia
+
+lỆ Nền tảng quản lý cán bộ, công chức, viên chức quốc gia được thiết lập đề
+cung cấp các dịch vụ, chức năng như:
+
+a) Cung cấp thông tin về chính sách, pháp luật về cán bộ, công chức, viên
+chức; hoạt động quản lý, thực hiện chính sách, pháp luật về cán bộ, công chức,
+viên chức; cung cấp thông tin, dữ liệu về cán bộ, công chức, viên chức cho các cơ
+quan, tổ chức, đơn vị, cá nhân theo quy định của pháp luật;
+
+b) Quản lý, tạo lập, cập nhật, kiểm tra, đối soát, phê duyệt thông tin, dữ liệu,
+hồ sơ điện tử trong suốt vòng đời công tác của cán bộ, công chức, viên chức từ
+khi tiếp nhận, tuyển dụng đến khi thôi việc, nghỉ hưu;
+
+e) Khai thác, phân tích dữ liệu để tổng hợp, thống kê, phân tích cơ cấu, biến
+động, chất lượng đội ngũ, dự báo nhân lực; cung cấp thông tin, dữ liệu trong quá
+trình xử lý, thực hiện các quy trình, nghiệp vụ quản lý cán bộ, công chức, viên
+chức;
+
+d) Kết nói, điều phối cung cấp, chia sẻ thông tin, dữ liệu giữa Cơ SỞ dữ liệu
+quốc gia về cán bộ, công chức, viên chức với các cơ sở đữ liệu, nền tảng số, hệ
+thống thông tin có liên quan theo phương thức kết nối được quy định tại khoản I
+Điều 10, khoản 1 Điều 14 Nghị định này; xác thực định danh người dùng và các
+dịch vụ, chức năng liên quan khác đáp ứng yêu cầu quản lý cán bộ, công chức,
+viên chức.
+
+2. Nền tảng quản lý cán bộ, công chức, viên chức quốc gia thực hiện chức
+năng liên kết Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức với Nền tảng
+định danh và xác thực điện tử đề tích hợp đăng nhập bằng tài khoản định danh
+điện tử đối với người dùng.
+
+3. Việc xây dựng, triển khai Nên tảng quản lý cán bộ, công chức, viên chức
+quốc gia thực hiện theo quy định về xây dựng, quản lý nền tảng số dùng chung tại
+Luật Chuyển đỗi số và quy định, hướng dẫn của cơ quan có thầm quyền.
+
+4. Bộ Nội vụ xây dựng, ban hành Kiến trúc Cơ sở dữ liệu quốc gia về cán
+bộ, công chức, viên chức, trong đó bao gồm kiến trúc dữ liệu, kiến trúc nền tảng
+phù hợp với Khung kiến trúc tổng thể quốc gia số, Khung kiến trúc dữ liệu quôc
+gia.”,
+
+Điều 5. Sửa đổi, bố sung khoản 2 Điều 8
+
+“2. Thông tin, dữ liệu, tài liệu điện tử từ hoạt động số hóa, chuẩn hóa hồ sơ,
+giấy tờ của các cơ quan, tổ chức, đơn vị; hoạt động quản lý cán bộ, công chức, viên
+chức trên các hệ thống thông tin, nền tảng sô liên quan.”.
+
+Điều 6. Sửa đổi, bỗ sung Điều 16
+
+“Điều 16. Hồ sơ điện tử
+
+1. Hồ sơ điện tử cán bộ, công chức, viên chức bao gồm:
+
+a) Lý lịch điện tử; Lý lịch tóm tắt điện tử; Sơ yếu lý lịch điện tử;
+
+b) Các thành phần hồ sơ khác theo quy định của cơ quan có thẩm quyền về
+quản lý hồ sơ cán bộ, công chức, viên chức;
+
+c) Nguồn dữ liệu để tạo lập các thành phần hồ sơ điện tử quy định tại điểm
+a, điểm b khoản này từ dữ liệu cán bộ, công chức, viên chức, tài liệu điện tử;
+
+d) Các thành phần hồ sơ điện tử có cấu trúc, bố cục và nội dung thông tin
+thống nhất với thành phần hồ sơ theo quy định của cơ quan có thâm quyên về
+quản lý hồ sơ cán bộ.
+
+2. Mỗi cán bộ, công chức, viên chức có một hỗ sơ điện tử được gắn mã định
+danh duy nhất (mã định danh hồ sơ điện tử) sử dụng thống nhất trong các cơ quan
+nhà nước.
+
+3. Sử dụng Số định danh cá nhân làm mã định danh hồ sơ điện tử cán bộ,
+công chức, viên chức.
+
+4. Hồ sơ điện tử của cán bộ, công chức, viên chức được quản lý, lưu trữ trên
+Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức trong toàn bộ thời gian
+công tác, bao gồm cả trường hợp đã nghỉ hưu, thôi việc. Thời hạn lưu trữ thông
+tin, đữ liệu, hồ sơ điện tử thực hiện theo quy định của pháp luật về văn thư, lưu
+trữ; pháp luật về cán bộ, công chức, viên chức và pháp luật về dữ liệu, bảo đảm
+duy trì tính toàn vẹn, tính sẵn sàng và khả năng truy cập của dữ liệu.
+
+5. Toàn bộ quá trình tạo lập, cập nhật, truy cập, khai thác, sử dụng hồ sơ điện
+tử của cán bộ, công chức, viên chức được ghi nhật ký điện tử trên Cơ sở dữ liệu
+quốc gia về cán bộ, công chức, viên chức để phục vụ quản lý, truy vết khi cần
+thiết.”.
+
+Điều 7. Sửa đổi, bố sung Điều 17
+
+“Điều 17. Lý lịch điện tứ, Lý lịch tóm tắt điện tử, Sơ yếu lý lịch điện tử
+
+1. Lý lịch điện tử, Lý lịch tóm tắt điện tử, Sơ yếu lý lịch điện tử được tạo lập
+đồng thời với quá trình tạo lập hồ sơ điện tử và gắn với một hồ sơ điện tử duy nhất
+thông qua mã định danh hồ sơ điện tử.
+
+2. Cấu trúc của Lý lịch điện tử, Lý lịch tóm tắt điện tử, Sơ yếu lý lịch điện
+tử được tạo lập phù hợp với quy định của cơ quan có thâm quyền về quản lý hồ
+sơ cán bộ, công chức, viên chức. Nguồn dữ liệu tạo lập từ dữ liệu về cán bộ, công
+chức, viên chức.”.
+
+Điều 8. Sửa đối, bố sung Điều 18
+“Điều 18. Tạo lập hồ sơ điện tử
+1. Trách nhiệm tạo lập hồ sơ điện tử:
+
+Cơ quan quản lý cán bộ, công chức, viên chức hoặc cơ quan được phân cấp,
+ủy quyền thực hiện tạo lập hồ sơ điện tử cán bộ, công chức, viên chức. Trường
+hợp hồ sơ điện tử đã có trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên
+chức, thì phải kế thừa, sử dụng lại, không được tạo lập mới gây trùng lặp. Việc
+tạo lập được thực hiện trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên
+chức.
+
+2. Thời gian tạo lập hồ sơ điện tử:
+
+Trong thời hạn 05 ngày làm việc kế từ ngày công bố hoặc ban hành quyết định
+bầu cử, phê chuẩn, bổ nhiệm, chỉ định, tuyển dụng, cơ quan, tổ chức, cá nhân có
+thâm quyền quy định tại khoản 1 Điều này phải hoàn thành tạo lập hồ sơ điện tử.
+
+3. Trường hợp quy trình bổ nhiệm, tiếp nhận, tuyển dụng cán bộ, công chức,
+viên chức thực hiện bằng phương thức điện tử thì hồ sơ điện tử của cán bộ, công
+chức, viên chức được tạo lập đồng thời cùng với việc ban hành quyết định bỗ
+nhiệm, tiếp nhận, tuyển dụng.”.
+
+Điều 9. Sửa đối, bổ sung khoản 1, điểm b và điểm e khoản 2, khoản 3 và
+khoản 5 Điều 19
+
+1. Sửa đổi, bỗ sung khoản I Điều 19
+“1, Kê khai hồ sơ điện tử lần đầu:
+
+Sau khi hồ sơ điện tử được tạo lập, trong thời hạn 07 ngày làm việc, cán bộ,
+công chức, viên chức có trách nhiệm kê khai đầy đủ thông tin, dữ liệu trên hồ sơ
+điện tử và gửi thông tin, dữ liệu trên hệ thống để cơ quan có thẩm quyền kiểm tra,
+xác thực, phê duyệt. Cán bộ, công chức, viên chức chịu trách nhiệm trước pháp
+luật về tính trung thực, chính xác đối với dữ liệu đã kê khai.”.
+
+2. Sửa đổi, bổ sung điểm b và điểm c khoản 2 Điều 19
+
+“b) Cơ quan sử dụng cán bộ, công chức, viên chức có trách nhiệm cập nhật
+các thông tin, dữ liệu của cán bộ, công chức, viên chức phát sinh từ nghiệp vụ
+quản lý trong thời hạn không quá 03 ngày làm việc kể từ khi có thông tin phát
+sinh;
+
+ế) Đối với các dữ liệu liên quan tới cán bộ, công chức, viên chức sinh ra từ
+quy trình nghiệp vụ xử lý bằng phương thức điện tử, có ký số theo đúng thâm
+quyền, đữ liệu được cập nhật, đồng bộ vào hồ sơ điện tử chậm nhất 01 ngày làm
+việc sau khi quy trình xử lý nghiệp vụ được hoàn thành;”.
+
+7
+
+3. Sửa đổi, bổ sung khoản 3 Điều 19
+“3, Phê duyệt hồ sơ điện tử:
+
+a) Cơ quan quản lý cán bộ, công chức, viên chức hoặc cơ quan được phân
+cấp, ủy quyền quản lý cán bộ, công chức, viên chức có trách nhiệm phê duyệt
+thông tin, dữ liệu trước khi cập nhật vào Cơ sở dữ liệu quốc gia về cán bộ, công
+chức, viên chức và chịu trách nhiệm về tính đầy đủ, chính xác của thông tin, dữ
+liệu đã được phê duyệt.
+
+Trước khi phê duyệt, phải kiểm tra, xác thực thông tin, dữ liệu do cán bộ,
+công chức, viên chức kê khai, cập nhật và kiểm tra tài liệu chứng minh kèm theo
+(nếu có) để bảo đảm thông tin, dữ liệu đầy đủ, hợp lệ, chính xác và thống nhất.
+Trường hợp thông tin, dữ liệu còn thiếu, chưa hợp lệ, có sai lệch hoặc chưa đủ
+căn cứ xác thực, người thực hiện kiểm tra, xác thực trả lại trên hệ thống cho người
+kê khai, cập nhật và nêu rõ lý do, nội dung cần sửa đổi, bổ Sung.
+
+Việc thực hiện kiểm tra, xác thực và phê duyệt phải giao cho các cá nhân
+khác nhau được giao nhiệm vụ và có thâm quyền tương ứng trong quản lý hồ sơ
+cán bộ, công chức, viên chức;
+
+b) Thời hạn kiểm tra, xác thực không quá 02 ngày làm việc kể từ thời điểm
+nhận được thông báo trên hệ thống về việc cán bộ, công chức, viên chức gửi thông
+tin, dữ liệu đề nghị phê duyệt. Trường hợp thông tin, dữ liệu được gửi lại sau khi
+sửa đổi, bổ sung, thời hạn kiểm tra, xác thực được tính kế từ thời điểm cơ quan
+nhận được thông báo trên hệ thống về việc gửi lại.
+
+Thời hạn phê duyệt không quá 01 ngày làm việc kể từ thời điểm người có
+thẩm quyền phê duyệt nhận được trên hệ thống kết quả kiểm tra, xác thực xác
+định thông tin, dữ liệu đủ điều kiện phê duyệt. Người có thẩm quyền thực hiện
+phê duyệt trên hệ thống bằng chữ ký số chuyên dùng công vụ;
+
+c) Sau khi phê duyệt, thông tin, dữ liệu được cập nhật, lưu trữ vào Cơ sở dữ
+liệu quốc gia về cán bộ, công chức, viên chức và cập nhật lên hồ sơ điện tử của
+cán bộ, công chức, viên chức.”.
+
+4. Bổ sung khoản 5 Điều 19
+
+“5, Xử lý thông tin, dữ liệu sai lệch
+
+a) Thông tin, dữ liệu của cán bộ, công chức, viên chức khi phát hiện sai lệch
+phải được cập nhật, chỉnh sửa kịp thời. Trách nhiệm cập nhật, chỉnh sửa thuộc tổ
+chức, đơn vị có thâm quyền và cá nhân cán bộ, công chức, viên chức đã tạo lập,
+cập nhật thông tin, dữ liệu theo quy định tại Nghị định này. Việc cập nhật thông
+tin, dữ liệu lên hệ thống chỉ được thực hiện sau khi đã kiểm tra và có đủ căn cứ
+để cập nhật, chỉnh sửa;
+
+§
+
+b) Đối với thông tin, dữ liệu phát hiện sai lệch khi thực hiện đồng bộ dữ liệu
+với các cơ sở dữ liệu, hệ thống thông tin chứa dữ liệu chủ để đối soát, thì sử dụng
+dữ liệu chủ làm nguồn dữ liệu chính thức, hợp lệ. Trường hợp dữ liệu chủ có sai
+lệch, tổ chức, cá nhân tạo lập dữ liệu đó có trách nhiệm thông báo cho cơ quan
+chủ quản cơ sở dữ liệu chứa dữ liệu chủ cập nhật theo quy định của pháp luật.".
+
+Điều 10. Sửa đổi, bỗ sung Điều 20
+“Điều 20. Sử dụng hồ sơ điện tử của cán bộ, công chức, viên chức
+
+1. Thành phần hồ sơ điện tử trong Cơ sở dữ liệu quốc gia về cán bộ, công
+chức, viên chức được ký số hợp lệ, đúng quy định của pháp luật thì có giá trị pháp
+lý như thành phần hồ sơ giấy và được sử dụng thay thế các thành phần hồ sơ giấy
+theo lộ trình phù hợp trong công tác quản lý cán bộ, công chức, viên chức theo
+quy định của pháp luật và cơ quan có thẩm quyền.
+
+2. Trường hợp do yêu cầu nghiệp vụ phải sử dụng hồ sơ giấy, cơ quan quản
+lý hoặc cơ quan, đơn vị sử dụng cán bộ, công chức, viên chức khai thác, trích xuất
+từ hồ sơ điện tử trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức,
+chuyền đổi sang bản giấy để sử dụng. Việc chuyên đổi sang bản giấy từ hồ sơ điện
+tử thực hiện theo quy định của pháp luật về giao dịch điện tử, ghi rõ nguồn thông
+tin, thời điểm, tổ chức, cá nhân khai thác. Cán bộ, công chức, viên chức không phải
+chuẩn bị lại các thành phần hồ sơ đã có trong hồ sơ điện tử.
+
+3. Cơ quan quản lý và sử dụng cán bộ, công chức, viên chức không được yêu
+cầu cán bộ, công chức, viên chức cung cấp lại thông tin, thành phần hồ sơ đã có
+trong Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức, trừ trường hợp cần
+thiết nhằm đảm bảo quyền, lợi ích hợp pháp của cá nhân, cơ quan, tô chức. Trường
+hợp phát hiện thông tin, dữ liệu có sai lệch, cán bộ, công chức, viên chức, cơ quan
+quản lý và sử dụng cán bộ, công chức, viên chức có trách nhiệm cập nhật thông
+tin, dữ liệu thuộc phạm vi thâm quyền của mình lên hồ sơ điện tử của cán bộ, công
+chức, viên chức.
+
+4. Trừ trường hợp quy định tại khoản 5 Điều này, cơ quan, tổ chức, cá nhân
+có thâm quyền chỉ được truy cập, xem hồ sơ điện tử của cán bộ, công chức, viên
+chức theo quy định của pháp luật khi được người đó đồng ý bằng thông điệp dữ
+liệu trên Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức. Cán bộ, công
+chức, viên chức có quyền rút lại ý kiến đã đồng ý khi cơ quan, tổ chức, cá nhân
+có thầm quyền chưa truy cập, xem hồ sơ.
+
+5. Trường hợp phục vụ công tác cán bộ, hoạt động quản lý nhà nước theo
+quy định của pháp luật và các hoạt động khác không cần sự đồng ý của chủ thể
+dữ liệu cá nhân theo quy định của Luật Bảo vệ dữ liệu cá nhân, thì tổ chức, cá
+nhân có thẩm quyền được phép truy cập, xem hỗ sơ điện tử cán bộ, công chức,
+viên chức trong phạm vi thâm quyền, nhiệm vụ được giao, đồng thời có nghĩa vụ
+
