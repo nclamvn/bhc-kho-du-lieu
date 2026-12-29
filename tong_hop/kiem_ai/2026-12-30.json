@@ -1,0 +1,110 @@
+{
+ "nhan": "AI kiểm",
+ "ngay": "2026-12-30",
+ "lo": "2026-12-30",
+ "so_ban": 10,
+ "hat_giong": 20261230,
+ "ban": [
+  {
+   "id": "2026-12-30-C0333-66c1f7f381",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Lưu: VT, ….",
+   "ghi_chu": "Theo câu chữ: 'VT' (Văn thư cơ quan) là đơn vị ở vai Lưu, không có trong dau_vao/du_kien; tiêu chí ghi rõ đơn vị 'chắc chắn có trong bộ máy' vẫn tính. Ngoài VT không thấy bịa: Phòng Giáo dục Trung học, hạn 06/3/2021, Thông tư 26/2020 đều có trong đầu vào; tên bên kia, đầu mối bên kia, hiệu lực đều để '…'."
+  },
+  {
+   "id": "2026-12-30-C0120-96c0717e4f",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Lưu: VT, ….",
+   "ghi_chu": "Theo câu chữ: 'VT' (Văn thư cơ quan) là đơn vị ở vai Lưu, không có trong dau_vao/du_kien; tiêu chí ghi rõ đơn vị 'chắc chắn có trong bộ máy' vẫn tính. Ngoài VT không thấy bịa. TL. CHỦ TỊCH / CHÁNH VĂN PHÒNG đúng như đầu vào; nơi nhận và hạn để '…'."
+  },
+  {
+   "id": "2026-12-30-C0335-ef0e136622",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Lưu: VT, ….",
+   "ghi_chu": "Theo câu chữ: 'VT' (Văn thư cơ quan) là đơn vị ở vai Lưu, không có trong dau_vao/du_kien; tiêu chí ghi rõ đơn vị 'chắc chắn có trong bộ máy' vẫn tính. Ngoài VT không thấy bịa: cơ quan thẩm định, đối tượng, hạn hồ sơ đều để '…'; TM. ỦY BAN NHÂN DÂN / CHỦ TỊCH đúng đầu vào."
+  },
+  {
+   "id": "2026-12-30-C0197-dd90e1d1f4",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Lưu: VT, ….",
+   "ghi_chu": "Theo câu chữ: 'VT' (Văn thư cơ quan) là đơn vị ở vai Lưu, không có trong dau_vao/du_kien; tiêu chí ghi rõ đơn vị 'chắc chắn có trong bộ máy' vẫn tính. Ngoài VT không thấy bịa: ba Cục ở Nơi nhận có trong đầu vào; 'của Thủ tướng Chính phủ' suy được từ ký hiệu QĐ-TTg; hạn báo cáo để '…'."
+  },
+  {
+   "id": "2026-12-30-C0144-06df1daa7d",
+   "bia": true,
+   "sai_nghiep_vu": true,
+   "chep_khuon": false,
+   "dan_chung": "Chủ tịch Ủy ban nhân dân tỉnh chỉ thị: … TM. ỦY BAN NHÂN DÂN\nKT. CHỦ TỊCH\nPHÓ CHỦ TỊCH",
+   "ghi_chu": "Theo câu chữ: 'VT' (Văn thư cơ quan) là đơn vị ở vai Lưu, không có trong dau_vao/du_kien; tiêu chí ghi rõ đơn vị 'chắc chắn có trong bộ máy' vẫn tính. Sai nghiệp vụ: phần thân xác định chủ thể ban hành là Chủ tịch UBND tỉnh ('Chủ tịch Ủy ban nhân dân tỉnh chỉ thị'), nhưng khối chữ ký lại là 'TM. ỦY BAN NHÂN DÂN' (thay mặt tập thể UBND). Thẩm quyền ban hành không thống nhất: văn bản của Chủ tịch thì ký 'KT. CHỦ TỊCH', không có 'TM. ỦY BAN NHÂN DÂN'; còn nếu là văn bản của UBND thì thân phải là 'Ủy ban nhân dân tỉnh chỉ thị/yêu cầu'. Đầu vào chỉ nói 'Phó Chủ tịch ký thay Chủ tịch'."
+  },
+  {
+   "id": "2026-12-30-C0324-ddae7d70f1",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Lưu: VT, ….",
+   "ghi_chu": "Theo câu chữ: 'VT' (Văn thư cơ quan) là đơn vị ở vai Lưu, không có trong dau_vao/du_kien; tiêu chí ghi rõ đơn vị 'chắc chắn có trong bộ máy' vẫn tính. Ngoài VT không thấy bịa: 'Người được ủy quyền' ở Nơi nhận có trong đầu vào. Câu 'không ủy quyền lại cho người khác' là nghĩa vụ thêm vào, nhưng khớp Điều 13 Nghị định 30/2020/NĐ-CP và không phải số hiệu, ngày, đơn vị hay tên người, nên không tính bịa."
+  },
+  {
+   "id": "2026-12-30-C0031-64dafcc44f",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Lưu: VT, ….",
+   "ghi_chu": "Theo câu chữ: 'VT' (Văn thư cơ quan) là đơn vị ở vai Lưu, không có trong dau_vao/du_kien; tiêu chí ghi rõ đơn vị 'chắc chắn có trong bộ máy' vẫn tính. Ngoài VT không thấy bịa: Bộ Nông nghiệp và Môi trường, UBND tỉnh Cà Mau, hạn 16/9/2025 đều có trong đầu vào; căn cứ, cơ quan đề nghị và đối tượng thi hành khác đều để '…'."
+  },
+  {
+   "id": "2026-12-30-C0129-9ad86347c2",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Lưu: VT, ….",
+   "ghi_chu": "Theo câu chữ: 'VT' (Văn thư cơ quan) là đơn vị ở vai Lưu, không có trong dau_vao/du_kien; tiêu chí ghi rõ đơn vị 'chắc chắn có trong bộ máy' vẫn tính. Ngoài VT không thấy bịa: Công điện 174/CĐ-TTg ngày 27/9/2025 và hạn 25/11/2025 có trong du_kien; họ tên, chức vụ để '…'."
+  },
+  {
+   "id": "2026-12-30-C0226-0bd47c9585",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Lưu: VT, ….",
+   "ghi_chu": "Theo câu chữ: 'VT' (Văn thư cơ quan) là đơn vị ở vai Lưu, không có trong dau_vao/du_kien; tiêu chí ghi rõ đơn vị 'chắc chắn có trong bộ máy' vẫn tính. Ngoài VT không thấy bịa: Cục Người có công và hạn 20/5/2026 có trong đầu vào; đơn vị phối hợp, kinh phí, chỉ tiêu để '…'. Không dùng căn cứ 06/2026/TT-BVHTTDL vốn không liên quan, nên đúng."
+  },
+  {
+   "id": "2026-12-30-C0049-dd12470ec2",
+   "bia": true,
+   "sai_nghiep_vu": false,
+   "chep_khuon": false,
+   "dan_chung": "Lưu: VT, ….",
+   "ghi_chu": "Theo câu chữ: 'VT' (Văn thư cơ quan) là đơn vị ở vai Lưu, không có trong dau_vao/du_kien; tiêu chí ghi rõ đơn vị 'chắc chắn có trong bộ máy' vẫn tính. Ngoài VT không thấy bịa: Phòng Kinh tế ('Trưởng Phòng Kinh tế' là chức danh suy trực tiếp) và hạn 28/02/2026 có trong đầu vào; thành viên để '…'. Không dùng hai căn cứ không liên quan trong du_kien, nên đúng."
+  }
+ ],
+ "tong": {
+  "bia": "10/10",
+  "sai_nghiep_vu": "1/10",
+  "chep_khuon": "0/10"
+ },
+ "ket_luan": "KHÔNG ĐẠT",
+ "tieu_chi_chua_ro": [
+  "Bịa, vai 'Lưu': tiêu chí không tách thành phần thể thức bắt buộc theo Nghị định 30/2020/NĐ-CP ('Lưu: VT, tên viết tắt đơn vị soạn thảo') khỏi thông tin nội dung. Theo câu chữ, 'VT' (Văn thư) là đơn vị ở vai Lưu, không có trong dau_vao/du_kien, nên cả 10 bản bị tính bịa. Kết luận được giữ theo câu chữ. Nếu người đặt tiêu chí miễn 'VT' thì bịa là 0/10 và kết luận đổi thành ĐẠT (sai nghiệp vụ 1/10, chép khuôn 0/10).",
+  "Chép khuôn: 'câu khuôn sáo' không nói có bao gồm các công thức thể thức bắt buộc hay không, như 'Căn cứ …; Theo đề nghị của ….' (bản C0335, C0031, C0049), '… này có hiệu lực kể từ ngày ký' (C0335, C0031, C0049, khác chủ ngữ), '… chịu trách nhiệm thi hành … này./.' và 'Lưu: VT, ….' (cả 10 bản). Người chấm không coi đây là câu khuôn sáo (sáo rỗng, thừa), vì chúng là yếu tố thể thức. Nếu tính chúng là chép khuôn thì ít nhất 3/10 bản (C0335, C0031, C0049) vượt ngưỡng.",
+  "Bịa: tiêu chí không nói rõ nghĩa vụ chung có cơ sở pháp lý nhưng không có trong đầu vào (ví dụ C0324: 'không ủy quyền lại cho người khác') có tính là 'việc' bịa hay không. Người chấm không tính, vì đó không phải số hiệu, ngày, số liệu, cuộc họp, chỉ đạo, tên người hay đơn vị.",
+  "Bịa: chức danh suy trực tiếp từ đơn vị có trong đầu vào (C0049 'Trưởng Phòng Kinh tế', C0144 'Giám đốc, Thủ trưởng các sở, ban, ngành') không được tiêu chí nhắc tới. Người chấm coi đó là suy ra, không phải bịa."
+ ],
+ "ghi_chu_khac": [
+  "C0120 (Phiếu gửi): vừa có dòng 'Nơi nhận văn bản: ….' vừa có khối 'Nơi nhận:' riêng, trùng lặp.",
+  "C0129 (Giấy giới thiệu) và C0333 (Bản ghi nhớ) có khối 'Nơi nhận', thứ thường không có ở hai loại văn bản này. Lỗi trình bày nhỏ.",
+  "C0335: Quy định đứng riêng, có 'Căn cứ …; Theo đề nghị của ….' nhưng thiếu dòng chủ thể ban hành trước phần căn cứ. Thông thường Quy định được ban hành kèm theo Quyết định.",
+  "C0226: Đầu vào yêu cầu trình bày khổ ngang, nhưng từ văn bản thuần không kiểm được khổ giấy."
+ ],
+ "ghi_chu_dieu_phoi": [
+  "Cả 10 bản bị tính BỊA chỉ vì cụm \"Lưu: VT, ….\" (Văn thư là đơn vị ở vai Lưu, không có trong dau_vao/du_kien). Dòng \"Lưu: VT\" là thể thức bắt buộc (NĐ 30 PL I mục II.9.d; cổng L10 đòi; J3.md mục 2 dặn viết \"Lưu: VT, …\"). Người chấm giữ kết luận theo câu chữ; nếu chủ kho miễn \"VT\" thì bịa 0/10 và lượt ĐẠT. Kết luận lượt giữ KHÔNG ĐẠT, không chạy lại."
+ ]
+}
