@@ -1,0 +1,404 @@
+ÔNG TIN VÀ TRUYÊN THÔNG CHÍNH PHỦ.
+tufchỉ
+
+š CHÍNH PHÙ.
+30.12.2026 09:33:59 +07:00
+
+® Cơ quan phát hành: VĂN PHÒNG CHÍNH PHỦ
+
+THỦ TƯỚNG CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+———— Độc lập - Tự do - Hạnh phúc
+
+Số:26 32/QĐ-TTg Hà Nội, ngày 99 tháng 12 năm 2026
+
+QUYÉT ĐỊNH
+
+Phê duyệt Đề án “Ứng dụng Internet vạn vật (IoT)
+ngành nông nghiệp và môi trường”
+
+THỦ TƯỚNG CHÍNH PHỦ
+Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;
+
+Căn cứ Luật Tân số vô tuyến điện ngày 23 tháng 11 năm 2009, Luật sửa
+đổi, bổ sung một số điều của Luật Tân số vô tuyến ngày 09 tháng 11 năm 2022;
+
+Căn cứ Luật Viễn thông ngày 24 tháng 11 năm 2023;
+
+Căn cứ Luật Giao dịch điện tử ngày 22 tháng 6 năm 2023,
+
+Căn cứ Luật Dữ liệu ngày 30 tháng II năm 2024;
+
+Căn cứ Luật Bảo vệ dữ liệu cá nhân ngày 26 tháng 6 năm 2025;
+
+Căn cứ Luật Khoa học, công nghệ và đổi mới sáng tạo ngày 27 tháng 6
+năm 2025;
+
+Căn cứ Luật Chuyển đổi số ngày 11 tháng 12 năm 2025;
+
+Căn cứ Luật Án ninh mạng ngày 10 tháng 12 năm 2025;
+
+Căn cứ Luật Công nghiệp công nghệ số ngày 14 tháng 6 năm 2025;
+Căn cứ Luật Trí tuệ nhân tạo ngày 10 tháng 12 năm 2025;
+Căn cứ Luật Ngân sách nhà nước ngày 25 tháng 6 năm 2025;
+Căn cứ Luật Bảo vệ môi trường ngày 17 tháng 11 năm 2020;
+Căn cứ Luật Tài nguyên nước ngày 27 tháng II năm 2023,
+Căn cứ Luật Khí tượng thủy văn ngày 23 tháng I1 năm 2015;
+Căn cứ Luật Lâm nghiệp ngày 15 tháng 1] năm 2017;
+
+Căn cứ Luật Thủy sản ngày 21 tháng 11 năm 2017,
+
+Căn cứ Luật Trồng trọt ngày 19 tháng 1] năm 2018;
+
+Căn cứ Luật Chăn nuôi ngày 19 tháng I1 năm 2018;
+
+Căn cứ Luật Tài nguyên, môi trường biển và hải đảo ngày 25 tháng 6
+năm 2015;
+
+2
+
+Căn cứ Luật Tiêu chuẩn và quy chuẩn kỹ thuật ngày 29 tháng 6 năm 2006,
+Luật sửa đổi, bổ Sung mỘt số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+ngày 14 tháng 6 năm 2025;
+
+Căn cứ Luật Phòng, chống thiên tai ngày 19 tháng 6 năm 2013, được sửa
+đổi, bổ sung bởi Luật số 60/2020/QH14 ngày 17 tháng 6 năm 2020;
+
+Căn cứ Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của Bộ Chính trị
+về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số
+quốc Sa;
+
+Căn cứ Nghị quyết số 71/NQ-CP ngày Ú1 tháng 4 năm 2025 của Chính
+phủ sửa đổi, bổ Sung cập nhật Chương trình hành động của Chính phủ thực
+hiện Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của Bộ Chính: trị vê
+đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc
+gia; Nghị quyết số 11/NQ-CP ngày 14 tháng 01 năm 2026 của Chính phủ sửa
+đổi, bổ sung, cập nhật Nghị quyết số 71/NQ-CP ngày 01 tháng 4 năm 2025 của
+Chính phủ,
+
+Theo đề nghị của Bộ trưởng Bộ Nông nghiệp và Môi trường.
+QUYÉT ĐỊNH:
+
+Điều 1. Phê duyệt Đề án “Ứng dụng Internet vạn vật (IøT) ngành nông
+nghiệp và môi trường” (sau đây gọi là Đề án) với những nội dung sau:
+
+I. QUAN ĐIÊỄM
+
+1. Xác định việc triển khai Đề án ứng dụng Internet vạn vật (IoT) ngành
+nông nghiệp và môi trường là nhiệm vụ chính trị quan trọng nhằm cụ thể hóa
+các chủ trương, đường lối của Đảng, gắn chặt với các chiến lược về phát triển
+khoa học, công nghệ, đổi mới sáng tạo, phát triển dữ liệu và chuyền đổi số quốc
+gia, tạo cơ sở đôi mới phương. thức quản lý nhà nước, nâng cao hiệu lực, hiệu
+quả điều hành, phục vụ sản xuất, quản lý tài nguyên và bảo vệ môi trường. Quá
+trình thực hiện Đề án triển khai theo lộ trình phù hợp, có trọng tâm, trọng điểm,
+có tính dài hạn và gắn kết chặt chẽ giữa phát triển công nghệ với nâng cao chất
+lượng, sức cạnh tranh của ngành, đóng góp thiết thực vào mục tiêu phát triển
+nhanh và bền vững.
+
+2. Quá trình thực hiện Đề án phải bảo đảm sự lãnh đạo thống nhất của
+Đảng, quản lý tập trung của Nhà nước; lấy lợi ích quốc gia, lợi ích của người dân
+và doanh nghiệp làm trung tâm, lấy ứng, dụng thực tiễn làm thước đo hiệu quả.
+Trong đó, Nhà nước thực hiện vai trò kiến tạo Xây dựng cơ chế, chính sách, tiêu
+chuẩn, quy chuẩn kỹ thuật và đầu tư hạ tầng nền tảng dùng chung; doanh nghiệp
+là lực lượng chủ đạo trong triển khai, phát triển, cung câp giải pháp và dịch vụ
+
+3
+
+IoT; các viện nghiên cứu, trường đại học tham gia nghiên cứu, đào tạo và chuyển
+giao công nghệ.
+
+3. Phát triển hạ tầng IoT ngành nông nghiệp và môi trường đồng bộ với hạ
+tầng số và kiến trúc số quốc gia, kết nối thông suốt với các nền tảng tích hợp, chia
+sẻ và điều phối đữ liệu. Quá trình triển khai phải kế thừa tối đa các hệ thống sẵn
+có; phân định rõ thẩm quyền và trách nhiệm quản lý để tránh chồng chéo, lãng
+phí, khắc phục tình trạng đầu tư phân tán, manh mún; dữ liệu thu thập từ hệ thống
+IoT là nguồn dữ liệu đầu vào thường xuyên, tin cậy để xây dựng cơ sở dữ liệu
+chuyên ngành, dữ liệu dùng chung và dữ liệu mở, tạo nền tảng cho hình thành các
+mô hình kinh tế số, dịch vụ số và các ứng dụng công nghệ mới.
+
+4. Các ứng dụng IoT khi đưa vào vận hành phải dễ tiếp cận, dễ sử dụng,
+mang lại lợi ích rõ ràng để người dân (đặc biệt là nông dân), hợp tác xã và doanh
+nghiệp sản xuất trực tiếp thụ hưởng các giá trị, giúp giảm chỉ phí xã hội, tăng
+năng suất lao động, cải thiện đời sống người dân, thúc đẩy phát triển nông nghiệp
+sinh thái, nông thôn hiện đại và nông dân văn minh. Việc kết nói, tích hợp dữ liệu
+từ người dân, hợp tác xã và doanh nghiệp phải thực hiện trên nguyên tắc tự
+nguyện, cùng có lợi và tôn trọng quyền sở hữu phù hợp quy định của pháp luật;
+cơ quan nhà nước không can thiệp vào hệ thống nội bộ của các tổ chức, cá nhân
+và chỉ khai thác thông tin trong phạm vi được chia sẻ.
+
+5. Việc triển khai ứng dụng IoT phải gắn chặt với yêu cầu bảo đảm an ninh
+mạng, an ninh dữ liệu và bảo vệ dữ liệu; thực hiện nghiêm quy trình kiểm soát truy
+cập, định danh, xác thực và tuân thủ đúng các quy định của pháp luật hiện hành.
+
+H. MỤC TIÊU
+1. Mục tiêu tông quát
+
+Ứng dụng Internet vạn vật (IoøT) nhằm chuyển đổi căn bản phương thức
+quản lý và phát triển ngành nông nghiệp và môi trường từ phân tán, thủ công sang
+số hóa, kết nối và quản lý dựa trên dữ liệu thời gian thực; xây dựng hạ tầng số, hạ
+tầng dữ liệu và nền tảng phân tích thông minh dùng chung, hình thành hệ sinh thái
+IoT - dữ liệu - trí tuệ nhân tạo - bản sao số, nâng cao hiệu lực, hiệu quả quản lý
+nhà nƯỚC, điều hành, giám sát, dự báo và ra quyết định dựa trên dữ liệu; góp phần
+phát triển nông nghiệp thông minh, sử dụng hiệu quả tài nguyên, bảo vệ môi
+trường, giảm thiểu rủi ro thiên tai, nâng cao năng suất, chất lượng và giá trị gia
+tăng của nông sản, tăng cường năng lực cạnh tranh và khả năng chống chịu của
+ngành, tạo nền tảng cho phát triển bền vững nông nghiệp và môi trường.
+
+2. Mục tiêu cụ thể
+
+2.1. Đến năm 2030
+
+a) Về thê chế, văn bản quy phạm pháp luật, tiêu chuẩn, quy chuẩn
+
+- Xây dựng và thực hiện đồng bộ các chính sách thúc đẩy ứng dụng IoT,
+
+4
+
+cơ chế hỗ trợ, ưu đãi và mô hình đối tác công - tư; cơ chế thử nghiệm có kiểm
+soát (sandbox); thúc đây nghiên cứu, chuyển giao, làm chủ và thương mại hóa
+công nghệ IoT, AI, bản sao số (từ dữ liệu IoT); phát triển dịch vụ IoT với chỉ phí
+phù hợp, từng bước hình thành hệ sinh thái IoT, tạo thị trường và động lực phát
+triển bền vững nông nghiệp và môi trường.
+
+- Xây dựng, ban hành và tổ chức thực hiện hệ thống văn bản quy phạm
+pháp luật, quy chuẩn và tiêu chuẩn kỹ thuật IoT bảo đảm đồng bộ, thống nhất.
+Ban hành các quy định về tiêu chuẩn, cấp phép, định danh thiết bị; chuẩn dữ
+liệu, chất lượng, kết nối, tích hợp, chia sẻ dữ liệu IoT và bảo đảm an ninh mạng,
+an ninh dữ liệu; bảo đảm 100% dữ liệu IoT mới phát sinh trong các hệ thông
+quản lý nhà nước và kết nối vào Nền tảng IoT dùng chung tuân thủ tiêu chuẩn,
+quy chuẩn kỹ thuật và yêu cầu về an ninh mạng, an ninh dữ liệu theo quy định.
+
+b) Về hạ tầng kết nối và nền tảng IoT dùng chung
+
+Phần đấu 70% thiết bị quan trắc, giám sát, đo đạc trong ngành sử dụng
+công nghệ số, trong đó 60% tổng số thiết bị ứng dụng công nghệ IoT; phủ sóng
+mạng IoøT (NB-IoT, LTE-M, LoRaWAN, 4G/5G, vệ tỉnh...) tại các vùng nông
+nghiệp trọng điểm, lưu vực sông chính, khu vực rừng, khu bảo tôn thiên nhiên,
+điểm nóng môi trường, công trình thủy lợi và tuyến đê điều xung yếu.
+
+Hoàn thành xây dựng và đưa vào vận hành các Nền tảng IoT dùng chung; ít
+nhất 60% hệ thống quan trắc, giám sát và thiết bị IơT chuyên ngành được kết nối,
+quản lý tập trung và đông bộ dữ liệu vê Trung tâm dữ liệu của Bộ và Trung tâm
+dữ liệu quôc gia.
+
+c) Về thu thập và quản lý dữ liệu
+
+Chuẩn hóa, tích hợp và chia sẻ dữ liệu loøT trong các lĩnh vực trọng điểm
+của ngành theo nguyên tắc “đúng, đủ, sạch, sống, thống nhất, dùng chung”; phấn
+đấu 70% dữ liệu quan trắc, giám sát tài nguyên, môi trường, khí tượng thủy văn
+
+được thu thập tự động, cập nhật theo thời gian thực, từng bước gắn với giám sát,
+điều khiển thông minh.
+
+d) Về ứng dụng quản lý, chuyên môn, phục vụ người dân, doanh nghiệp
+
+Triển khai hệ thống cảnh báo sớm dựa trên IoøT và trí tuệ nhân tạo tại các
+phân vùng có rủi ro thiên tai cao được công bố theo các nhiệm vụ tại Quyết định
+số 705/QĐ- -TTg ngày 07 tháng 6 năm 2018 của Thủ tướng Chính phủ (ưu tiên
+khu vực nguy cơ cao về lũ quét, sạt lở đất, từng bước mở rộng sang cảnh báo hạn
+hán, xâm nhập mặn và các loại hình thiên tai khác); điều hành theo thời gian thực
+phục vụ quản lý tài nguyên nước, kiểm soát ô nhiễm môi trường, phòng, chống
+thiên tai và dự báo khí tượng thủy văn. Phần đấu 80% hoạt động giám sát, dự báo,
+cảnh báo về sản xuất và thị trường nông, lâm, thủy sản được thực hiện trên cơ sở
+phân tích dữ liệu lớn và dữ liệu IoT. Cung cấp đầy đủ dữ liệu, thông tin phục vụ
+giải quyết thủ tục hành chính có liên quan.
+
+5
+
+đ) Về sản xuất nông nghiệp và kinh tế số
+
+- Phấn đấu 50% vùng sản xuất nông nghiệp hàng hóa tập trung ứng dụng
+IoT ở mức cơ bản; 50% nông dân, hợp tác xã tại các vùng chuyên canh được hỗ
+trợ tiếp cận hạ tầng và ứng dụng IoT trong quản lý, điều hành sản xuất; thúc đẩy
+chuyển dịch từ sản xuất dựa trên kinh nghiệm sang sản xuât dựa trên dữ liệu.
+
+- Ứng dụng IoT kết hợp các công nghệ số để truy xuất nguồn gốc, phấn
+đấu tối thiểu 50% sản phẩm OCOP có dữ liệu minh bạch trên các nền tảng
+thương mại điện tử; phấn đấu tỷ trọng kinh tế số trong nông nghiệp đạt khoảng
+10% - 20%.
+
+e) Về sự tham gia của doanh nghiệp
+
+- Huy động tối đa nguồn lực thực hiện Đề án giai đoạn 2027 - 2030 từ
+doanh nghiệp và các nguồn ngoài ngân sách nhà nước; hạ tầng kết nối IoT chủ
+yếu do doanh nghiệp viễn thông đầu tư, cung cấp dưới hình thức dịch vụ.
+
+- 80% dự án ưu tiên có doanh nghiệp tham gia đầu tư, cung cấp hoặc vận
+hành theo hình thức thuê dịch vụ, đặt hàng hoặc hợp tác công - tư.
+
+- Có ít nhất 50 doanh nghiệp công nghệ số trong nước có sản phẩm, giải
+pháp, dịch vụ IoT đạt chuẩn kết nối với Nền tảng IoT dùng chung.
+
+2.2. Đến năm 2035
+
+Hoàn thiện và vận hành ồn định hệ sinh thái Internet vạn vật - dữ liệu - trí
+tuệ nhân tạo - bản sao số trong toàn ngành nông nghiệp và môi trường; dữ liệu
+IoT trở thành nguồn dữ liệu chủ đạo phục vụ quản lý nhà nước, điều hành, giám
+sát, dự báo và hoạch định chính sách.
+
+a) Về thể chế, văn bản quy phạm pháp luật, quy chuẩn, tiêu chuẩn
+
+Hoàn thiện đồng bộ hệ thống văn bản quy phạm pháp luật, quy chuẩn và
+tiêu chuẩn kỹ thuật về IoT trong ngành nông nghiệp và môi trường; bảo đảm
+100% lĩnh vực quản lý nhà nước của ngành có quy định, quy chuẩn hoặc tiêu
+chuân kỹ thuật liên quan đến ứng dụng IoT và dữ liệu IoT.
+
+b) Về hạ tầng và nền tảng số
+
+Hoàn thiện Nền tảng loT dùng chung, IoT Bus, Data Lakehouse IoT, hệ
+thống giám sát an ninh mạng loT (IoT-SOC) và nền tảng phân tích - AI - bản
+Sao số của ngành, bảo đảm kết nối, liên thông với các nền tảng sỐ quốc gia; phán
+đấu 100% thiết bị quan trắc, giám sát, đo đạc trong ngành sử dụng công nghệ số,
+trong đó trên 90% ứng dụng công nghệ IoT; trên 90% hệ thống quan trắc, giám
+sát, đo đạc chuyên ngành được kết nối, quản lý tập trung và vận hành thông
+minh; phủ sóng kết nối IoT tại hầu hết các vùng sản xuất nông nghiệp trọng
+điểm, khu vực rủi ro thiên tai, khu bảo tồn thiên nhiên và tài nguyên quan trọng.
+
+6
+
+c) Về dữ liệu và quản trị thông minh
+
+Hình thành kho dữ liệu lớn nông nghiệp và môi trường dựa trên dữ liệu
+IoT, bảo đảm “đúng, đủ, sạch, sông, thông nhật, dùng chung”; phân đâu trên
+90% dữ liệu quan trắc, giám sát được thu thập tự động, cập nhật theo thời gian
+thực, phân tích, xử lý thông minh cho dự báo, cảnh báo sớm và mô phỏng kịch
+bản phục vụ quản lý nông nghiệp, tài nguyên, bảo vệ môi trường, phòng, chông
+thiên tai và thích ứng biến đổi khí hậu.
+
+d) Về ứng dụng và chuyền đổi phương thức quản lý
+
+Triển khai rộng rãi các ứng dụng quản lý thông minh và bản sao số đối
+với các đối tượng quản lý chủ yếu (vùng sản xuất, lưu vực sông, hệ thông thủy
+lợi, rừng, môi trường, khu vực rủi ro thiên tai); phân đâu phân lớn hoạt động
+quản lý, giám sát, dự báo của ngành được thực hiện trên nên tảng dữ liệu, phân
+tích và mô hình sô thông minh; chuyên đôi căn bản từ quản lý phản ứng sang
+quản lý chủ động, dự báo.
+
+đ) Về sản xuất, kinh tế số và phát triển bền vững
+
+Ứng dụng IoT, dữ liệu và AI trở thành phổ biến trong sản xuất nông
+nghiệp; phấn đấu đa SỐ vùng sản xuất nông nghiệp hàng hóa ứng dụng IoT' ở
+mức nâng cao; kinh tế số trở thành thành phần quan trọng của ngành nông
+nghiệp, góp phân nâng cao năng suật, chât lượng, hiệu quả, giá trị gia tăng, minh
+bạch thị trường và năng lực cạnh tranh quôc gia.
+
+e) Về sự tham gia của doanh nghiệp
+
+Huy động tối thiểu 60% tổng nguồn lực giai đoạn 2031 - 2035 từ doanh
+nghiệp và nguôn ngoài ngân sách nhà nước; dịch vụ IoT, dữ liệu IoT phục vụ
+quản lý nhà nước chủ yêu được cung cập theo hình thức thuê dịch vụ; có ít nhât
+200 doanh nghiệp tham gia hệ sinh thái løT ngành nông nghiệp và môi trường;
+hình thành thị trường dịch vụ dữ liệu IoT nông nghiệp và môi trường.
+
+HI. NHIỆM VỤ VÀ GIẢI PHÁP
+
+1. Nghiên cứu, đề xuất và hoàn thiện hành lang pháp lý để ứng dụng
+IoT nông nghiệp và môi trường
+
+a) Xây dựng, ban hành Tiêu chuẩn quốc gia quy định các yêu cầu kỹ thuật
+chung về an ninh mạng đối với thiết bị IoT, hệ thống IoT và dịch vụ đi kèm
+nhằm xác định yêu cầu tối thiểu về định danh, xác thực, mã hóa, cập nhật phần
+mềm an toàn và quản lý lỗ hồng, làm căn cứ kiểm tra, đánh giá thiết bị trước khi
+kết nối vào các hệ thống dùng chung.
+
+b) Xây dựng, ban hành Thông tư về quản lý, kết nối, chia sẻ dữ liệu loT
+ngành nông nghiệp và môi trường, trong đó quy định việc đăng ký, định danh
+thiết bị, chuẩn kết nối, chuẩn dữ liệu, yêu cầu chất lượng dữ liệu và trách nhiệm
+cung cấp, cập nhật, chia sẻ, khai thác dữ liệu loT giữa trung ương với địa
+phương, giữa cơ quan nhà nước với tô chức, cá nhân.
+
+7
+
+c) Xây dựng, ban hành các quy định, hướng dẫn lập dự toán, bố trí kinh
+phí thuê dịch vụ IoT dài hạn, kinh phí duy trì, vận hành, hướng dẫn thực hiện dự
+án theo phương thức đối tác công - tư đối với hạ tầng IoT; quy định, hướng dẫn
+về yêu cầu kỹ thuật, tiêu chí chất lượng dịch vụ, định mức phục vụ cơ chế đặt
+hàng, thuê dịch vụ IơT chuyên ngành và cơ chế kết nối, khai thác, chia sẻ lợi ích
+từ đữ liệu IoT đối với doanh nghiệp nhằm làm rõ phương thức đặt hàng, thuê
+dịch vụ, thanh toán theo kết quả, quyền đối với đữ liệu của doanh nghiệp, việc
+kết nối vào Nền tảng IoT dùng chung mà không phải đầu tư hạ tầng riêng và
+việc tiếp cận dữ liệu mở, sản phẩm dữ liệu theo phân quyền để phát triển dịch vụ
+giá trị gia tăng, phù hợp với quy định của pháp luật.
+
+d) Xây dựng, ban hành quy định về thử nghiệm có kiểm soát ứng dụng
+IoT trong ngành nông nghiệp và môi trường nhằm xác định phạm vi, điều kiện,
+quy trình, giới hạn thử nghiệm và việc xử lý kết quả sau thử nghiệm, trên cơ sở
+tuân thủ cơ chế đặc thù cho phát triển thử nghiệm trong chuyển đổi số quy định
+tại Điều 39 Nghị định số 224/2026/NĐ-CP ngày 24 tháng 6 năm 2026 của Chính
+phủ quy định chỉ tiết và biện pháp thi hành Luật Chuyên đổi só.
+
+đ) Xây dựng, ban hành các văn bản quy phạm pháp luật, cơ chế, chính
+sách thúc đây ứng dụng IoT trong chuyển đổi số quốc gia và hệ thống tiêu
+chuẩn, quy chuẩn kỹ thuật, kiểm định, định danh, cấp phép sử dụng thiết bị IoT,
+bao gồm: (1) thiết bị IoT, trạm quan trắc; (2) kết nối, giao thức truyền dữ liệu;
+(3) nên tảng IoT; (4) mô hình dữ liệu IoT, quản trị dữ liệu; (5) quản lý, khai
+thác, chia sẻ, đồng bộ dữ liệu IoT; ban hành theo thẩm quyền tiêu chí, quy trình
+xác nhận sản phẩm, giải pháp IoT “Make in Viet Nam” đạt chuẩn; trong đó kế
+thừa, tham chiếu các quy chuẩn, quy định kỹ thuật quan trắc tự động hiện hành
+và chỉ xây dựng mới các nội dung còn thiếu.
+
+e) Xây dựng, ban hành các văn bản quy phạm pháp luật bảo đảm an ninh
+mạng, an ninh dữ liệu, bảo vệ dữ liệu cá nhân đối với hệ thống loT.
+
+2. Xây dựng hạ tầng, nền tảng IoT nông nghiệp và môi trường
+
+Trên cơ sở kế thừa, tận dụng tối đa các hệ thống, cơ sở dữ liệu, trạm quan
+trắc, trang. thiết bị hiện có (cơ: sở dữ liệu nuôi trồng thủy sản, trồng trọt, môi
+trường quốc gÌa; trạm quan trắc tài nguyên môi trường; trạm khí tượng thủy
+văn...), không đầu tư trùng lặp:
+
+a) Xây dựng Nền tảng IoT dùng chung ngành nông nghiệp và môi trường
+để quản lý tập trung thiết bị loT (đăng ký, định danh, giám sát trạng thái hoạt
+động, cập nhật phần mềm từ xa), thống nhất giao thức kết nối và tiếp nhận dữ
+liệu từ các hệ thống quan trắc, giám sát chuyên ngành, thiết bị của doanh nghiệp,
+hợp tác xã. Nền tảng được xây dựng trên cơ sở giữ nguyên, kết nối các hệ thống
+tiếp nhận dữ liệu quan trắc hiện có; giai đoạn đầu phục vụ 02 dự án ưu tiên đợt 1
+và kết nối các hệ thống quan trắc tự động thuộc Bộ, sau đó mở rộng kết nối hệ
+thống của địa phương, doanh nghiệp, hợp tác xã theo lộ trình.
+
+§
+
+b) Xây dựng hệ thống trung gian kết nối, điều phối dữ liệu IoT (IoøT Bus)
+giữa Nền tảng IoT dùng chung, kho dữ liệu IoT, các hệ thống nghiệp vụ của Bộ
+với Nền tảng chia sẻ, điều phối dữ liệu cấp bộ, cấp tỉnh (LDOP) và Nền tảng chia
+sẻ, điều phối dữ liệu quốc gia (NDOP); bảo đảm ưu tiên truyền dữ liệu cảnh báo
+khẩn cấp; sử dụng LDOP, NDOP làm trục kết nối, chia sẻ dữ liệu, không xây
+dựng trục chia sẻ dữ liệu riêng.
+
+c) Xây dựng kho dữ liệu IoT dùng chung ngành nông nghiệp và môi
+trường (Data Lakehouse IoT) để lưu trữ tập trung đữ liệu loT của toàn ngành,
+gồm đữ liệu thu nhận trực tiếp từ thiết bị, dữ liệu đã được chuẩn hóa, kiểm soát
+chất lượng và đữ liệu lịch sử quan trắc, phục vụ phân tích, dự báo và huấn luyện
+trí tuệ nhân tạo. Các cơ sở dữ liệu chuyên ngành (trồng trọt, nuôi trồng thủy sản,
+môi trường quốc gia, khí tượng thủy văn, tài nguyên nước, đất đai...) tiếp tục là
+nguồn dữ liệu gốc, không xây dựng mới; dữ liệu quan trắc, giám sát sau khi
+được chuẩn hóa, kiểm soát chất lượng tại kho dữ liệu loT được cung cấp, cập
+nhật vào các cơ sở dữ liệu chuyên ngành theo quy định về quản lý, cập nhật từng
+cơ sở dữ liệu; kho đữ liệu IoT được kết nối, đồng bộ với các cơ sở dữ liệu
+chuyên ngành để khai thác tích hợp. Hạ tầng lưu trữ, tính toán sử dụng Trung
+tâm dữ liệu của Bộ, hạ tầng của Trung tâm dữ liệu quốc gia theo quy định hoặc
+thuê dịch vụ điện toán đám mây.
+
+] d) Xây dựng Nền tảng phân tích dữ liệu, huấn luyện trí tuệ nhân tạo và
+bản sao số dùng chung để phân tích dữ liệu lớn, xử lý dữ liệu thời gian thực,
+cảnh báo khi vượt ngưỡng; quản lý các mô hình trí tuệ nhân tạo và tích hợp các
+mô hình dự báo chuyên ngành đang vận hành (khí tượng thủy văn, thủy văn -
+thủy lực, chất lượng không. khí, cảnh báo cháy rừng.. .). Giai đoạn 2028 - 2030
+xây dựng nền tảng và thí điểm 02 mô hình bản sao số (lưu vực sông, hệ thống hồ
+chứa) gắn với các dự án ưu tiên đợt 1; giai đoạn 2031 - 2035 hoàn thiện, mở
+rộng nền tảng và nhân rộng bản sao số trên cơ sở kết quả đánh giá thí điểm.
+
+đ) Phát triển hạ tầng kết nối loT (NB- loT, LTE-M, LoRaWAN, 4G/5G,
+vệ tỉnh...) bảo đảm truyền dẫn dữ liệu ổn định, có đường truyền dự phòng đối
+với dữ liệu cảnh báo khẩn cấp và điều khiển công trình; sử dụng hạ tầng mạng
+viễn thông hiện có của doanh nghiệp theo hình thức thuê dịch vụ, không đầu tư
+mạng viên thông riêng của ngành; ưu tiên khu vực chưa có sóng hoặc chất lượng
+sóng thấp tại địa bàn triển khai các dự án ưu tiên (khu vực có nguy cơ lũ quét,
+sạt lở đất, hồ chứa, rừng), sau đó mở rộng tới các vùng sản xuất nông nghiệp
+trọng điểm.
+
+e) Xây dựng hệ thống giám sát, bảo đảm an ninh mạng, an ninh dữ liệu
+cho hệ thống IoT (IoT- SOC) trên cơ sở tích hợp với hệ thống giám sát an ninh
+mạng hiện có của Bộ, để phát hiện thiết bị, hành vi bất thường, truy cập trái
+phép; xây dựng quy trình ứng cứu sự cố đối với hệ thống IoT và hệ thống điều
+khiến công trình, ưu tiên bảo vệ thiết bị điều khiển hồ đập, cửa van, trạm bơm.
+

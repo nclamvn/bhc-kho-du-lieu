@@ -1,0 +1,390 @@
+'YÊN THÔNG CHÍNH PHÙ
+
+ko ơ PHÒNG CHÍNH PHÙ. Ký bởi: BỘ TÀI CHÍNH
+lời 0.12.2026 10:04:35 +07:00 đỤ Đ họ0 ký: 29/12/2026 16:02:26
+BỘ TÀI CHÍNH CỘNG HOÀ XÃ HỘI C¡¿u xvxIÏA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Số: 186/2026/TT-BTC Hà Nội, ngày 25 tháng 12 năm 2026
+THÔNG TƯ
+
+Hướng dẫn hoạt động kinh doanh xổ số tự chọn số điện toán
+và xô số kỹ thuật số biết kết quả ngay
+
+Căn cứ Nghị định số 30/2007/NĐ-CP về kinh doanh xổ số được sửa đi,
+bồ sung bởi Nghị định só 78/2012/NĐ-CP và Nghị định số 151/2018/NĐ-CP;
+
+Căn cứ Nghị định só 376/2026/NĐ-CP quy định chức năng, nhiệm vụ,
+quyên hạn và cơ cấu tổ chức của Bộ Tài chính;
+Theo đề nghị của Vụ trưởng Vụ Các định chế tài chính;
+
+Bộ trưởng Bộ Tài chính ban hành Thông tư hướng dẫn hoạt động kinh
+doanh xổ số tự chọn số điện toán và xổ số kỹ thuật số biết kết quả ngay.
+
+Chương I
+QUY ĐỊNH CHUNG
+
+Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
+
+1. Thông tư này hướng dẫn hoạt động kinh doanh các sản phẩm xổ số tự
+chọn số điện toán và xổ số kỹ thuật só biết kết quả ngay trên phạm vi lãnh thổ
+nước Cộng hòa xã hội chủ nghĩa Việt Nam.
+
+2. Thông tư này áp dụng đối với:
+
+a) Công ty kinh doanh xổ số tự chọn số điện toán được thành lập và hoạt
+động hợp pháp tại Việt Nam (sau đây gọi tắt là công ty xổ số điện toán);
+
+b) Đối tượng tham gia dự thưởng xổ số tự chọn số điện toán, xổ số kỹ
+thuật số biết kết quả ngay;
+
+c) Đại lý xổ số;
+
+d) Các cơ quan, tổ chức, cá nhân có liên quan đến hoạt động kinh doanh
+và quản lý hoạt động kinh doanh xổ số tự chọn số điện toán, xổ số kỹ thuật số
+biết kết quả ngay.
+
+2
+
+3. Thông tư này không áp dụng đối với hoạt động kinh doanh xổ số tự
+chọn số điện toán của Công ty trách nhiệm hữu hạn một thành viên Xổ số kiến
+thiết Thủ Đô.
+
+Điều 2. Giải thích từ ngữ
+
+Trong Thông tư này, các từ ngữ sau đây được hiểu như sau:
+
+1. “Xổ số tự chọn số điện toán” là loại hình xổ số được phát hành thông
+qua thiết bị đầu cuối, điện thoại có định, điện thoại di động hoặc internet, cho
+phép người tham gia dự thưởng thực hiện lựa chọn một hoặc một số con số để
+tham gia dự thưởng theo Thẻ lệ tham gia dự thưởng đối với từng loại hình sản
+phẩm do công ty xổ số điện toán công bó.
+
+2. “Xổ số kỹ thuật số biết kết quả ngay” là loại hình sản phẩm xổ số được
+phát hành thông qua Internet, dưới hình thức tập hợp ngẫu nhiên của một hoặc ít
+nhất hai (02) trong các loại hình biểu tượng, dấu hiệu, chữ cái, chữ số. Kết quả
+trúng thưởng được xác định trước bằng hệ thống tạo kết quả ngẫu nhiên. Người
+tham gia dự thưởng biết kết quả ngay sau khi xác nhận tham gia dự thưởng theo
+quy định tại Thể lệ tham gia dự thưởng do công ty xổ số điện toán công bó.
+
+3. “Giá trị tham gia dự thưởng” là số tiền người tham gia dự thưởng bỏ ra
+để tham gia dự thưởng sản phẩm xổ số tự chọn số điện toán và xổ số kỹ thuật số
+biết kết quả ngay theo quy định của Thẻ lệ tham gia dự thưởng.
+
+4. “Xổ số tự chọn số theo ma trận” là loại hình xổ số người tham gia dự
+thưởng được lựa chọn một hoặc một số con số nhất định trong ma trận số tự nhiên
+để tham gia dự thưởng.
+
+5. “Xổ số tự chọn số theo dãy số” là loại hình xổ số người tham gia dự
+thưởng được lựa chọn một hoặc một số con số nhất định trong dãy số tự nhiên để
+tham gia dự thưởng.
+
+6. “Xổ số tự chọn số quay số nhanh” là loại hình xổ số người tham gia dự
+thưởng được lựa chọn một hoặc một số con số nhất định trong tập hợp các con số
+để tham gia dự thưởng; thời gian giữa các kỳ mở thưởng liên tiếp trong cùng một
+(01) ngày được quy định trong Thể lệ tham gia dự thưởng.
+
+7. “Vé xổ số dưới dạng chứng chỉ” là vé xô số được phát hành thông qua các
+thiết bị đầu cuối để giao cho người tham gia dự thưởng khi tham gia dự thưởng.
+
+8. “Vé xổ số dưới dạng điện tử” là tập tin dưới dạng ký hiệu kỹ thuật só,
+âm thanh hoặc thông tin khác ghi nhận việc tham gia dự thưởng của người tham
+gia dự thưởng đối với xổ số tự chọn số điện toán thông qua phương thức phân
+
+3
+
+phối điện thoại có định, điện thoại di động, internet hoặc đối với xổ số kỹ thuật
+số biết kết quả ngay thông qua phương thức phân phối internet theo quy định tại
+Thông tư này.
+
+9. “Tài khoản tham gia dự thưởng” là tài khoản của người tham gia dự
+thưởng đề tham gia dự thưởng theo phương thức phân phối thông qua điện thoại
+cố định, điện thoại di động và internet theo quy định tại Thông tư này.
+
+10. “Tỷ lệ trả thưởng kế hoạch” là tỷ lệ phần trăm (%) giữa tông giá trị
+các hạng giải thưởng trên tổng giá trị vé số dự kiến phát hành trong từng đợt mở
+thưởng đối với sản phẩm xổ số tự chọn số điện toán hoặc tỷ lệ phần trăm (%)
+giữa tổng giá trị giải thưởng dự kiến trên tổng giá trị vé số dự kiến phát hành đối
+với sản phẩm xổ số kỹ thuật số biết kết quả ngay.
+
+11. “Phương thức trả thưởng có định” là phương thức trả thưởng mà giá trị
+giải thưởng trả cho người tham gia dự thưởng được ấn định trước bằng một số
+tiền cụ thể hoặc được ấn định trước bằng một số lần (tính theo phương pháp nhân
+số học) so với số tiền mà người tham gia dự thưởng đã tham gia dự thưởng.
+
+12. “Phương thức trả thưởng biến đổi theo doanh thu” là phương thức trả
+thưởng mà giá trị giải thưởng trả cho người tham gia dự thưởng tính theo tỷ lệ
+phần trăm (%) trên doanh thu bán vé thực tế trong từng đợt phát hành.
+
+13. “Máy chủ” là hệ thống thiết bị điện tử sử dụng để quản lý, xử lý và
+lưu trữ thông tin tham gia dự thưởng của người tham gia dự thưởng.
+
+14. “Thiết bị đầu cuối” là thiết bị điện tử có định hoặc di động đề ghi nhận
+các con số tham gia dự thưởng, in vé cho người tham gia dự thưởng xổ số tự
+chọn số điện toán và kiểm tra vé trúng thưởng do công ty xổ số điện toán trực
+tiếp vận hành hoặc giao cho các đại lý xổ số vận hành.
+
+Chương II
+
+SẢN PHẢM XỎ SÓ, ĐÓI TƯỢNG THAM GIA DỰ THƯỞNG VÀ THÊ
+LỆ THAM GIA DỰ THƯỞNG
+
+Điều 3. Sản phẩm xỗ số
+1. Sản phẩm xổ số tự chọn số điện toán gồm các nhóm sản phâm sau đây:
+a) Xổ số tự chọn số theo ma trận;
+
+b) Xổ số tự chọn số theo dãy SỐ;
+
+ụì
+
+c) Xổ số tự chọn số quay số nhanh;
+
+d) Sản phẩm xổ số tự chọn số điện toán khác.
+
+2. Sản phẩm xổ số kỹ thuật số biết kết quả ngay gồm các nhóm sản phâm
+sau đây:
+
+a) Xổ số kỹ thuật số biết kết quả ngay phát hành dưới hình thức tập hợp
+ngẫu nhiên của một (01) trong các loại hình biểu tượng, dấu hiệu, chữ cái;
+
+b) Xổ số kỹ thuật số biết kết quả ngay phát hành dưới hình thức tập hợp
+ngẫu nhiên của ít nhất hai (02) trong các loại hình biểu tượng, dấu hiệu, chữ cái,
+chữ số;
+
+c) Sản phẩm xổ số kỹ thuật số biết kết quả ngay khác.
+
+3. Căn cứ nhóm sản phẩm quy định tại khoản 1, 2 Điều này, công ty xổ số
+điện toán xây dựng Thẻ lệ tham gia dự thưởng đối với từng sản phẩm xổ số theo
+quy định tại Điều 6 Thông tư này.
+
+Điều 4. Đối tượng tham gia dự thưởng
+
+1. Đối tượng tham gia dự thưởng xổ số phải đáp ứng đầy đủ các tiêu
+chuẩn sau:
+
+a) Là công dân Việt Nam ở trong nước hoặc người Việt Nam định cư ở
+nước ngoài nhập cảnh hợp pháp vào Việt Nam hoặc người nước ngoài nhập
+cảnh hợp pháp vào Việt Nam;
+
+b) Là người từ đủ 18 tuổi trở lên;
+
+c) Là người có năng lực hành vi dân sự đầy đủ theo quy định của pháp
+luật Việt Nam, trừ trường hợp điều ước quốc tế mà Việt Nam là thành viên có
+quy định khác.
+
+2. Quyền hạn của người tham gia dự thưởng:
+
+a) Được công ty xổ số điện toán trả thưởng đầy đủ khi trúng thưởng theo
+quy định tại Thẻ lệ tham gia dự thưởng;
+
+b) Được yêu cầu công ty xổ số điện toán giữ bí mật về thông tin trúng
+thưởng và nhận thưởng;
+
+c) Được hưởng các quyền lợi hợp pháp khác theo quy định tại Thể lệ
+tham gia dự thưởng.
+
+3. Trách nhiệm của người tham gia dự thưởng:
+
+a) Tuân thủ Thể lệ tham gia dự thưởng và các quy định có liên quan tại
+
+Thông tư này;
+
+b) Thực hiện đầy đủ nghĩa vụ thuế theo quy định của pháp luật;
+
+c) Đối với sản phẩm xổ số tự chọn số điện toán ngoài việc thực hiện trách
+nhiệm quy định tại điểm a khoản này, khi trúng thưởng người tham gia dự
+thưởng phải xuất trình vé xổ số trúng thưởng và các giấy tờ chứng minh thuộc
+đối tượng tham gia dự thưởng theo quy định tại khoản 1 Điều này để làm thủ tục
+lĩnh thưởng.
+
+Điều 5. Giá trị tham gia dự thưởng
+
+1. Giá trị cho một (01) lần tham gia dự thưởng đối với từng sản phẩm xổ
+số tự chọn số điện toán tối đa là 10.000 đồng (mười nghìn đồng). Giá trị một
+(01) lần tham gia dự thưởng cụ thể do công ty xổ số điện toán quyết định và quy
+định tại Thê lệ tham gia dự thưởng.
+
+2. Giá trị cho một (01) lần tham gia dự thưởng đối với từng sản phẩm xô số
+kỹ thuật số biết kết quả ngay là bội số nguyên của 10.000 đồng (mười nghìn đồng).
+Giá trị một (01) lần tham gia dự thưởng cụ thể do công ty xổ số điện toán quyết
+định và quy định tại Thẻ lệ tham gia dự thưởng.
+
+3. Giá trị tham gia dự thưởng tối đa trong một (01) ngày đối với mỗi tài
+khoản tham gia dự thưởng do công ty xô số điện toán xây dựng, báo cáo Bộ Tài
+chính cho ý kiến trước khi triển khai thực hiện.
+
+Điều 6. Thể lệ tham gia dự thưởng
+
+1. Công ty xổ số điện toán có trách nhiệm xây dựng Thẻ lệ tham gia dự
+thưởng đối với từng sản phẩm xô số tuân thủ quy định tại Thông tư này, bao gồm
+các nội dung chủ yếu sau:
+
+a) Tên sản phẩm;
+
+b) Tên công ty phát hành;
+
+c) Đối tượng tham gia dự thưởng;
+
+d) Cách thức tham gia dự thưởng;
+
+đ) Giá trị cho một (01) lần tham gia dự thưởng và giá trị tham gia dự
+thưởng tối đa trong một (01) ngày đối với mỗi tài khoản tham gia dự thưởng;
+
+e) Cách xác định kết quả trúng thưởng;
+
+ø) Số lượng giải thưởng, tỷ lệ trả thưởng kế hoạch và cơ cấu giải thưởng;
+
+h) Phương thức trả thưởng;
+
+6
+
+¡) Phương thức phân phối vé xô số;
+
+k) Lịch quay số mở thưởng đối với sản phẩm xổ số tự chọn số điện toán;
+đợt phát hành đối với sản phẩm xổ số kỹ thuật số biết kết quả ngay;
+
+l) Thời gian phát hành vé xổ số;
+
+m) Điều kiện lĩnh thưởng đối với các vé xổ số trúng thưởng;
+
+n) Hình thức trả thưởng cho người trúng thưởng;
+
+o) Các trường hợp hoàn trả tiền mua vé xô số;
+
+p) Phương thức xử lý các vấn đề tranh chấp;
+
+q) Thời hạn thanh toán giải thưởng cho người tham gia trúng thưởng;
+r) Trách nhiệm, quyền lợi của người tham gia dự thưởng;
+
+s) Trách nhiệm, quyền hạn của công ty xổ số điện toán;
+
+t) Những khuyến cáo đối với người tham gia dự thưởng để kiểm soát mức
+độ tham gia dự thưởng.
+
+2. Trước khi phát hành sản phẩm xổ só, công ty xổ số điện toán phải công
+bố công khai Thẻ lệ tham gia dự thưởng. Việc công bố công khai Thể lệ tham
+gia dự thưởng được thực hiện qua hình thức sau:
+
+a) Niêm yết công khai tại trụ sở chính, chỉ nhánh và các văn phòng đại
+diện, cửa hàng (nếu có) của công ty xổ số điện toán, các đại lý xô số, điểm bán
+vé xổ số tự chọn số điện toán;
+
+b) Đăng trên trang thông tin điện tử của công ty xổ số điện toán;
+c) Phát tờ rơi cho đại lý và người tham gia dự thưởng.
+Điều 7. Tỷ lệ trả thưởng kế hoạch và cơ cấu giải thưởng
+
+1. Tỷ lệ trả thưởng kế hoạch đối với từng sản phẩm do công ty xổ số điện toán
+xây dựng nhưng không vượt quá 60% trên tổng giá trị vé xổ số dự kiến phát hành.
+
+2. Công ty xổ số điện toán có trách nhiệm xây dựng tỷ lệ trả thưởng kế
+hoạch, số lượng giải thưởng và cơ cấu giải thưởng phù hợp với từng sản phẩm
+xổ số và quy định cụ thẻ tại Thẻ lệ tham gia dự thưởng.
+
+Điều 8. Phương thức trả thưởng
+
+1. Phương thức trả thưởng bao gồm:
+
+a) Phương thức trả thưởng có định;
+
+b) Phương thức trả thưởng biến đổi theo doanh thu;
+
+7
+
+c) Kết hợp cả hai phương thức trả thưởng quy định tại điểm a và điểm b
+khoản này.
+
+2. Căn cứ các phương thức trả thưởng quy định tại khoản 1 Điều này,
+công ty xổ số điện toán lựa chọn phương thức trả thưởng phù hợp cho từng sản
+phẩm xổ số và quy định cụ thể tại Thể lệ tham gia dự thưởng.
+
+Chương IH
+PHÁT HÀNH VÀ PHÂN PHÓI VÉ XÓ SÓ
+
+Điều 9. Phương thức phân phối và địa bàn phát hành vé xổ số
+
+1. Vé xổ số được phân phối theo các phương thức sau:
+
+a) Bán trực tiếp cho khách hàng thông qua thiết bị đầu cuối;
+
+b) Thông qua điện thoại có định và điện thoại di động;
+
+c) Thông qua internet. Phương thức phân phối này chỉ được thực hiện sau
+khi được Bộ Tài chính chấp thuận.
+
+2. Công ty xổ số điện toán được phát hành vé xổ số tự chọn số điện toán và
+xô số kỹ thuật số biết kết quả ngay trên phạm vi cả nước.
+
+Điều 10. Thời gian phát hành vé xổ số
+
+1. Đối với xổ số tự chọn số điện toán:
+
+a) Vé xổ số tự chọn số điện toán được phát hành hàng ngày, trừ các
+trường hợp đặc biệt theo thông báo của công ty xổ số điện toán. Công ty xổ số
+điện toán có trách nhiệm công bố công khai thời gian không phát hành vé xổ số tự
+chọn số điện toán chậm nhất là năm (05) ngày làm việc trước ngày không phát
+hành theo hình thức quy định tại điểm a và điểm b khoản 2 Điều 6 Thông tư này.
+
+b) Việc phát hành vé xổ số tự chọn số điện toán của công ty xổ số điện
+toán phải kết thúc chậm nhất là mười lăm (15) phút trước thời điểm bắt đầu quay
+số mở thưởng theo quy định tại khoản 2 Điều 15 Thông tư này. Riêng đối với
+sản phẩm xổ số tự chọn số quay số nhanh, việc phát hành vé phải kết thúc trước
+thời điểm bắt đầu quay số mở thưởng, thời gian phát hành vé tối đa không quá
+18 giờ một ngày và kết thúc không chậm hơn 24 giờ của ngày phát hành.
+
+2. Vé xổ số kỹ thuật số biết kết quả ngay được phát hành hàng ngày, tối đa
+không quá 18 giờ một ngày. Khung giờ phát hành vé xổ số kỹ thuật số biết kết quả
+
+§
+
+ngay do công ty xô số điện toán quy định cụ thẻ tại Thể lệ tham gia dự thưởng.
+
+Điều 11. Vé xô số
+
+1. Vé xổ số tự chọn số điện toán được phát hành dưới dạng chứng chỉ
+hoặc dữ liệu điện tử, phụ thuộc vào phương thức phân phối vé xổ số quy định tại
+Điều 9 Thông tư này.
+
+a) Trường hợp phát hành dưới dạng chứng chỉ phải có các nội dung cơ
+bản sau đây:
+
+- Tên công ty phát hành;
+
+- Tên sản phẩm xô số tự chọn số điện toán;
+
+- Số dự thưởng;
+
+- Giá trị tham gia dự thưởng;
+
+- Ngày, giờ phát hành vé;
+
+- Ngày mở thưởng, thời hạn lĩnh thưởng;
+
+- Ký hiệu của đại lý bán vé hoặc thiết bị đầu cuối;
+
+- Số ký hiệu, bảng mã nhận dạng vé để chống làm giả;
+
+- Các thông tin khác theo yêu cầu quản lý của công ty xổ số điện toán phù
+hợp với quy định của pháp luật.
+
+b) Trường hợp phát hành dưới dạng dữ liệu điện tử phải có các nội dung
+cơ bản sau đây:
+
+- Tên công ty phát hành;
+
+- Tên sản phẩm xổ số tự chọn số điện toán;
+
+- Số dự thưởng;
+
+- Giá trị tham gia dự thưởng;
+
+- Ngày, giờ phát hành vé;
+
+- Ngày mở thưởng, thời hạn lĩnh thưởng;
+
+- Mã số tài khoản tham gia dự thưởng của khách hàng.
+
+2. Vé xổ số kỹ thuật số biết kết quả ngay phát hành thông qua Internet
+dưới dạng dữ liệu điện tử phải có các nội dung cơ bản sau đây:
+
+a) Tên công ty phát hành;
+b) Tên/Mã sản phẩm;
+
