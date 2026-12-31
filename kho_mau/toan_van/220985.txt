@@ -1,0 +1,677 @@
+             Người ký: CỤC THÔNG TIN VÀ TRUYỀN THÔNG CHÍNH PHỦ
+             Email: [EMAIL]
+             Cơ quan: VĂN PHÒNG CHÍNH PHỦ
+             Thời gian ký: 31.12.2026 10:06:54 +07:00
+
+
+
+
+    BỘ CÔNG THƯƠNG                                     CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+              ___________
+                                                             Độc lập - Tự do - Hạnh phúc
+                                                                     ________________________________________
+
+ Số:    88        /2026/TT-BCT                                   Hà Nội, ngày 30 tháng 12 năm 2026
+
+
+                                                           THÔNG TƯ
+Ban hành Quy chuẩn kỹ thuật quốc gia về trang thiết bị, phụ trợ và phương
+ tiện sử dụng trong pha chế, tồn trữ và vận chuyển etanol nhiên liệu, xăng
+                          E10 tại kho xăng dầu
+                                                      __________________________
+
+
+
+
+      Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 được
+sửa đổi, bổ sung một số điều bởi Luật số 87/2025/QH15;
+       Căn cứ Luật Tiêu chuẩn và Quy chuẩn kỹ thuật số 68/2006/QH11 được sửa
+đổi, bổ sung bởi Luật số 35/2018/QH14 và Luật số 70/2025/QH15;
+      Căn cứ Nghị định số 22/2026/NĐ-CP ngày 16 tháng 01 năm 2026 của Chính
+phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật
+Tiêu chuẩn và Quy chuẩn kỹ thuật;
+      Căn cứ Nghị định số 351/2026/NĐ-CP ngày 11 tháng 9 năm 2026 của Chính
+phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương;
+       Theo đề nghị của Cục trưởng Cục Năng lượng - Dầu khí;
+       Bộ trưởng Bộ Công Thương ban hành Thông tư ban hành Quy chuẩn kỹ
+thuật quốc gia về trang thiết bị, phụ trợ và phương tiện sử dụng trong pha chế, tồn
+trữ và vận chuyển etanol nhiên liệu, xăng E10 tại kho xăng dầu.
+       Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về
+trang thiết bị, phụ trợ và phương tiện sử dụng trong pha chế, tồn trữ và vận chuyển
+etanol nhiên liệu, xăng E10 tại kho xăng dầu.
+       Ký hiệu: QCVN 03:2026/BCT.
+       Điều 2. Điều khoản thi hành
+       1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2027.
+      2. Thông tư này thay thế Thông tư số 51/2014/TT-BCT ngày 15 tháng 12
+năm 2014 của Bộ trưởng Bộ Công Thương ban hành Quy chuẩn kỹ thuật quốc gia
+về trang thiết bị, phụ trợ và phương tiện sử dụng trong pha chế, tồn trữ và vận
+chuyển etanol nhiên liệu, xăng sinh học E10 tại kho xăng dầu.
+       Điều 3. Điều khoản chuyển tiếp
+       1. Trang thiết bị, phụ trợ và phương tiện đã được đưa vào sử dụng trong pha
+chế, tồn trữ và vận chuyển etanol nhiên liệu, xăng E10 tại kho xăng dầu theo quy
+định của pháp luật trước ngày Thông tư này có hiệu lực thi hành mà chưa đáp ứng
+yêu cầu kỹ thuật của Quy chuẩn kỹ thuật quốc gia ban hành kèm theo Thông tư
+                                                  2
+
+
+này được tiếp tục sử dụng trong thời gian chuyển tiếp nhưng phải bảo đảm an toàn
+và chất lượng nhiên liệu trong quá trình vận hành.
+       Tổ chức, cá nhân quản lý, sở hữu, vận hành trang thiết bị, phụ trợ và phương
+tiện nêu trên có trách nhiệm thực hiện việc lắp đặt mới, cải tạo, nâng cấp hoặc thay
+thế để đáp ứng yêu cầu kỹ thuật của Quy chuẩn trong thời hạn 18 tháng kể từ ngày
+Thông tư này có hiệu lực thi hành.
+      2. Trang thiết bị, phụ trợ và phương tiện sử dụng trong pha chế, tồn trữ và
+vận chuyển etanol nhiên liệu, xăng E10 tại kho xăng dầu đang được thi công, lắp
+đặt hoặc đã được ký hợp đồng mua sắm trước ngày Thông tư này có hiệu lực thi
+hành được tiếp tục triển khai thực hiện theo quy định của pháp luật. Trường hợp
+chưa đáp ứng yêu cầu kỹ thuật của Quy chuẩn kỹ thuật quốc gia ban hành kèm theo
+Thông tư này thì thực hiện theo quy định tại khoản 1 Điều này.
+      Điều 4. Tổ chức thực hiện
+      Chánh Văn phòng Bộ, Cục trưởng Cục Năng lượng - Dầu khí, Ủy ban nhân
+dân các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các cơ quan, tổ chức
+và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.
+Nơi nhận:                                                            KT. BỘ TRƯỞNG
+- Ban Bí thư Trung ương Đảng;                                         THỨ TRƯỞNG
+- Thủ tướng Chính phủ; các Phó Thủ tướng Chính phủ;
+- Văn phòng Trung ương Đảng và các Ban của Đảng;
+- Văn phòng Tổng Bí thư;                                                     Ký bởi: VĂN PHÒNG
+                                                                             Email:
+- Văn phòng Chủ tịch nước;                                                   [EMAIL]
+- Văn phòng Quốc hội;                                                        Cơ quan: BỘ CÔNG
+- Văn phòng Chính phủ;                                                       THƯƠNG
+- Hội đồng dân tộc và các Ủy ban Quốc hội;                                   Ngày ký: 30-12-2026
+                                                                             09:33:03 +07:00
+- Các Bộ, Cơ quan ngang Bộ, Cơ quan thuộc Chính phủ;
+- Tòa án nhân dân tối cao;
+- Viện Kiểm sát nhân dân tối cao;
+- Kiểm toán Nhà nước;                                                Nguyễn Việt Sơn
+- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;
+- HĐND, UBND các tỉnh, thành phố;
+- Các lãnh đạo Bộ Công Thương;
+- Cục Kiểm tra văn bản và Tổ chức thi hành pháp luật - Bộ Tư pháp;
+- Cục Kiểm soát thủ tục hành chính - Bộ Tư pháp;
+- Sở Công Thương các tỉnh, thành phố trực thuộc Trung ương;
+- Các đơn vị thuộc Bộ Công Thương;
+- Cổng thông tin điện tử Chính phủ;
+- Cổng thông tin điện tử Bộ Công Thương;
+- Công báo;
+- Lưu: VT, NLDK.
+              CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+
+
+
+                         QCVN 03:2026/BCT
+
+
+              QUY CHUẨN KỸ THUẬT QUỐC GIA
+        VỀ TRANG THIẾT BỊ, PHỤ TRỢ VÀ PHƯƠNG TIỆN
+  SỬ DỤNG TRONG PHA CHẾ, TỒN TRỮ VÀ VẬN CHUYỂN ETANOL
+          NHIÊN LIỆU, XĂNG E10 TẠI KHO XĂNG DẦU
+
+
+National technical regulation on equipment, auxiliaries and means used
+    for blending, storage and transportation of fuel ethanol and E10
+                     gasoline at petroleum terminals
+
+
+
+
+                            HÀ NỘI – 2026
+                                    2
+
+
+
+     Lời nói đầu
+
+
+     QCVN 03:2026/BCT thay thế QCVN 03:2014/BCT.
+
+
+
+
+     QCVN 03:2026/BCT do Tổ soạn thảo Quy chuẩn kỹ thuật quốc gia
+về trang thiết bị, phụ trợ và phương tiện sử dụng trong pha chế, tồn trữ và
+vận chuyển etanol nhiên liệu, xăng E10 tại kho xăng dầu biên soạn, Cục
+Năng lượng - Dầu khí trình duyệt, Bộ Khoa học và Công nghệ có ý kiến và
+được Bộ trưởng Bộ Công Thương ban hành kèm theo Thông tư số
+…../2026/TT-BCT ngày … tháng … năm 2026.
+
+
+
+
+                                    2
+                                                      3QCVN 03:2026/BCT
+
+
+ QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ TRANG THIẾT BỊ, PHỤ TRỢ
+ VÀ PHƯƠNG TIỆN SỬ DỤNG TRONG PHA CHẾ, TỒN TRỮ VÀ VẬN
+  CHUYỂN ETANOL NHIÊN LIỆU, XĂNG E10 TẠI KHO XĂNG DẦU
+ National technical regulation on equipment, auxiliaries and means used
+for blending, storage and transportation of fuel ethanol and E10 gasoline
+                          at petroleum terminals
+
+
+                          1. QUY ĐỊNH CHUNG
+     1.1. Phạm vi điều chỉnh
+      Quy chuẩn này quy định các yêu cầu kỹ thuật đối với các trang thiết
+bị, phụ trợ và phương tiện sử dụng trong pha chế, tồn trữ và vận chuyển
+etanol nhiên liệu, xăng E10 tại các kho xăng dầu.
+     1.2. Đối tượng áp dụng
+     Quy chuẩn này áp dụng đối với:
+      - Các tổ chức, cá nhân quản lý, sở hữu, vận hành trang thiết bị, phụ
+trợ và phương tiện sử dụng trong pha chế, tồn trữ và vận chuyển etanol
+nhiên liệu, xăng E10 tại các kho xăng dầu trên lãnh thổ nước Cộng hòa xã
+hội chủ nghĩa Việt Nam.
+      - Các tổ chức, cá nhân sản xuất, nhập khẩu hoặc phân phối các trang
+thiết bị, phụ trợ và phương tiện sử dụng trong pha chế, tồn trữ và vận
+chuyển etanol nhiên liệu, xăng E10 tại các kho xăng dầu trên lãnh thổ nước
+Cộng hòa xã hội chủ nghĩa Việt Nam.
+     1.3. Giải thích từ ngữ
+      1.3.1. Etanol nhiên liệu là etanol được sử dụng làm nhiên liệu để pha
+trộn xăng, bao gồm etanol nhiên liệu biến tính và etanol nhiên liệu không
+biến tính theo quy định tại QCVN 01:2022/BKHCN và Sửa đổi 01:2026
+QCVN 01:2022/BKHCN.
+     1.3.2. Xăng E10 là hỗn hợp của xăng không chì và etanol nhiên liệu,
+có hàm lượng etanol từ 8,0 % đến 10,0 % theo thể tích, ký hiệu là E10.
+
+
+                        2. QUY ĐỊNH KỸ THUẬT
+     2.1. Tài liệu viện dẫn
+     - QCVN 01:2022/BKHCN Quy chuẩn kỹ thuật quốc gia về xăng, nhiên
+liệu điêzen và nhiên liệu sinh học và Sửa đổi 01:2026 QCVN
+01:2022/BKHCN ban hành kèm theo Thông tư số 19/2026/TT-BKHCN
+ngày 30 tháng 4 năm 2026.
+
+                                    3
+                                                        4QCVN 03:2026/BCT
+
+
+       - ĐLVN 272:2015 Xi téc đường sắt - Quy trình thử nghiệm.
+       - TCVN 11389:2016 Phương tiện giao thông đường sắt - Toa xe xi
+téc - Yêu cầu chế tạo và thử nghiệm.
+     2.2. Quy định về các trang thiết bị, phụ trợ, phương tiện sử dụng
+trong pha chế, tồn trữ và vận chuyển etanol nhiên liệu
+       2.2.1. Quy định về vật liệu
+      2.2.1.1. Vật liệu chế tạo các bộ phận của trang thiết bị, phụ trợ và
+phương tiện tiếp xúc trực tiếp với etanol nhiên liệu phải bảo đảm tính tương
+thích với etanol nhiên liệu trong điều kiện sử dụng dự kiến; không bị ăn
+mòn hoá học, hòa tan, trương nở, nứt, biến dạng hoặc suy giảm tính năng
+đến mức ảnh hưởng đến độ bền, độ kín của trang thiết bị, phụ trợ và
+phương tiện, an toàn trong quá trình vận hành và chất lượng nhiên liệu.
+     2.2.1.2. Các vật liệu quy định tại Bảng 1 được sử dụng để chế tạo
+các bộ phận tiếp xúc trực tiếp với etanol nhiên liệu trong phạm vi, điều kiện
+sử dụng và đáp ứng các yêu cầu kỹ thuật tương ứng.
+      2.2.1.3. Vật liệu không được liệt kê tại Bảng 1 chỉ được sử dụng để chế
+tạo các bộ phận tiếp xúc trực tiếp với etanol nhiên liệu khi có tài liệu chứng
+minh tính tương thích của vật liệu với etanol nhiên liệu trong điều kiện sử
+dụng dự kiến. Tài liệu chứng minh gồm một hoặc một số tài liệu sau:
+     a) Tài liệu kỹ thuật hoặc văn bản xác nhận của nhà sản xuất về tính
+tương thích của vật liệu hoặc thiết bị với etanol nhiên liệu trong điều kiện
+sử dụng dự kiến;
+       b) Tiêu chuẩn kỹ thuật cho phép sử dụng vật liệu tương ứng;
+      c) Chứng nhận, báo cáo thử nghiệm hoặc kết quả đánh giá kỹ thuật do
+tổ chức có năng lực phù hợp thực hiện hoặc cấp theo quy định của pháp luật.
+       2.2.1.4. Tổ chức, cá nhân quản lý, sở hữu, vận hành trang thiết bị,
+phụ trợ và phương tiện có trách nhiệm lưu giữ, bảo đảm khả năng truy xuất
+tài liệu chứng minh tính tương thích của vật liệu trong suốt thời gian sử
+dụng để phục vụ công tác kiểm tra, thanh tra và hậu kiểm.
+ Bảng 1. Vật liệu sử dụng để chế tạo các bộ phận tiếp xúc trực tiếp
+                        với etanol nhiên liệu
+ Stt    Nhóm vật liệu     Vật liệu được sử dụng          Phạm vi sử dụng
+  1       Kim loại       Nhôm và hợp kim nhôm          Chỉ sử dụng để chế tạo
+                                                       các bộ phận không
+                                                       thường xuyên tiếp xúc
+                                                       với etanol nhiên liệu
+
+
+                                      4
+                                                          5QCVN 03:2026/BCT
+
+
+ Stt    Nhóm vật liệu      Vật liệu được sử dụng           Phạm vi sử dụng
+                          Đồng thiếc
+                          Thép thường
+                          Thép không gỉ
+  2       Vật liệu có     Cao su tự nhiên
+         tính đàn hồi     Cao su fluoroelastomer        Sử dụng cho gioăng và
+                                                        phớt làm kín
+                          Cao su fluorosilicone         Sử dụng cho các chi
+                                                        tiết làm kín
+                          Cao su polychloroprene        Sử dụng cho ống mềm
+                                                        và gioăng
+                          Cao su polysulfide
+  3        Nhựa và        Polyoxymethylene
+           Polyme         Nylon
+                          Polyethylene
+                          Polypropylene
+                          Nitrile
+                          Polytetrafluoroethylene
+  4       Vật liệu        Nhựa gia cường sợi thủy
+         composite        tinh
+      Ghi chú: Đối với vật liệu không quy định cụ thể phạm vi sử dụng tại
+bảng này, việc sử dụng phải phù hợp với đặc tính kỹ thuật của vật liệu, mục
+đích sử dụng, điều kiện thiết kế, vận hành và yêu cầu về tính tương thích
+quy định tại Quy chuẩn này.
+       2.2.2. Bể chứa
+       2.2.2.1. Quy định về loại bể chứa
+       a) Etanol nhiên liệu được tồn trữ trong các loại bể chứa sau:
+       - Bể trụ đứng loại mái cố định (fixed roof);
+       - Bể trụ đứng loại mái nổi bên trong (internal floating roof);
+       - Bể trụ nằm ngang.
+      b) Bể trụ nằm ngang sử dụng để tồn trữ etanol nhiên liệu phải được
+lắp đặt nổi trên mặt đất.
+
+
+                                       5
+                                                      6QCVN 03:2026/BCT
+
+
+     2.2.2.2. Phao nổi
+      Các bộ phận của phao nổi và hệ thống làm kín tiếp xúc trực tiếp với
+etanol nhiên liệu phải được chế tạo bằng vật liệu tương thích với etanol
+nhiên liệu theo quy định tại Mục 2.2.1 của Quy chuẩn này. Hệ thống làm kín
+phải bảo đảm chức năng làm kín trong điều kiện vận hành theo thiết kế.
+     2.2.2.3. Van thở
+     a) Bể chứa etanol nhiên liệu phải được lắp đặt van thở áp lực - chân
+không có thông số kỹ thuật phù hợp với điều kiện thiết kế và chế độ vận
+hành của bể.
+       b) Phải có trang thiết bị, giải pháp để hạn chế nước mưa, nước
+ngưng tụ và hơi ẩm xâm nhập vào bể qua hệ thống van thở, bảo đảm phù
+hợp với điều kiện thiết kế, vận hành, yêu cầu an toàn và yêu cầu duy trì
+chất lượng etanol nhiên liệu. Giải pháp áp dụng phải được thể hiện trong
+tài liệu kỹ thuật hoặc quy trình vận hành, bảo trì của hệ thống.
+      c) Van thở và các thiết bị phụ trợ phải được kiểm tra, bảo dưỡng định
+kỳ theo hướng dẫn của nhà sản xuất và quy trình vận hành, bảo trì của hệ
+thống, bảo đảm hoạt động đúng yêu cầu kỹ thuật. Việc áp dụng biện pháp
+kiểm soát hơi ẩm không được làm cản trở hoạt động hoặc làm thay đổi
+thông số làm việc của van thở ngoài giới hạn thiết kế.
+     2.2.2.4. Bảo vệ chống ăn mòn đáy bể chứa
+      a) Đáy bể chứa etanol nhiên liệu phải có biện pháp bảo vệ chống ăn
+mòn phù hợp với vật liệu chế tạo đáy bể, điều kiện tiếp xúc với nhiên liệu
+và điều kiện vận hành.
+     b) Đối với lớp phủ bảo vệ, vật liệu phủ phải tương thích với etanol
+nhiên liệu trong điều kiện sử dụng, có khả năng chịu tác động dung môi
+của etanol và bảo đảm chức năng bảo vệ chống ăn mòn vật liệu chế tạo
+đáy bể. Tính tương thích phải được chứng minh bằng tài liệu kỹ thuật, xác
+nhận của nhà sản xuất hoặc kết quả đánh giá phù hợp.
+      c) Đối với bể trụ nằm ngang, không bắt buộc sử dụng lớp phủ bảo vệ
+bề mặt bên trong bể. Trường hợp không sử dụng lớp phủ bảo vệ, vật liệu
+chế tạo bể phải đáp ứng quy định về vật liệu tiếp xúc với etanol nhiên liệu
+tại Mục 2.2.1 của Quy chuẩn này.
+     2.2.3. Đường ống công nghệ sử dụng cho etanol nhiên liệu
+     2.2.3.1. Bộ lọc, lưới lọc trên đường ống
+       Sử dụng lưới lọc có kích cỡ lỗ ≤ 500 micromet (µm) cho bộ lọc ở vị
+trí cuối cùng trước họng xuất etanol nhiên liệu vào phương tiện vận chuyển.
+     2.2.3.2. Chất bịt kín
+
+                                    6
+                                                          7QCVN 03:2026/BCT
+
+
+       Chất bịt kín, băng bịt kín mối nối đường ống phải được chế tạo bằng
+vật liệu tương thích với etanol nhiên liệu theo quy định tại Mục 2.2.1 của
+Quy chuẩn này.
+      2.2.3.3. Đệm làm kín
+     Đệm làm kín sử dụng tại các mối nối của đường ống công nghệ vận
+chuyển etanol nhiên liệu phải được chế tạo bằng vật liệu tương thích với
+etanol nhiên liệu theo quy định tại Mục 2.2.1 của Quy chuẩn này.
+      2.2.4. Quy định về phương tiện vận chuyển etanol nhiên liệu
+      2.2.4.1. Đường bộ
+       Ô tô xi téc vận chuyển etanol nhiên liệu có kết cấu hệ thống nhập sản
+phẩm bằng đường van đáy (bottom loading) hoặc bằng đường nắp đỉnh
+(top loading). Hệ thống nhập, xuất phải bảo đảm độ kín và an toàn trong
+quá trình vận hành.
+      Đối với ô tô xi téc có kết cấu hệ thống nhập sản phẩm bằng đường
+nắp đỉnh phải áp dụng giải pháp kỹ thuật nhằm hạn chế bay hơi etanol
+nhiên liệu trong quá trình nhập, được thể hiện trong tài liệu thiết kế, tài liệu
+kỹ thuật của hệ thống hoặc tài liệu của nhà sản xuất và đáp ứng các điều
+kiện sau đây:
+     a) Đệm làm kín nắp ngăn xi téc phải bảo đảm độ kín, không bị nứt,
+gãy hoặc biến dạng ảnh hưởng đến chức năng làm kín;
+      b) Van thở trên nắp ngăn xi téc phải hoạt động đúng yêu cầu kỹ thuật.
+      2.2.4.2. Đường sắt
+       Xi téc trên toa xe vận chuyển etanol nhiên liệu phải đáp ứng các yêu
+cầu tương ứng quy định tại ĐLVN 272:2015 Xi téc đường sắt – Quy trình
+thử nghiệm và TCVN 11389:2016 Phương tiện giao thông đường sắt – Toa
+xe xi téc – Yêu cầu chế tạo và thử nghiệm.
+      2.2.4.3. Đường thủy
+      Khoang chứa của tàu, sà lan vận chuyển etanol nhiên liệu phải được
+chế tạo bằng thép không gỉ không sơn lót hoặc thép thường có lớp phủ
+bảo vệ bên trong tương thích với etanol nhiên liệu. Trường hợp sử dụng
+lớp phủ bảo vệ, lớp phủ phải bảo đảm chức năng chống ăn mòn trong điều
+kiện sử dụng dự kiến. Tính tương thích của lớp phủ phải được chứng minh
+theo quy định tại Mục 2.2.1 của Quy chuẩn này.
+      2.2.4.4. Đường ống
+     a) Đường ống vận chuyển etanol nhiên liệu có thể được lắp đặt trên
+mặt đất hoặc đặt ngầm dưới mặt đất. Vật liệu chế tạo đường ống phải
+
+
+                                       7
+                                                        8QCVN 03:2026/BCT
+
+
+tương thích với etanol nhiên liệu và phù hợp với điều kiện vận hành dự
+kiến. Việc xác định tính tương thích của vật liệu thực hiện theo quy định tại
+Mục 2.2.1 của Quy chuẩn này.
+     b) Đường ống hiện hữu, trước khi chuyển đổi sang vận chuyển etanol
+nhiên liệu, phải đáp ứng các yêu cầu sau đây:
+     - Được kiểm tra, đánh giá tính tương thích của vật liệu chế tạo đường
+ống và các bộ phận tiếp xúc trực tiếp với etanol nhiên liệu;
+      - Được làm sạch cặn bùn, tạp chất, nhiên liệu tồn dư và loại bỏ nước
+bên trong đường ống;
+     - Được kiểm tra độ kín, xử lý các vị trí rò rỉ và khắc phục các vị trí có
+nguy cơ nước xâm nhập;
+      - Hoàn thành việc kiểm tra, khắc phục và bảo đảm đường ống đáp
+ứng yêu cầu kỹ thuật trước khi đưa vào vận chuyển etanol nhiên liệu. Kết
+quả kiểm tra, đánh giá và khắc phục phải được lập thành hồ sơ, lưu giữ
+theo quy định tại Mục 3.1 của Quy chuẩn này.
+      c) Đường ống đặt ngầm phải có biện pháp bảo vệ chống ăn mòn phù
+hợp với vật liệu chế tạo và điều kiện lắp đặt; có biện pháp kiểm tra độ kín,
+phát hiện rò rỉ và ngăn ngừa nước xâm nhập. Trước khi đưa vào sử dụng,
+đường ống phải được kiểm tra độ kín; các vị trí rò rỉ và khiếm khuyết có nguy
+cơ gây rò rỉ hoặc nước xâm nhập phải được khắc phục. Trong quá trình vận
+hành, đường ống phải được kiểm tra, bảo dưỡng theo quy trình vận hành,
+bảo trì của hệ thống. Kết quả kiểm tra, bảo dưỡng và khắc phục phải được
+lập thành hồ sơ, lưu giữ theo quy định tại Mục 3.1 của Quy chuẩn này.
+     2.3. Quy định về trang thiết bị, phụ trợ và phương tiện sử dụng
+trong pha chế, tồn trữ và vận chuyển xăng E10
+      2.3.1. Quy định về vật liệu
+      2.3.1.1. Vật liệu chế tạo các bộ phận của trang thiết bị, phụ trợ và
+phương tiện tiếp xúc trực tiếp với xăng E10 phải bảo đảm tính tương thích
+với xăng E10 trong điều kiện sử dụng dự kiến; không bị ăn mòn hoá học,
+hòa tan, trương nở, nứt, biến dạng hoặc suy giảm tính năng đến mức ảnh
+hưởng đến độ bền, độ kín của trang thiết bị, phụ trợ và phương tiện, an
+toàn trong quá trình vận hành và chất lượng nhiên liệu.
+     2.3.1.2. Các vật liệu quy định tại Bảng 2 được sử dụng để chế tạo
+các bộ phận tiếp xúc trực tiếp với xăng E10 theo phạm vi, điều kiện sử
+dụng và đáp ứng các yêu cầu kỹ thuật tương ứng.
+      2.3.1.3. Vật liệu không được liệt kê tại Bảng 2 chỉ được sử dụng để
+chế tạo các bộ phận tiếp xúc trực tiếp với xăng E10 khi có tài liệu chứng
+
+
+                                      8
+                                                      9QCVN 03:2026/BCT
+
+
+minh tính tương thích của vật liệu với xăng E10 trong điều kiện sử dụng dự
+kiến. Tài liệu chứng minh gồm một hoặc một số tài liệu sau:
+      a) Tài liệu kỹ thuật hoặc văn bản xác nhận của nhà sản xuất về tính
+tương thích của vật liệu hoặc thiết bị với xăng E10 trong điều kiện sử dụng
+dự kiến;
+       b) Tiêu chuẩn kỹ thuật cho phép sử dụng vật liệu tương ứng;
+      c) Chứng nhận, báo cáo thử nghiệm hoặc kết quả đánh giá kỹ thuật do
+tổ chức có năng lực phù hợp thực hiện hoặc cấp theo quy định của pháp luật.
+       2.3.1.4. Tổ chức, cá nhân quản lý, sở hữu, vận hành trang thiết bị,
+phụ trợ và phương tiện có trách nhiệm lưu giữ, bảo đảm khả năng truy xuất
+tài liệu chứng minh tính tương thích của vật liệu trong suốt thời gian sử
+dụng để phục vụ công tác kiểm tra, thanh tra và hậu kiểm.
+ Bảng 2. Danh mục vật liệu sử dụng cho các bộ phận tiếp xúc trực
+                        tiếp với xăng E10
+         Nhóm vật
+ Stt                     Vật liệu được sử dụng          Phạm vi sử dụng
+           liệu
+  1      Kim loại     Nhôm và hợp kim nhôm
+                      Đồng thiếc
+                      Thép thường
+                      Thép không gỉ
+  2      Vật liệu có Cao su fluorosilicone
+        tính đàn hồi Cao su fluoroelastomer
+
+                      Cao su polysulfide
+  3                   Polyethylene
+                      Polypropylene
+         Nhựa và
+         Polyme       Polyoxymethylene
+                                                      Sử dụng cho các chi
+                      Polytetrafluoroethylene
+                                                      tiết làm kín
+  4      Vật liệu
+                      Nhựa gia cường sợi thủy tinh
+        composite
+      Ghi chú: Đối với vật liệu không quy định cụ thể phạm vi sử dụng tại
+bảng này, việc sử dụng phải phù hợp với đặc tính kỹ thuật của vật liệu, mục
+đích sử dụng, điều kiện thiết kế, vận hành và yêu cầu về tính tương thích
+quy định tại Quy chuẩn này.
+
+                                      9
+                                                       10QCVN 03:2026/BCT
+
+
+      2.3.2. Bể chứa
+      2.3.2.1. Quy định về loại bể chứa
+      a) Xăng E10 được tồn trữ trong các loại bể chứa sau:
+      - Bể trụ đứng loại mái cố định;
+      - Bể trụ đứng loại mái nổi bên trong;
+      - Bể trụ nằm ngang.
+      b) Không được sử dụng bể mái nổi bên ngoài và bể chứa loại đinh
+tán để tồn trữ xăng E10.
+      2.3.2.2. Phao nổi
+      Các bộ phận của phao nổi và hệ thống làm kín tiếp xúc trực tiếp với
+xăng E10 phải được chế tạo bằng vật liệu tương thích với xăng E10 theo
+quy định tại Mục 2.3.1 của Quy chuẩn này. Hệ thống làm kín phải bảo đảm
+chức năng làm kín trong điều kiện vận hành theo thiết kế.
+      2.3.2.3. Lớp phủ bảo vệ đáy bể chứa
+      a) Bề mặt trong của đáy bể chứa xăng E10 phải được phủ kín bằng
+lớp bảo vệ đáy bể. Lớp phủ phải tương thích với xăng E10 và có khả năng
+bảo vệ chống ăn mòn vật liệu chế tạo đáy bể.
+      b) Đối với bể trụ nằm ngang, không bắt buộc sử dụng lớp phủ bảo
+vệ bề mặt bên trong bể. Trường hợp không sử dụng lớp phủ bảo vệ, vật
+liệu chế tạo bể phải đáp ứng quy định về vật liệu tiếp xúc trực tiếp với xăng
+E10 tại Mục 2.3.1 của Quy chuẩn này.
+      2.3.2.4. Bể chứa hiện hữu chuyển đổi sang tồn trữ xăng E10
+     Bể chứa hiện hữu, trước khi chuyển đổi sang tồn trữ xăng E10, phải
+đáp ứng các yêu cầu sau đây:
+       a) Được kiểm tra, đánh giá tình trạng kỹ thuật và tính tương thích của
+vật liệu chế tạo bể chứa, lớp phủ bảo vệ và các bộ phận tiếp xúc trực tiếp
+với xăng E10;
+      b) Được làm sạch cặn bùn, tạp chất và loại bỏ nước bên trong bể chứa;
+     c) Được kiểm tra, khắc phục các vị trí rò rỉ, khiếm khuyết ảnh hưởng
+đến độ kín, an toàn vận hành và chất lượng nhiên liệu;
+      d) Hoàn thành việc kiểm tra, khắc phục và bảo đảm đáp ứng các yêu
+cầu kỹ thuật của Quy chuẩn này trước khi đưa vào tồn trữ xăng E10. Kết
+quả kiểm tra, đánh giá và khắc phục phải được lập thành hồ sơ, lưu giữ
+theo quy định tại Mục 3.1 của Quy chuẩn này.
+
+
+
+                                     10
+                                                         11QCVN 03:2026/BCT
+
+
+      2.3.3. Đường ống công nghệ
+      2.3.3.1. Bộ lọc, lưới lọc trên đường ống
+       Sử dụng lưới lọc có kích cỡ lỗ ≤ 500 micromet (µm) cho bộ lọc ở vị
+trí cuối cùng trước họng xuất xăng E10 vào phương tiện vận chuyển.
+      2.3.3.2. Chất bịt kín
+       Chất bịt kín, băng bịt kín mối nối đường ống phải được chế tạo bằng
+vật liệu tương thích với xăng E10 theo quy định tại Mục 2.3.1 của Quy
+chuẩn này.
+      2.3.3.3. Đệm làm kín
+      Đệm làm kín đường ống công nghệ sử dụng cho xăng E10 phải được
+chế tạo bằng vật liệu tương thích với xăng E10 theo quy định tại Mục 2.3.1
+của Quy chuẩn này.
+      2.3.4. Quy định về phương tiện vận chuyển xăng E10
+      2.3.4.1. Đường bộ
+       Ô tô xi téc vận chuyển xăng E10 có kết cấu hệ thống nhập sản phẩm
+bằng đường van đáy (bottom loading) hoặc bằng đường nắp đỉnh (top
+loading). Hệ thống nhập, xuất phải bảo đảm độ kín và an toàn trong quá
+trình vận hành.
+       Đối với ô tô xi téc có kết cấu hệ thống nhập sản phẩm bằng đường
+nắp đỉnh, phải áp dụng giải pháp kỹ thuật nhằm hạn chế bay hơi xăng E10
+trong quá trình nhập sản phẩm. Giải pháp áp dụng phải được thể hiện trong
+tài liệu thiết kế, tài liệu kỹ thuật của hệ thống hoặc tài liệu của nhà sản xuất.
+Đồng thời, ô tô xi téc phải đáp ứng các yêu cầu sau đây:
+     a) Đệm làm kín nắp ngăn xi téc phải bảo đảm độ kín, không bị nứt,
+gãy hoặc biến dạng ảnh hưởng đến chức năng làm kín;
+      b) Van thở trên nắp ngăn xi téc phải hoạt động đúng yêu cầu kỹ thuật.
+      2.3.4.2. Đường sắt
+       Xi téc trên toa xe vận chuyển xăng E10 phải đáp ứng các yêu cầu
+tương ứng quy định tại ĐLVN 272:2015 Xi téc đường sắt – Quy trình thử
+nghiệm và TCVN 11389:2016 Phương tiện giao thông đường sắt – Toa xe
+xi téc – Yêu cầu chế tạo và thử nghiệm.
+      2.3.4.3. Đường thủy
+      Khoang chứa của tàu, sà lan vận chuyển xăng E10 phải được chế
+tạo bằng thép không gỉ không sơn lót hoặc thép thường có lớp phủ bảo vệ
+bên trong tương thích với xăng E10. Trường hợp sử dụng lớp phủ bảo vệ,
+lớp phủ phải bảo đảm chức năng chống ăn mòn trong điều kiện sử dụng
+
+                                       11
+                                                       12QCVN 03:2026/BCT
+
+
+dự kiến. Tính tương thích của lớp phủ phải được chứng minh theo quy định
+tại Mục 2.3.1 của Quy chuẩn này.
+      2.3.4.4. Đường ống
+       a) Đường ống công nghệ vận chuyển xăng E10 có thể được lắp đặt
+nổi trên mặt đất hoặc đặt ngầm dưới mặt đất. Vật liệu chế tạo đường ống
+công nghệ vận chuyển xăng E10 phải tương thích với xăng E10 và phù
+hợp với điều kiện vận hành dự kiến. Việc xác định tính tương thích của vật
+liệu thực hiện theo quy định tại Mục 2.3.1 của Quy chuẩn này.
+     b) Đường ống công nghệ hiện hữu vận chuyển xăng thông thường,
+trước khi chuyển sang vận chuyển xăng E10, phải đáp ứng các yêu cầu
+sau đây:
+     - Được kiểm tra, đánh giá tính tương thích của vật liệu chế tạo đường
+ống và các bộ phận tiếp xúc trực tiếp với xăng E10;
+    - Được làm sạch cặn bùn, tạp chất và loại bỏ nước bên trong
+đường ống;
+     - Được kiểm tra độ kín, xử lý các vị trí rò rỉ và khắc phục các vị trí có
+nguy cơ nước xâm nhập;
+      - Hoàn thành việc kiểm tra, khắc phục và bảo đảm đường ống đáp
+ứng yêu cầu kỹ thuật trước khi đưa vào vận chuyển xăng E10. Kết quả
+kiểm tra, khắc phục phải được lập thành hồ sơ và lưu giữ theo quy định tại
+Mục 3.1 của Quy chuẩn này.
+       c) Đường ống đặt ngầm phải có biện pháp bảo vệ chống ăn mòn phù
+hợp với vật liệu chế tạo và điều kiện lắp đặt; có biện pháp kiểm tra độ kín,
+phát hiện rò rỉ và kiểm soát nước xâm nhập. Trước khi đưa vào sử dụng,
+đường ống phải được kiểm tra độ kín, xử lý các vị trí rò rỉ và khắc phục các
+vị trí có nguy cơ nước xâm nhập. Trong quá trình vận hành, đường ống
+phải được kiểm tra, bảo dưỡng theo quy trình vận hành, bảo trì của hệ
+thống. Kết quả kiểm tra, bảo dưỡng và khắc phục phải được lập thành hồ
+sơ, lưu giữ theo quy định tại Mục 3.1 Quy chuẩn này.
+      2.4. Quy định về thuốc đo mức, thuốc thử nước
+     Thuốc đo mức, thuốc thử nước phải tương thích với etanol nhiên liệu
+và xăng E10 theo mục đích sử dụng và được sử dụng theo hướng dẫn của
+nhà sản xuất.
+
+
+
+
+                                     12
+                                                         13QCVN 03:2026/BCT
+
+
+                        3. QUY ĐỊNH VỀ QUẢN LÝ
+      3.1. Lập, cập nhật và lưu giữ hồ sơ
+      3.1.1. Tổ chức, cá nhân quản lý, sở hữu, vận hành trang thiết bị, phụ
+trợ và phương tiện thuộc phạm vi điều chỉnh của Quy chuẩn này có trách
+nhiệm bảo đảm và duy trì sự phù hợp với các yêu cầu kỹ thuật của Quy
+chuẩn này; lập, cập nhật và lưu giữ hồ sơ trong suốt thời gian sử dụng để
+phục vụ công tác kiểm tra, thanh tra theo quy định của pháp luật.
+      3.1.2. Hồ sơ chứng minh sự phù hợp gồm các tài liệu, thông tin sau
+đây, phù hợp với từng loại trang thiết bị, phụ trợ và phương tiện:
+     a) Thông tin nhận dạng: tên, chủng loại, mã hiệu hoặc số nhận dạng,
+nhà sản xuất, vị trí lắp đặt hoặc phạm vi sử dụng;
+      b) Tài liệu kỹ thuật thể hiện đặc điểm, cấu tạo của vật liệu chế tạo
+trang thiết bị, phụ trợ và phương tiện tiếp xúc trực tiếp với etanol nhiên liệu,
+xăng E10 và các điều kiện thiết kế, vận hành;
+      c) Tài liệu chứng minh hoặc tài liệu đánh giá nội bộ về tính tương
+thích của vật liệu chế tạo trang thiết bị, phụ trợ và phương tiện theo quy
+định tại Mục 2.2.1 hoặc Mục 2.3.1 Quy chuẩn này;
+     d) Các tài liệu khác có liên quan đến việc chứng minh sự phù hợp
+với Quy chuẩn này.
+      3.1.3. Tổ chức, cá nhân quản lý, sở hữu, vận hành trang thiết bị, phụ
+trợ và phương tiện phải rà soát, bổ sung nội dung còn thiếu và cập nhật hồ
+sơ chứng minh sự phù hợp khi có thay đổi.
+      3.1.4. Hồ sơ được lập, lưu giữ bằng bản giấy hoặc bản điện tử hoặc
+kết hợp cả hai hình thức; phải bảo đảm đầy đủ, rõ ràng, có thể tra cứu và
+đối chiếu với trang thiết bị, phụ trợ, phương tiện thực tế. Hồ sơ điện tử phải
+bảo đảm tính toàn vẹn, khả năng truy cập và sử dụng khi cần thiết.
+      3.1.5. Tổ chức, cá nhân quản lý, sở hữu, vận hành trang thiết bị, phụ
+trợ và phương tiện có trách nhiệm cung cấp hồ sơ và tạo điều kiện để cơ
+quan có thẩm quyền kiểm tra, đối chiếu hồ sơ với tình trạng thực tế của
+trang thiết bị, phụ trợ và phương tiện theo quy định của pháp luật.
+     3.2. Cung cấp và lưu giữ hồ sơ của tổ chức, cá nhân sản xuất,
+nhập khẩu, phân phối
+      Tổ chức, cá nhân sản xuất, nhập khẩu, phân phối trang thiết bị, phụ
+trợ và phương tiện thuộc phạm vi điều chỉnh của Quy chuẩn này phải:
+    3.2.1. Cung cấp cho bên mua, bên sử dụng trang thiết bị, phụ trợ và
+phương tiện các tài liệu kỹ thuật, thông tin về vật liệu, điều kiện sử dụng và
+
+
+                                      13
+                                                       14QCVN 03:2026/BCT
+
+
+tài liệu chứng minh tính tương thích theo quy định tại Mục 2.2.1 hoặc Mục
+2.3.1 Quy chuẩn này.
+     3.2.2. Lưu giữ hồ sơ liên quan đến sản phẩm do mình sản xuất, nhập
+khẩu, phân phối theo quy định của pháp luật; bảo đảm khả năng truy xuất
+và cung cấp hồ sơ khi cơ quan có thẩm quyền yêu cầu, phục vụ kiểm tra,
+thanh tra.
+
+
+              4. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN
+       4.1. Tổ chức, cá nhân quản lý, sở hữu, vận hành trang thiết bị, phụ trợ
+và phương tiện sử dụng trong pha chế, tồn trữ và vận chuyển etanol nhiên
+liệu, xăng E10 tại kho xăng dầu phải bảo đảm và duy trì trang thiết bị, phụ
+trợ và phương tiện thuộc phạm vi quản lý đáp ứng Quy chuẩn này; chịu
+trách nhiệm về tính đầy đủ, chính xác của hồ sơ chứng minh sự phù hợp.
+      4.2. Tổ chức, cá nhân phải lưu giữ và cung cấp hồ sơ, tài liệu chứng
+minh sự phù hợp khi cơ quan có thẩm quyền thực hiện kiểm tra, thanh tra
+theo quy định của pháp luật.
+      4.3. Trách nhiệm của tổ chức, cá nhân sản xuất, nhập khẩu, phân phối
+      4.3.1. Bảo đảm sản phẩm do mình sản xuất, nhập khẩu, phân phối
+đáp ứng Quy chuẩn này; thực hiện trách nhiệm cung cấp và lưu giữ hồ sơ
+theo quy định tại Mục 3.2 Quy chuẩn này.
+     4.3.2. Khi phát hiện hoặc nhận được thông tin về sự không phù hợp
+của sản phẩm, kịp thời kiểm tra, xác minh; thông báo cho bên mua, bên sử
+dụng có liên quan về sự không phù hợp đã xác định và biện pháp xử lý,
+phòng ngừa rủi ro.
+       4.3.3. Phối hợp với tổ chức, cá nhân quản lý, sở hữu, vận hành trang
+thiết bị, phụ trợ và phương tiện xác định nguyên nhân, cung cấp thông tin
+kỹ thuật và thực hiện biện pháp khắc phục thuộc trách nhiệm của mình;
+phối hợp kiểm tra, đánh giá kết quả khắc phục.
+      4.3.4. Cập nhật, bổ sung tài liệu kỹ thuật khi có thay đổi liên quan đến
+tính tương thích hoặc điều kiện sử dụng an toàn của sản phẩm; cung cấp
+thông tin cập nhật cho bên mua, bên sử dụng có liên quan.
+      4.4. Xử lý sự không phù hợp
+     Khi phát hiện trang thiết bị, phụ trợ hoặc phương tiện không đáp ứng
+Quy chuẩn này, tổ chức, cá nhân có liên quan phải:
+     4.4.1. Kịp thời đánh giá mức độ ảnh hưởng và thực hiện biện pháp
+kiểm soát rủi ro; ngừng sử dụng trang thiết bị, phụ trợ, phương tiện hoặc
+bộ phận liên quan khi phát hiện không bảo đảm an toàn.
+
+                                     14
+                                                    15QCVN 03:2026/BCT
+
+
+      4.4.2. Xác định nguyên nhân; thực hiện sửa chữa, thay thế hoặc có
+biện pháp khắc phục phù hợp để đáp ứng yêu cầu của Quy chuẩn này.
+      4.4.3. Kiểm tra, đánh giá kết quả khắc phục; chỉ đưa trang thiết bị,
+phụ trợ, phương tiện đã ngừng sử dụng vào hoạt động trở lại sau khi xác
+định đáp ứng yêu cầu của Quy chuẩn này và bảo đảm an toàn.
+     4.4.4. Lập và lưu giữ hồ sơ về sự không phù hợp, biện pháp khắc
+phục và kết quả kiểm tra, đánh giá sau khắc phục theo quy định tại Mục
+3.1 Quy chuẩn này.
+
+
+                       5. TỔ CHỨC THỰC HIỆN
+      5.1. Cục Năng lượng - Dầu khí chủ trì, phối hợp với các cơ quan có
+liên quan tổ chức triển khai, hướng dẫn và kiểm tra việc thực hiện Quy
+chuẩn này theo chức năng, nhiệm vụ được giao.
+      5.2. Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chỉ
+đạo cơ quan chuyên môn tổ chức hướng dẫn, kiểm tra việc thực hiện Quy
+chuẩn này trên địa bàn; tổng hợp, báo cáo Bộ Công Thương tình hình thực
+hiện và khó khăn, vướng mắc theo quy định.
+     5.3. Căn cứ vào yêu cầu quản lý, Cục Năng lượng - Dầu khí có trách
+nhiệm kiến nghị Bộ trưởng Bộ Công Thương sửa đổi, bổ sung nội dung
+Quy chuẩn này phù hợp với thực tiễn.
+     5.4. Trường hợp các tài liệu được viện dẫn trong Quy chuẩn này
+được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo tài liệu mới./.
+
+
+
+
+                                   15
+
